@@ -13,6 +13,10 @@ class Book {
   bool isTBR;
   String? notes;
 
+  /// Optional ISBN-13. Existing records without an ISBN stay valid; the field
+  /// is only used for duplicate detection and future rescans.
+  String? isbn;
+
   Book({
     String? id,
     required this.name,
@@ -25,6 +29,7 @@ class Book {
     DateTime? dateAdded,
     this.isTBR = false,
     this.notes,
+    this.isbn,
   })  : id = id ?? const Uuid().v4(),
         dateAdded = dateAdded ?? DateTime.now();
 
@@ -38,6 +43,7 @@ class Book {
     DateTime? dateRead,
     bool? isTBR,
     String? notes,
+    String? isbn,
   }) {
     return Book(
       id: id,
@@ -51,6 +57,7 @@ class Book {
       dateAdded: dateAdded,
       isTBR: isTBR ?? this.isTBR,
       notes: notes ?? this.notes,
+      isbn: isbn ?? this.isbn,
     );
   }
 
@@ -66,6 +73,7 @@ class Book {
         'dateAdded': dateAdded.toIso8601String(),
         'isTBR': isTBR,
         'notes': notes,
+        'isbn': isbn,
       };
 
   factory Book.fromJson(Map<String, dynamic> json) => Book(
@@ -86,5 +94,12 @@ class Book {
             : DateTime.tryParse(json['dateAdded'] as String) ?? DateTime.now(),
         isTBR: json['isTBR'] as bool? ?? false,
         notes: json['notes'] as String?,
+        isbn: _cleanIsbn(json['isbn']),
       );
+}
+
+String? _cleanIsbn(Object? raw) {
+  if (raw is! String) return null;
+  final value = raw.trim();
+  return value.isEmpty ? null : value;
 }

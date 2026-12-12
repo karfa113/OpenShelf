@@ -1,180 +1,191 @@
-import 'dart:convert';
+import '../models/book_metadata.dart';
+import 'isbn_utils.dart';
+import 'lookup_settings.dart';
+import 'metadata/google_books_adapter.dart';
+import 'metadata/metadata_adapter.dart';
+import 'metadata/metadata_cache.dart';
+import 'metadata/metadata_merger.dart';
+import 'metadata/open_library_adapter.dart';
+import 'metadata/publisher_catalogue_adapter.dart';
 
-import 'package:http/http.dart' as http;
-
-class IsbnLookupResult {
-  final String title;
-  final String author;
-  final String publisher;
-  final int pages;
-  final List<String> genres;
-
-  IsbnLookupResult({
-    required this.title,
-    required this.author,
-    required this.publisher,
-    required this.pages,
-    required this.genres,
-  });
-}
-
+/// Raised when an ISBN lookup cannot produce usable metadata.
 class IsbnLookupException implements Exception {
   final String message;
   IsbnLookupException(this.message);
+
   @override
   String toString() => message;
 }
 
+class _AdapterOutcome {
+  final MetadataAdapter adapter;
+  final BookMetadata? book;
+  final String? error;
+
+  const _AdapterOutcome({
+    required this.adapter,
+    required this.book,
+    this.error,
+  });
+}
+
+/// Coordinates ISBN lookup across all configured adapters.
+///
+/// Adapters are queried concurrently. One failing provider never prevents a
+/// successful provider from filling the form — the failure is reported in
+/// [MetadataLookupResult.providers] as partial metadata.
 class IsbnLookupService {
-  static const _userAgent = 'OpenShelf/1.0 (Flutter)';
+  final List<MetadataAdapter> _adapters;
+  final MetadataCache _cache;
+  final MetadataMerger _merger;
 
-  static String normalize(String raw) =>
-      raw.replaceAll(RegExp(r'[^0-9Xx]'), '').toUpperCase();
+  IsbnLookupService({
+    List<MetadataAdapter>? adapters,
+    MetadataCache? cache,
+    MetadataMerger? merger,
+  }) : _adapters =
+           adapters ??
+           [
+             GoogleBooksAdapter(),
+             OpenLibraryAdapter(),
+             PublisherCatalogueAdapter(),
+           ],
+       _cache = cache ?? MetadataCache(),
+       _merger = merger ?? const MetadataMerger();
 
-  static bool isValid(String raw) {
-    final n = normalize(raw);
-    return n.length == 10 || n.length == 13;
-  }
+  static String normalize(String raw) => IsbnUtils.normalize(raw);
 
-  Future<IsbnLookupResult> lookup(String rawIsbn, {String? googleApiKey}) async {
-    final isbn = normalize(rawIsbn);
-    if (!isValid(isbn)) {
-      throw IsbnLookupException('Enter a valid 10 or 13 digit ISBN.');
-    }
+  static bool isValid(String raw) => IsbnUtils.isValid(raw);
 
-    Object? olError;
-    bool olEmpty = false;
-    try {
-      final ol = await _fetchOpenLibrary(isbn);
-      if (ol != null) return ol;
-      olEmpty = true;
-    } catch (e) {
-      olError = e;
-    }
+  static String? toIsbn13(String raw) => IsbnUtils.toIsbn13(raw);
 
-    Object? googleError;
-    bool googleEmpty = false;
-    try {
-      final google = await _fetchGoogle(isbn, googleApiKey);
-      if (google != null) return google;
-      googleEmpty = true;
-    } catch (e) {
-      googleError = e;
-    }
+  static String? validationError(String raw) => IsbnUtils.validationError(raw);
 
-    // Final fallback: scrape isbnsearch.org (good for Indian/regional books)
-    try {
-      final scraped = await _fetchIsbnSearch(isbn);
-      if (scraped != null) return scraped;
-    } catch (_) {}
-
-    if (olEmpty && googleEmpty) {
-      throw IsbnLookupException('No book found for ISBN $isbn.');
-    }
-    final reason = olError?.toString() ?? googleError?.toString() ?? 'unknown';
-    throw IsbnLookupException('Lookup failed: $reason');
-  }
-
-  Future<IsbnLookupResult?> _fetchGoogle(String isbn, String? apiKey) async {
-    final params = {'q': 'isbn:$isbn'};
-    if (apiKey != null && apiKey.isNotEmpty) params['key'] = apiKey;
-    final uri = Uri.https('www.googleapis.com', '/books/v1/volumes', params);
-    final res = await http
-        .get(uri, headers: {'User-Agent': _userAgent})
-        .timeout(const Duration(seconds: 12));
-    if (res.statusCode != 200) {
+  /// Looks up metadata for an ISBN-10 or ISBN-13.
+  ///
+  /// Pass [forceRefresh] to bypass the cache. [googleApiKey] overrides the
+  /// environment/settings key (useful for tests or a future settings screen).
+  Future<MetadataLookupResult> lookup(
+    String rawIsbn, {
+    bool forceRefresh = false,
+    String? googleApiKey,
+  }) async {
+    final isbn13 = IsbnUtils.toIsbn13(rawIsbn);
+    if (isbn13 == null) {
       throw IsbnLookupException(
-          'Google Books HTTP ${res.statusCode}');
+        IsbnUtils.validationError(rawIsbn) ?? 'Enter a valid ISBN.',
+      );
     }
-    final body = jsonDecode(res.body) as Map<String, dynamic>;
-    final totalItems = (body['totalItems'] as num?)?.toInt() ?? 0;
-    final items = body['items'] as List<dynamic>?;
-    if (totalItems == 0 || items == null || items.isEmpty) return null;
 
-    final info = (items.first as Map<String, dynamic>)['volumeInfo']
-        as Map<String, dynamic>?;
-    if (info == null) return null;
+    if (!forceRefresh) {
+      final cached = await _cache.read(isbn13);
+      if (cached != null) return cached;
+    }
 
-    final authors = (info['authors'] as List<dynamic>? ?? [])
-        .map((e) => e.toString())
-        .toList();
-    final categories = (info['categories'] as List<dynamic>? ?? [])
-        .expand((e) => e.toString().split('/'))
-        .map((s) => s.trim())
-        .where((s) => s.isNotEmpty)
-        .toSet()
-        .toList();
+    final key = googleApiKey ?? await LookupSettings.getGoogleBooksKey();
 
-    return IsbnLookupResult(
-      title: (info['title'] as String? ?? '').trim(),
-      author: authors.join(', '),
-      publisher: (info['publisher'] as String? ?? '').trim(),
-      pages: (info['pageCount'] as num?)?.toInt() ?? 0,
-      genres: categories,
+    // Query the primary providers concurrently. Each adapter catches its own
+    // failure so a slow/failing provider cannot block the rest.
+    final primary = _adapters.where((adapter) => !adapter.isFallback).toList();
+    final fallbacks = _adapters.where((adapter) => adapter.isFallback).toList();
+
+    var outcomes = await Future.wait(
+      primary.map((adapter) => _runAdapter(adapter, isbn13, key)),
     );
+
+    // Fallbacks (e.g. the bundled publisher catalogues) are only consulted
+    // when no API returned metadata for this ISBN.
+    final hasHit = outcomes.any(
+      (outcome) => outcome.book != null && !outcome.book!.isEmpty,
+    );
+    if (!hasHit && fallbacks.isNotEmpty) {
+      final fallbackOutcomes = await Future.wait(
+        fallbacks.map((adapter) => _runAdapter(adapter, isbn13, key)),
+      );
+      outcomes = [...outcomes, ...fallbackOutcomes];
+    }
+
+    final providers = outcomes
+        .map(
+          (outcome) => MetadataProviderStatus(
+            provider: outcome.adapter.name,
+            reachable: outcome.error == null,
+            found: outcome.book != null,
+            error: outcome.error,
+          ),
+        )
+        .toList();
+
+    final hits = <ProviderContribution>[];
+    for (final outcome in outcomes) {
+      final book = outcome.book;
+      if (book == null || book.isEmpty) continue;
+      hits.add(
+        ProviderContribution(
+          source: outcome.adapter.name,
+          priority: outcome.adapter.priority,
+          isPublisherCatalogue: outcome.adapter.isPublisherCatalogue,
+          metadata: book,
+        ),
+      );
+    }
+
+    if (hits.isEmpty) {
+      throw IsbnLookupException(_emptyResultMessage(isbn13, outcomes));
+    }
+
+    final result = _merger.merge(
+      isbn: isbn13,
+      contributions: hits,
+      providers: providers,
+      fetchedAt: DateTime.now(),
+    );
+    await _cache.write(result);
+    return result;
   }
 
-  Future<IsbnLookupResult?> _fetchIsbnSearch(String isbn) async {
-    final uri = Uri.https('isbnsearch.org', '/isbn/$isbn');
-    final res = await http
-        .get(uri, headers: {'User-Agent': 'Mozilla/5.0'})
-        .timeout(const Duration(seconds: 12));
-    if (res.statusCode != 200) return null;
-
-    String _extract(String html, String label) {
-      final pattern = RegExp('<strong>$label:</strong>\\s*([^<]+)');
-      return pattern.firstMatch(html)?.group(1)?.trim() ?? '';
+  Future<_AdapterOutcome> _runAdapter(
+    MetadataAdapter adapter,
+    String isbn13,
+    String? googleApiKey,
+  ) async {
+    try {
+      final book = await adapter.fetch(isbn13, googleBooksKey: googleApiKey);
+      return _AdapterOutcome(adapter: adapter, book: book);
+    } on MetadataAdapterException catch (error) {
+      return _AdapterOutcome(
+        adapter: adapter,
+        book: null,
+        error: error.message,
+      );
+    } catch (error) {
+      return _AdapterOutcome(
+        adapter: adapter,
+        book: null,
+        error: 'Unexpected provider error: $error',
+      );
     }
-
-    final title = RegExp(r'<h1>(.*?)</h1>').firstMatch(res.body)?.group(1)?.trim() ?? '';
-    if (title.isEmpty) return null;
-
-    return IsbnLookupResult(
-      title: title,
-      author: _extract(res.body, 'Author'),
-      publisher: _extract(res.body, 'Publisher'),
-      pages: 0,
-      genres: [],
-    );
   }
 
-  Future<IsbnLookupResult?> _fetchOpenLibrary(String isbn) async {
-    final uri = Uri.https(
-      'openlibrary.org',
-      '/api/books',
-      {'format': 'json', 'jscmd': 'data', 'bibkeys': 'ISBN:$isbn'},
-    );
-    final res = await http
-        .get(uri, headers: {'User-Agent': _userAgent})
-        .timeout(const Duration(seconds: 12));
-    if (res.statusCode != 200) {
-      throw IsbnLookupException(
-          'OpenLibrary HTTP ${res.statusCode}');
+  String _emptyResultMessage(String isbn13, List<_AdapterOutcome> outcomes) {
+    final errors = outcomes.where((outcome) => outcome.error != null).toList();
+    final reachable = outcomes.where((outcome) => outcome.error == null).length;
+
+    if (reachable == 0 && errors.isNotEmpty) {
+      final detail = errors
+          .map((outcome) => '${outcome.adapter.name}: ${outcome.error}')
+          .join(' · ');
+      return 'Could not reach book metadata services. $detail';
     }
-    final body = jsonDecode(res.body) as Map<String, dynamic>;
-    final entry = body['ISBN:$isbn'] as Map<String, dynamic>?;
-    if (entry == null) return null;
 
-    final authors = (entry['authors'] as List<dynamic>? ?? [])
-        .map((e) => (e as Map<String, dynamic>)['name']?.toString() ?? '')
-        .where((s) => s.isNotEmpty)
-        .toList();
-    final publishers = (entry['publishers'] as List<dynamic>? ?? [])
-        .map((e) => (e as Map<String, dynamic>)['name']?.toString() ?? '')
-        .where((s) => s.isNotEmpty)
-        .toList();
-    final subjects = (entry['subjects'] as List<dynamic>? ?? [])
-        .map((e) => (e as Map<String, dynamic>)['name']?.toString() ?? '')
-        .where((s) => s.isNotEmpty)
-        .take(5)
-        .toList();
+    if (errors.isNotEmpty) {
+      final detail = errors
+          .map((outcome) => '${outcome.adapter.name}: ${outcome.error}')
+          .join(' · ');
+      return 'No book found for ISBN $isbn13. Some sources were unavailable. '
+          '$detail';
+    }
 
-    return IsbnLookupResult(
-      title: (entry['title'] as String? ?? '').trim(),
-      author: authors.join(', '),
-      publisher: publishers.isNotEmpty ? publishers.first : '',
-      pages: (entry['number_of_pages'] as num?)?.toInt() ?? 0,
-      genres: subjects,
-    );
+    return 'No book found for ISBN $isbn13.';
   }
 }

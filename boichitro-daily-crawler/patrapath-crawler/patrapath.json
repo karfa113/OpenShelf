@@ -1,0 +1,900 @@
+{
+  "source": "https://www.patrapath.com",
+  "last_synced_at": "2026-12-12T04:49:08+00:00",
+  "total_books": 80,
+  "new_books_this_run": 80,
+  "updated_books_this_run": 0,
+  "books": [
+    {
+      "id": "abar-baro-bhooter-goppo-SKU-0264",
+      "isbn": null,
+      "title": "ABAR BARO BHOOTER GOPPO",
+      "author": "ঐষিক মজুমদার",
+      "publisher": "Patrapath Prakashani",
+      "pages": null,
+      "genres": null
+    },
+    {
+      "id": "achinpure-bari",
+      "isbn": null,
+      "title": "ACHINPURE BARI",
+      "author": "Haimanti Bhattacharya",
+      "publisher": "Patrapath Prakashani",
+      "pages": null,
+      "genres": null
+    },
+    {
+      "id": "agniyuger-yodha-SKU-0280",
+      "isbn": "9788197735868",
+      "title": "AGNIYUGER YODHA",
+      "author": "Baiduryya Sarkar",
+      "publisher": "Patrapath Prakashani",
+      "pages": 144,
+      "genres": [
+        "Novel",
+        "Historical"
+      ]
+    },
+    {
+      "id": "ambikamangal",
+      "isbn": "9789348752918",
+      "title": "AMBIKAMANGAL",
+      "author": "সুপর্ণ সরকার",
+      "publisher": "Patrapath Prakashani",
+      "pages": 300,
+      "genres": [
+        "Novel",
+        "Mythological"
+      ]
+    },
+    {
+      "id": "arindum-sener-aro-panch-rahasya",
+      "isbn": null,
+      "title": "Arindum Sen Series— ARO PANCH RAHASYA",
+      "author": "Kousik Chattopadhyay",
+      "publisher": "Patrapath Prakashani",
+      "pages": null,
+      "genres": null
+    },
+    {
+      "id": "arindum-sen-series-choyti-rahasya-kahini-SKU-0271",
+      "isbn": null,
+      "title": "Arindum Sen Series— CHOYTI RAHASYA KAHINI",
+      "author": "Kousik Chattopadhyay",
+      "publisher": "Patrapath Prakashani",
+      "pages": null,
+      "genres": null
+    },
+    {
+      "id": "aro-baro-bhooter-goppo-SKU-0216",
+      "isbn": null,
+      "title": "ARO BARO BHOOTER GOPPO",
+      "author": "ঐষিক মজুমদার",
+      "publisher": "Patrapath Prakashani",
+      "pages": null,
+      "genres": null
+    },
+    {
+      "id": "atanka-prahar",
+      "isbn": "9789348752086",
+      "title": "ATANKA PRAHAR",
+      "author": "ঝিলাম গুপ্ত",
+      "publisher": "Patrapath Prakashani",
+      "pages": 128,
+      "genres": [
+        "Short Stories",
+        "Horror"
+      ]
+    },
+    {
+      "id": "bagher-thaba",
+      "isbn": "9789348752833",
+      "title": "BAGHER THABA",
+      "author": "তাপস রায়",
+      "publisher": "Patrapath Prakashani",
+      "pages": 232,
+      "genres": [
+        "Novel",
+        "Detective"
+      ]
+    },
+    {
+      "id": "baikunthapurer-bungalow",
+      "isbn": "9789348752628",
+      "title": "BAIKUNTHAPURER BUNGALOW",
+      "author": "তাপস রায়",
+      "publisher": "Patrapath Prakashani",
+      "pages": 120,
+      "genres": [
+        "Novel",
+        "Detective"
+      ]
+    },
+    {
+      "id": "banger-bhoot",
+      "isbn": "9789348752093",
+      "title": "BANGER BHOOT",
+      "author": "Ashish Chakraborty",
+      "publisher": "Patrapath Prakashani",
+      "pages": 248,
+      "genres": [
+        "Short Stories",
+        "Horror"
+      ]
+    },
+    {
+      "id": "baro-bhooter-goppo-SKU-0188",
+      "isbn": null,
+      "title": "BARO BHOOTER GOPPO",
+      "author": null,
+      "publisher": "Patrapath Prakashani",
+      "pages": null,
+      "genres": null
+    },
+    {
+      "id": "bhoot-terika",
+      "isbn": "9789348752727",
+      "title": "BHOOT TERIKA",
+      "author": "রসিক উপাধ্যায়",
+      "publisher": "Patrapath Prakashani",
+      "pages": 160,
+      "genres": [
+        "Short Stories",
+        "Horror Comedy"
+      ]
+    },
+    {
+      "id": "bhootkosh",
+      "isbn": "9789348752048",
+      "title": "BHOOTKOSH",
+      "author": "Abhishek Mitra",
+      "publisher": "Patrapath Prakashani",
+      "pages": 328,
+      "genres": [
+        "Non-Fiction",
+        "Horror"
+      ]
+    },
+    {
+      "id": "bhote-jetar-upay",
+      "isbn": "9789348752260",
+      "title": "BHOTE JETAR UPAY",
+      "author": ":",
+      "publisher": "Patrapath Prakashani",
+      "pages": 64,
+      "genres": [
+        "Transleted Non-Fiction",
+        "Political"
+      ]
+    },
+    {
+      "id": "bikramdar-goyendagiri-part-one",
+      "isbn": "9789348752161",
+      "title": "BIKRAMDAR GOYENDAGIRI : Part One",
+      "author": "সঞ্জীব সিনহা",
+      "publisher": "Patrapath Prakashani",
+      "pages": 352,
+      "genres": [
+        "Collection of Stories",
+        "Detective Thriller"
+      ]
+    },
+    {
+      "id": "devibchaudhurani",
+      "isbn": "9789348752895",
+      "title": "DEVI CHAUDHURANI",
+      "author": "Bankim Chandra Chattopadhyay",
+      "publisher": "Patrapath Prakashani",
+      "pages": 224,
+      "genres": [
+        "Novel",
+        "Historical"
+      ]
+    },
+    {
+      "id": "dr-burmaner-hatyarahasya-SKU-0220",
+      "isbn": "9789394716803",
+      "title": "Dr. Burmaner Hatyarahasya",
+      "author": "ANKITA SARKAR",
+      "publisher": "Patrapath Prakashani",
+      "pages": 120,
+      "genres": [
+        "Novel",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "ek-dozon-rahasya-2-SKU-0244",
+      "isbn": null,
+      "title": "EK DOZON RAHASYA 2",
+      "author": "SAMRAT HUI (Editor)",
+      "publisher": "Patrapath Prakashani",
+      "pages": null,
+      "genres": null
+    },
+    {
+      "id": "f",
+      "isbn": "9789348752468",
+      "title": "FIRINGI BHOOT",
+      "author": "KEYA CHATTERJEE",
+      "publisher": "Patrapath Prakashani",
+      "pages": 208,
+      "genres": [
+        "Story",
+        "Horror"
+      ]
+    },
+    {
+      "id": "ghoul",
+      "isbn": null,
+      "title": "GHOUL",
+      "author": "Manirul Islam Mollik",
+      "publisher": "Patrapath Prakashani",
+      "pages": null,
+      "genres": null
+    },
+    {
+      "id": "goyenda-indramohan-samagra-1",
+      "isbn": null,
+      "title": "GOYENDA INDRAMOHAN SAMAGRA 1",
+      "author": "Ajitesh Nag",
+      "publisher": "Patrapath Prakashani",
+      "pages": null,
+      "genres": null
+    },
+    {
+      "id": "goyenda-indramohan-samagra-2",
+      "isbn": "9789348752413",
+      "title": "GOYENDA INDRAMOHAN SAMAGRA 2",
+      "author": "অজিতেশ নাগ",
+      "publisher": "Patrapath Prakashani",
+      "pages": 320,
+      "genres": [
+        "Novel",
+        "Detective Thriller"
+      ]
+    },
+    {
+      "id": "goyenda-rupak",
+      "isbn": "9789348752642",
+      "title": "GOYENDA RUPAK",
+      "author": "প্রিয়া চক্রবর্তী",
+      "publisher": "Patrapath Prakashani",
+      "pages": 184,
+      "genres": [
+        "Stories",
+        "Detective Thriller"
+      ]
+    },
+    {
+      "id": "hrishikesher-rakshit",
+      "isbn": "9789348752567",
+      "title": "HRISHIKESH RAKSHIT",
+      "author": "ASHISH CHAKRABORTY",
+      "publisher": "Patrapath Prakashani",
+      "pages": 264,
+      "genres": [
+        "Novel Anthology",
+        "Detective Thriller"
+      ]
+    },
+    {
+      "id": "iswar-srishtir-prakkale",
+      "isbn": null,
+      "title": "ISWAR SRISHTIR PRAKKALE",
+      "author": "Mouli Kundu",
+      "publisher": "Patrapath Prakashani",
+      "pages": null,
+      "genres": null
+    },
+    {
+      "id": "itihas-noy",
+      "isbn": "9789348752741",
+      "title": "ITIHAS NOY",
+      "author": ":",
+      "publisher": "Patrapath Prakashani",
+      "pages": 248,
+      "genres": [
+        "Collection of Stories",
+        "Historical"
+      ]
+    },
+    {
+      "id": "pre-booking-itihaser-sandhane-major",
+      "isbn": "9789348752215",
+      "title": "ITIHASER SANDHANE MAJOR",
+      "author": "Krishnendu Bandyopadhyay",
+      "publisher": "Patrapath Prakashani",
+      "pages": 175,
+      "genres": [
+        "Novel",
+        "Adventure Thriller"
+      ]
+    },
+    {
+      "id": "kaiki",
+      "isbn": "9789348752154",
+      "title": "KAIKI",
+      "author": "Kido Okamoto ‍",
+      "publisher": "Patrapath Prakashani",
+      "pages": 200,
+      "genres": [
+        "Short Stories",
+        "Uncany | Horror"
+      ]
+    },
+    {
+      "id": "kalachand-seth-and-company-SKU-0267",
+      "isbn": "9788197735837",
+      "title": "KALACHAND SETH AND COMPANY",
+      "author": "TAPAS ROY",
+      "publisher": "Patrapath Prakashani",
+      "pages": 224,
+      "genres": [
+        "Novel",
+        "Historical | Social"
+      ]
+    },
+    {
+      "id": "kaler",
+      "isbn": null,
+      "title": "KALER OTOLE KOLIKATA",
+      "author": "SAYAN BHATTACHARJEE",
+      "publisher": "Patrapath Prakashani",
+      "pages": null,
+      "genres": null
+    },
+    {
+      "id": "kapalkundala",
+      "isbn": null,
+      "title": "KAPALKUNDALA",
+      "author": "Bankim Chandra Chattopadhyay :",
+      "publisher": "Patrapath Prakashani",
+      "pages": 168,
+      "genres": [
+        "Novel",
+        "Romantic"
+      ]
+    },
+    {
+      "id": "kolikatar-guptamath-SKU-0219",
+      "isbn": null,
+      "title": "KOLIKATAR GUPTAMATH",
+      "author": "BAIDURYYA SARKAR",
+      "publisher": "Patrapath Prakashani",
+      "pages": null,
+      "genres": null
+    },
+    {
+      "id": "lalbari-rahasya-SKU-0194",
+      "isbn": null,
+      "title": "LALBARI RAHASYA",
+      "author": "মনিরুল ইসলাম মল্লিক",
+      "publisher": "Patrapath Prakashani",
+      "pages": null,
+      "genres": null
+    },
+    {
+      "id": "lekhoker-handbook",
+      "isbn": "9789348752000",
+      "title": "LEKHOKER HANDBOOK",
+      "author": "Krishnendu Bandyopadhyay",
+      "publisher": "Patrapath Prakashani",
+      "pages": 304,
+      "genres": [
+        "Non-Fiction"
+      ]
+    },
+    {
+      "id": "mahakavyer-golpo-SKU-0195",
+      "isbn": "9789394716223",
+      "title": "MAHAKAVYER GOLPO",
+      "author": "Subrata Nandi Majoomder",
+      "publisher": "Patrapath Prakashani",
+      "pages": 136,
+      "genres": null
+    },
+    {
+      "id": "manasabijay-SKU-0272",
+      "isbn": null,
+      "title": "MANASABIJAY",
+      "author": "Suparno Sarkar",
+      "publisher": "Patrapath Prakashani",
+      "pages": null,
+      "genres": null
+    },
+    {
+      "id": "maranbehag",
+      "isbn": "9789348752017",
+      "title": "MARANBEHAG",
+      "author": "Adhish Misra",
+      "publisher": "Patrapath Prakashani",
+      "pages": 184,
+      "genres": [
+        "Novel",
+        "Detective Thriller"
+      ]
+    },
+    {
+      "id": "masterda",
+      "isbn": "9789348752406",
+      "title": "MASTERDA",
+      "author": "Ranit Bhowmik",
+      "publisher": "Patrapath Prakashani",
+      "pages": 160,
+      "genres": [
+        "Short Stories",
+        "Adventure"
+      ]
+    },
+    {
+      "id": "masterda-2",
+      "isbn": null,
+      "title": "MASTERDA 2",
+      "author": null,
+      "publisher": "Patrapath Prakashani",
+      "pages": null,
+      "genres": null
+    },
+    {
+      "id": "pre-booking-mastermind-chapter-1-carlos-the-jackal",
+      "isbn": null,
+      "title": "MASTERMIND : Chapter 1- Carlos The Jackal",
+      "author": "Anupam Brahma",
+      "publisher": "Patrapath Prakashani",
+      "pages": 280,
+      "genres": [
+        "Novel",
+        "Terrorist Thrillers"
+      ]
+    },
+    {
+      "id": "matrilok",
+      "isbn": "9789348752192",
+      "title": "MATRILOK",
+      "author": "মৃগাঙ্ক চক্রবর্তী",
+      "publisher": "Patrapath Prakashani",
+      "pages": 300,
+      "genres": [
+        "Novel",
+        "Folk-Fantasy"
+      ]
+    },
+    {
+      "id": "product-76466",
+      "isbn": "9789348752079",
+      "title": "MEGH PEON",
+      "author": "কেয়া চ্যাটার্জী",
+      "publisher": "Patrapath Prakashani",
+      "pages": 192,
+      "genres": [
+        "Novel",
+        "Love Story"
+      ]
+    },
+    {
+      "id": "mishawr-bibhishika",
+      "isbn": null,
+      "title": "MISHAWR BIBHISHIKA",
+      "author": ":",
+      "publisher": "Patrapath Prakashani",
+      "pages": null,
+      "genres": [
+        "Translated Short Stories",
+        "Horror"
+      ]
+    },
+    {
+      "id": "mritodeher-antarale-SKU-0263",
+      "isbn": "9788197735820",
+      "title": "MRITODEHER ANTARALE",
+      "author": "কেয়া চ্যাটার্জী",
+      "publisher": "Patrapath Prakashani",
+      "pages": 232,
+      "genres": [
+        "Novel",
+        "Thriller",
+        "Detective"
+      ]
+    },
+    {
+      "id": "mrityu-nishad",
+      "isbn": "9789348752307",
+      "title": "MRITYU NISHAD",
+      "author": "Abhinaba Roy",
+      "publisher": "Patrapath Prakashani",
+      "pages": 216,
+      "genres": [
+        "Novel",
+        "Spy Thriller"
+      ]
+    },
+    {
+      "id": "mrityur-rang-neel-SKU-0222",
+      "isbn": null,
+      "title": "MRITYUR RANG NEEL",
+      "author": "UPAMONYU RAY",
+      "publisher": "Patrapath Prakashani",
+      "pages": null,
+      "genres": null
+    },
+    {
+      "id": "nishit-rater-ata-SKU-0278",
+      "isbn": null,
+      "title": "NISHIT RATER ATAΝΚΑ",
+      "author": "SUDIPTA KAHALI",
+      "publisher": "Patrapath Prakashani",
+      "pages": null,
+      "genres": null
+    },
+    {
+      "id": "noni-kapaliker-panchatantra-SKU-0242",
+      "isbn": null,
+      "title": "NONI KAPALIKER PANCHATANTRA",
+      "author": "ASHISH CHAKRABORTY",
+      "publisher": "Patrapath Prakashani",
+      "pages": null,
+      "genres": null
+    },
+    {
+      "id": "obhishopto-puran-SKU-0269",
+      "isbn": null,
+      "title": "OBHISHOPTO PURAN",
+      "author": "Mriganka Chakraborty",
+      "publisher": "Patrapath Prakashani",
+      "pages": null,
+      "genres": null
+    },
+    {
+      "id": "paatal-lok",
+      "isbn": "9789348752062",
+      "title": "PAATAL LOK",
+      "author": "Ayan Makhal",
+      "publisher": "Patrapath Prakashani",
+      "pages": 144,
+      "genres": [
+        "Novel",
+        "Mythological Thriller"
+      ]
+    },
+    {
+      "id": "pakhi-sob-kore-rob-SKU-0208",
+      "isbn": "9789394716018",
+      "title": "PAKHI SOB KORE ROB",
+      "author": "KAMAL BASU",
+      "publisher": "Patrapath Prakashani",
+      "pages": 128,
+      "genres": [
+        "Short Stories",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "papchakra",
+      "isbn": "9789348752819",
+      "title": "PAPCHAKRA",
+      "author": "অংশুলা ব্যানার্জী",
+      "publisher": "Patrapath Prakashani",
+      "pages": 136,
+      "genres": [
+        "Novela",
+        "Mythological Horror"
+      ]
+    },
+    {
+      "id": "payal-sen-series-char-odhhay-SKU-0224",
+      "isbn": null,
+      "title": "Payal Sen Series— CHAR ODHHAY",
+      "author": "Mousumi Dutta",
+      "publisher": "Patrapath Prakashani",
+      "pages": null,
+      "genres": null
+    },
+    {
+      "id": "payal-sen-series-dwitiyo-ripu-SKU-0275",
+      "isbn": "9789348752031",
+      "title": "Payal Sen Series— DWITIYO RIPU",
+      "author": "Mousumi Dutta",
+      "publisher": "Patrapath Prakashani",
+      "pages": 169,
+      "genres": [
+        "Novel",
+        "Detective Thriller"
+      ]
+    },
+    {
+      "id": "ppp",
+      "isbn": "9789348752406",
+      "title": "Payal Sen Series— RAHASYA NOY",
+      "author": "Mousumi Dutta",
+      "publisher": "Patrapath Prakashani",
+      "pages": 224,
+      "genres": [
+        "Short Stories",
+        "Detective Thrilar"
+      ]
+    },
+    {
+      "id": "pazuzu",
+      "isbn": "9789348752383",
+      "title": "PAZUZU",
+      "author": "Manirul Islam Mollik",
+      "publisher": "Patrapath Prakashani",
+      "pages": 263,
+      "genres": [
+        "Novel",
+        "Maithologycal Horror"
+      ]
+    },
+    {
+      "id": "phire-chaao-dharmaraj-SKU-0044",
+      "isbn": "9789394716056",
+      "title": "PHIRE CHAAO DHARMARAJ",
+      "author": "AKHIL GHOSH",
+      "publisher": "Patrapath Prakashani",
+      "pages": 268,
+      "genres": [
+        "Novel",
+        "Mythological"
+      ]
+    },
+    {
+      "id": "phoenix-pakhir-dana",
+      "isbn": null,
+      "title": "PHOENIX PAKHIR DANA",
+      "author": "অয়ন মাখাল",
+      "publisher": "Patrapath Prakashani",
+      "pages": 176,
+      "genres": [
+        "Novel",
+        "Spy Thrilar"
+      ]
+    },
+    {
+      "id": "psycho-2-SKU-0274",
+      "isbn": null,
+      "title": "PSYCHO 2",
+      "author": "Riju Ganguli (Curetor)",
+      "publisher": "Patrapath Prakashani",
+      "pages": null,
+      "genres": null
+    },
+    {
+      "id": "rahasyamoy-manikeshwar-SKU-0254",
+      "isbn": "9789394716650",
+      "title": "RAHASYAMOY MANIKESHWAR",
+      "author": "Santanu Dasgupta",
+      "publisher": "Patrapath Prakashani",
+      "pages": 264,
+      "genres": [
+        "Novel",
+        "Info-Fiction",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "raygunakar-2",
+      "isbn": null,
+      "title": "RAYGUNAKAR",
+      "author": "TAPAS RAY",
+      "publisher": "Patrapath Prakashani",
+      "pages": 336,
+      "genres": null
+    },
+    {
+      "id": "robert-clive-er-diary",
+      "isbn": "9788197735899",
+      "title": "ROBERT CLIVE ER DIARY",
+      "author": "ANKITA SARKAR",
+      "publisher": "Patrapath Prakashani",
+      "pages": 184,
+      "genres": [
+        "Novel",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "robi-thakurer-bhootera-SKU-0259",
+      "isbn": "9789394716551",
+      "title": "ROBI THAKURER BHOOTERA",
+      "author": "Rabindranath Tagore",
+      "publisher": "Patrapath Prakashani",
+      "pages": 112,
+      "genres": [
+        "Short Steories",
+        "Horror"
+      ]
+    },
+    {
+      "id": "room-number-13",
+      "isbn": null,
+      "title": "ROOM NUMBER 13",
+      "author": ": :",
+      "publisher": "Patrapath Prakashani",
+      "pages": 216,
+      "genres": [
+        "Novel",
+        "Detective Thriller"
+      ]
+    },
+    {
+      "id": "rudra-series-1-operation-alpha-blue-2",
+      "isbn": "9789394716797",
+      "title": "Rudra Series 1— OPERATION ALPHA BLUE",
+      "author": "SIDDHARTHA PAL",
+      "publisher": "Patrapath Prakashani",
+      "pages": 168,
+      "genres": [
+        "Novel",
+        "Spy Thriller | Sifi"
+      ]
+    },
+    {
+      "id": "kathmandu-conspiracy",
+      "isbn": "9789348752109",
+      "title": "Rudra Series 2— KATHMANDU CONSPIRACY",
+      "author": "সিদ্ধার্থ পাল",
+      "publisher": "Patrapath Prakashani",
+      "pages": 288,
+      "genres": [
+        "Novel",
+        "Spy Thrilar"
+      ]
+    },
+    {
+      "id": "sahaj-gosai-SKU-0221",
+      "isbn": "9789394716759",
+      "title": "SAHAJ GOSAI",
+      "author": "TAPAS RAY",
+      "publisher": "Patrapath Prakashani",
+      "pages": 232,
+      "genres": [
+        "Novel",
+        "Biographical | Social"
+      ]
+    },
+    {
+      "id": "shankil-pathe-chakrabyuhe-SKU-0276",
+      "isbn": "9788197735875",
+      "title": "SHANKIL PATHE CHAKRABYUHE",
+      "author": "Suman Biswas",
+      "publisher": "Patrapath Prakashani",
+      "pages": 240,
+      "genres": [
+        "Novel",
+        "Adventure Thriller"
+      ]
+    },
+    {
+      "id": "shital-mrtiyur-chowa",
+      "isbn": "9789394716452",
+      "title": "SHITAL MRTIYUR CHOWA",
+      "author": "Suman Biswas",
+      "publisher": "Patrapath Prakashani",
+      "pages": 152,
+      "genres": [
+        "Novel",
+        "Adventure Thriller"
+      ]
+    },
+    {
+      "id": "shwet-morichikar-hatchani",
+      "isbn": "9789394716599",
+      "title": "SHWET MORICHIKAR HATCHANI",
+      "author": "Suman Biswas",
+      "publisher": "Patrapath Prakashani",
+      "pages": 204,
+      "genres": [
+        "Novel",
+        "Adventure Thriller"
+      ]
+    },
+    {
+      "id": "sindhu-kappal-rahasya-SKU-0279",
+      "isbn": null,
+      "title": "SINDHU KAPPAL RAHASYA",
+      "author": "Kaushik Gupta",
+      "publisher": "Patrapath Prakashani",
+      "pages": null,
+      "genres": null
+    },
+    {
+      "id": "sirajuddoular-pore",
+      "isbn": "9789348752291",
+      "title": "SIRAJUDDOULAR PORE",
+      "author": "ফারুক আব্দুল্লাহ",
+      "publisher": "Patrapath Prakashani",
+      "pages": 168,
+      "genres": [
+        "Non-Fiction",
+        "Historical"
+      ]
+    },
+    {
+      "id": "sukladhwaja-SKU-0266",
+      "isbn": "9789394716582",
+      "title": "SUKLADHWAJA",
+      "author": "Akhil Ghosh",
+      "publisher": "Patrapath Prakashani",
+      "pages": 136,
+      "genres": [
+        "Novel",
+        "Historical"
+      ]
+    },
+    {
+      "id": "the-curious-casebook-of-inspector-hanshichi",
+      "isbn": "9789348752475",
+      "title": "THE CURIOUS CASEBOOK OF INSPECTOR HANSHICHI 1",
+      "author": "Kido Okamoto ‍",
+      "publisher": "Patrapath Prakashani",
+      "pages": 216,
+      "genres": [
+        "Transleted",
+        "Detective Thriller"
+      ]
+    },
+    {
+      "id": "the-curious-casebook-of-inspector-hanshichi-2",
+      "isbn": "9789348752246",
+      "title": "THE CURIOUS CASEBOOK OF INSPECTOR HANSHICHI 2",
+      "author": "Kido Okamoto ‍",
+      "publisher": "Patrapath Prakashani",
+      "pages": 192,
+      "genres": [
+        "Transleted Short Stories",
+        "Detective Thriller"
+      ]
+    },
+    {
+      "id": "the-curious-casebook-of-inspector-hanshichi-3",
+      "isbn": "9789348752925",
+      "title": "THE CURIOUS CASEBOOK OF INSPECTOR HANSHICHI 3",
+      "author": "Kido Okamoto ‍",
+      "publisher": "Patrapath Prakashani",
+      "pages": 200,
+      "genres": [
+        "Transleted Short Stories",
+        "Detective Thriller"
+      ]
+    },
+    {
+      "id": "the-early-cases-of-akechi-kogoro",
+      "isbn": null,
+      "title": "THE EARLY CASES OF AKECHI KOGORO",
+      "author": "Edogawa Ranpo :",
+      "publisher": "Patrapath Prakashani",
+      "pages": null,
+      "genres": [
+        "Translated Short Stories",
+        "Detective Thriller"
+      ]
+    },
+    {
+      "id": "treasure-island-SKU-0174",
+      "isbn": "9789394716506",
+      "title": "TREASURE ISLAND",
+      "author": "ROBERT LOUIS STEVENSON ANGSHUMAN ROY (Translator)",
+      "publisher": "Patrapath Prakashani",
+      "pages": 304,
+      "genres": [
+        "Translated Novel",
+        "Advancher"
+      ]
+    },
+    {
+      "id": "uponyas-sangraha-SKU-0171",
+      "isbn": "9789394716025",
+      "title": "UPONYAS SANGRAHA",
+      "author": "BIKASH SARKAR",
+      "publisher": "Patrapath Prakashani",
+      "pages": 408,
+      "genres": [
+        "Novel",
+        "Social",
+        "Political",
+        "Thriller"
+      ]
+    }
+  ]
+}

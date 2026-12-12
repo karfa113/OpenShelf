@@ -1,0 +1,73 @@
+name: Daily publisher catalogue crawl
+
+on:
+  schedule:
+    # 02:30 UTC = 08:00 AM India Standard Time (UTC+05:30)
+    - cron: '30 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-publisher-crawlers
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Crawl Ananda Publishers
+        working-directory: boichitro-daily-crawler/ananda-crawler
+        run: |
+          pip install -r requirements.txt
+          python crawler.py
+
+      - name: Crawl Patra Bharati
+        working-directory: boichitro-daily-crawler/patrabharati-crawler
+        run: |
+          pip install -r requirements.txt
+          python crawler.py
+
+      - name: Crawl Patrapath
+        working-directory: boichitro-daily-crawler/patrapath-crawler
+        run: |
+          pip install -r requirements.txt
+          python crawler.py
+
+      - name: Crawl Boichitro and enrich Patra Bharati records
+        working-directory: boichitro-daily-crawler/boichitro-crawler
+        run: |
+          pip install -r requirements.txt
+          python crawler.py
+          python patrabharati_sync.py --apply --refresh
+
+      - name: Copy catalogues into the app's assets
+        if: always()
+        run: |
+          cp boichitro-daily-crawler/ananda-crawler/ananda.json assets/catalogues/ananda.json
+          cp boichitro-daily-crawler/patrabharati-crawler/patrabharati.json assets/catalogues/patrabharati.json
+          cp boichitro-daily-crawler/patrapath-crawler/patrapath.json assets/catalogues/patrapath.json
+          cp boichitro-daily-crawler/boichitro-crawler/boichitro.json assets/catalogues/boichitro.json
+
+      - name: Commit updated catalogues
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add boichitro-daily-crawler/*/*.json assets/catalogues/*.json
+          if git diff --cached --quiet; then
+            echo "No catalogue changes to commit."
+          else
+            git commit -m "chore: update publisher catalogues"
+            git push
+          fi

@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:home_widget/home_widget.dart';
 
 import '../models/book.dart';
+import '../services/isbn_utils.dart';
 import '../services/storage_service.dart';
 
 class LibraryFilter {
@@ -150,6 +151,20 @@ class LibraryProvider extends ChangeNotifier {
     final s = _storage;
     if (s == null) return;
     await s.removeBook(id);
+  }
+
+  /// Finds an existing book with the same ISBN, ignoring [excludeId] so an
+  /// edit of the same record does not count as a duplicate.
+  Book? findByIsbn(String rawIsbn, {String? excludeId}) {
+    final target = IsbnUtils.toIsbn13(rawIsbn);
+    if (target == null) return null;
+    for (final book in _books) {
+      if (book.id == excludeId) continue;
+      final stored = book.isbn;
+      if (stored == null) continue;
+      if (IsbnUtils.toIsbn13(stored) == target) return book;
+    }
+    return null;
   }
 
   Future<void> moveTbrToLibrary(String id) async {

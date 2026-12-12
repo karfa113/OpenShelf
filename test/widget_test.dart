@@ -11,6 +11,7 @@ void main() {
       genres: ['Sci-Fi', 'Classic'],
       alreadyRead: true,
       dateRead: DateTime(2026, 1, 1),
+      isbn: '9780306406157',
     );
     final round = Book.fromJson(original.toJson());
     expect(round.id, original.id);
@@ -22,6 +23,7 @@ void main() {
     expect(round.alreadyRead, true);
     expect(round.dateRead, DateTime(2026, 1, 1));
     expect(round.isTBR, false);
+    expect(round.isbn, '9780306406157');
   });
 
   test('Book.copyWith updates only specified fields', () {

@@ -308,7 +308,7 @@ class _LabeledField extends StatelessWidget {
                 ),
               ),
               const Spacer(),
-              if (trailing != null) trailing!,
+              ?trailing,
             ],
           ),
         ),

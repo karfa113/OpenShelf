@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -9,6 +11,7 @@ import 'providers/library_provider.dart';
 import 'providers/theme_provider.dart';
 import 'screens/auth_gate.dart';
 import 'services/firestore_storage_service.dart';
+import 'services/metadata/catalogue_store.dart';
 import 'theme/app_theme.dart';
 
 Future<void> main() async {
@@ -26,6 +29,10 @@ Future<void> main() async {
 
   final theme = ThemeProvider();
   await theme.load();
+
+  // Refresh the publisher catalogues in the background (at most once a day).
+  // Lookups keep working with the cached/bundled copies while it runs.
+  unawaited(CatalogueStore().refreshIfStale());
 
   runApp(LibraryManualApp(theme: theme));
 }

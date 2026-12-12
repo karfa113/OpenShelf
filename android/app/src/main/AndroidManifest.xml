@@ -1,6 +1,9 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <!-- Required to fetch fonts from the internet in release mode -->
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Required to scan ISBN barcodes with the device camera -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
 
     <application
         android:label="OpenShelf"

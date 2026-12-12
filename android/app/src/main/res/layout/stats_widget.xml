@@ -3,29 +3,22 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="#F21A1A1A"
-    android:padding="18dp">
+    android:background="#1A1A1A"
+    android:padding="16dp">
 
-    <!-- Header -->
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="MY LIBRARY"
-        android:textColor="#FF888888"
+        android:textColor="#888888"
         android:textSize="10sp"
-        android:letterSpacing="0.12"
-        android:fontFamily="@font/space_grotesk"
-        android:layout_marginBottom="12dp" />
+        android:layout_marginBottom="10dp" />
 
-    <!-- Stats row -->
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"
-        android:orientation="horizontal"
-        android:gravity="center_vertical">
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
 
-        <!-- Total Books -->
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"
@@ -37,30 +30,18 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="—"
-                android:textColor="#FFFFFFFF"
-                android:textSize="30sp"
-                android:fontFamily="@font/space_grotesk"
-                android:textStyle="bold"
-                android:lineSpacingMultiplier="1.0" />
+                android:textColor="#FFFFFF"
+                android:textSize="28sp"
+                android:textStyle="bold" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="books"
-                android:textColor="#FF666666"
-                android:textSize="11sp"
-                android:fontFamily="@font/space_grotesk"
-                android:layout_marginTop="2dp" />
+                android:textColor="#666666"
+                android:textSize="11sp" />
         </LinearLayout>
 
-        <!-- Divider -->
-        <View
-            android:layout_width="1dp"
-            android:layout_height="36dp"
-            android:background="#FF333333"
-            android:layout_marginHorizontal="8dp" />
-
-        <!-- Read -->
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"
@@ -72,29 +53,18 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="—"
-                android:textColor="#FFD4E6C3"
-                android:textSize="30sp"
-                android:fontFamily="@font/space_grotesk"
+                android:textColor="#D4E6C3"
+                android:textSize="28sp"
                 android:textStyle="bold" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="read"
-                android:textColor="#FF666666"
-                android:textSize="11sp"
-                android:fontFamily="@font/space_grotesk"
-                android:layout_marginTop="2dp" />
+                android:textColor="#666666"
+                android:textSize="11sp" />
         </LinearLayout>
 
-        <!-- Divider -->
-        <View
-            android:layout_width="1dp"
-            android:layout_height="36dp"
-            android:background="#FF333333"
-            android:layout_marginHorizontal="8dp" />
-
-        <!-- TBR -->
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"
@@ -106,21 +76,17 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="—"
-                android:textColor="#FFFFD580"
-                android:textSize="30sp"
-                android:fontFamily="@font/space_grotesk"
+                android:textColor="#FFD580"
+                android:textSize="28sp"
                 android:textStyle="bold" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="to read"
-                android:textColor="#FF666666"
-                android:textSize="11sp"
-                android:fontFamily="@font/space_grotesk"
-                android:layout_marginTop="2dp" />
+                android:textColor="#666666"
+                android:textSize="11sp" />
         </LinearLayout>
 
     </LinearLayout>
-
 </LinearLayout>
