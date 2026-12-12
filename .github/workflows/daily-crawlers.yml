@@ -51,13 +51,9 @@ jobs:
           python crawler.py
           python patrabharati_sync.py --apply --refresh
 
-      - name: Copy catalogues into the app's assets
+      - name: Sync catalogues into the app's assets
         if: always()
-        run: |
-          cp boichitro-daily-crawler/ananda-crawler/ananda.json assets/catalogues/ananda.json
-          cp boichitro-daily-crawler/patrabharati-crawler/patrabharati.json assets/catalogues/patrabharati.json
-          cp boichitro-daily-crawler/patrapath-crawler/patrapath.json assets/catalogues/patrapath.json
-          cp boichitro-daily-crawler/boichitro-crawler/boichitro.json assets/catalogues/boichitro.json
+        run: python boichitro-daily-crawler/sync_assets.py
 
       - name: Commit updated catalogues
         if: always()

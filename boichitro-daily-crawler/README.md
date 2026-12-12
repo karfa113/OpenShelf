@@ -31,6 +31,16 @@ python lookup.py            # prompts for an ISBN
 
 New publisher folders are picked up automatically as soon as they contain `<name>-crawler/<name>.json` - no configuration needed.
 
+## Sync into the app assets
+
+The Flutter app bundles these catalogues from `assets/catalogues/`. After running any crawler, copy the fresh JSON across:
+
+```bash
+python boichitro-daily-crawler/sync_assets.py
+```
+
+It copies every `<name>-crawler/<name>.json` to `assets/catalogues/<name>.json` (skipping caches and unchanged files). The daily GitHub Actions workflow runs it automatically after crawling.
+
 Run its tests from the repository root:
 
 ```bash
