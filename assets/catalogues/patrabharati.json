@@ -1,9 +1,9 @@
 {
   "source": "https://www.patrabharati.com",
-  "last_synced_at": "2026-12-12T04:30:24+00:00",
-  "total_books": 747,
-  "new_books_this_run": 747,
-  "updated_books_this_run": 0,
+  "last_synced_at": "2026-12-13T16:22:25+00:00",
+  "total_books": 750,
+  "new_books_this_run": 3,
+  "updated_books_this_run": 747,
   "books": [
     {
       "id": "16ana-bhoy-bengali-horror-book",
@@ -167,6 +167,17 @@
       "pages": 160,
       "genres": [
         "Romance"
+      ]
+    },
+    {
+      "id": "achinpur",
+      "isbn": "9789394913509",
+      "title": "Achinpur",
+      "author": "Humayun Ahmed",
+      "publisher": "Patra Bharati",
+      "pages": 72,
+      "genres": [
+        "Literary Fiction"
       ]
     },
     {
@@ -2995,6 +3006,17 @@
       ]
     },
     {
+      "id": "golapsundari",
+      "isbn": "9788168847989",
+      "title": "Golapsundari",
+      "author": "Rohan Roy",
+      "publisher": "Patra Bharati",
+      "pages": 284,
+      "genres": [
+        "Historical Fiction"
+      ]
+    },
+    {
       "id": "golpo-bole-bharat-dinesh-chandra-chattopadhyay",
       "isbn": "9788197192333",
       "title": "Golpo Bole Bharat",
@@ -4449,23 +4471,23 @@
       ]
     },
     {
-      "id": "kishore-kalpabigyan-samagra-syed-mustafa-siraj",
-      "isbn": "9788183743174",
-      "title": "Kishore Kalpabigyan Samagra",
-      "author": "Syed Mustafa Siraj",
-      "publisher": "Patra Bharati",
-      "pages": 495,
-      "genres": [
-        "Science Fiction"
-      ]
-    },
-    {
       "id": "kishore-kalpabigyan-samagra-sunil-gangopadhyay",
       "isbn": "9788183741576",
       "title": "Kishore Kalpabigyan Samagra",
       "author": "Sunil Gangopadhyay",
       "publisher": "Patra Bharati",
       "pages": 359,
+      "genres": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "id": "kishore-kalpabigyan-samagra-syed-mustafa-siraj",
+      "isbn": "9788183743174",
+      "title": "Kishore Kalpabigyan Samagra",
+      "author": "Syed Mustafa Siraj",
+      "publisher": "Patra Bharati",
+      "pages": 495,
       "genres": [
         "Science Fiction"
       ]
@@ -7687,6 +7709,17 @@
       "pages": 136,
       "genres": [
         "Essays & Non-Fiction"
+      ]
+    },
+    {
+      "id": "tara-teen-jon",
+      "isbn": "9789394913516",
+      "title": "Tara Teen Jon",
+      "author": "Humayun Ahmed",
+      "publisher": "Patra Bharati",
+      "pages": 80,
+      "genres": [
+        "Science Fiction"
       ]
     },
     {
