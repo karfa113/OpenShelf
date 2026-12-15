@@ -1,9 +1,9 @@
 {
   "source": "https://boichitro.in",
-  "last_synced_at": "2026-12-14T17:54:53+00:00",
-  "total_books": 26169,
-  "new_books_this_run": 121,
-  "updated_books_this_run": 26048,
+  "last_synced_at": "2026-12-15T22:03:25+00:00",
+  "total_books": 26284,
+  "new_books_this_run": 116,
+  "updated_books_this_run": 26168,
   "books": [
     {
       "id": "103221",
@@ -313,7 +313,7 @@
       "isbn": null,
       "title": "15 TI PRAPTOBAYASKO GALPO",
       "author": "SAYANTANI PUTATANDU",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -3303,11 +3303,22 @@
       ]
     },
     {
+      "id": "365437",
+      "isbn": "9788168742284",
+      "title": "Aamader Lajuk Kabita",
+      "author": "Ranjit Das",
+      "publisher": "Pratibhas",
+      "pages": 40,
+      "genres": [
+        "Poetry"
+      ]
+    },
+    {
       "id": "217638",
       "isbn": null,
       "title": "Aamake Kashmir Bhebe",
       "author": "BABY SAU",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 72,
       "genres": [
         "Society & Social Sciences Sports"
@@ -4976,7 +4987,7 @@
       "isbn": null,
       "title": "Abbasnama",
       "author": "Papri Guha Neogi",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 64,
       "genres": [
         "Language, Linguistics & Writing"
@@ -7597,6 +7608,18 @@
       ]
     },
     {
+      "id": "365319",
+      "isbn": null,
+      "title": "Adhar Manan",
+      "author": "Karna Shil",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery",
+        "Horror"
+      ]
+    },
+    {
       "id": "232027",
       "isbn": "9788172156060",
       "title": "Adhar Manik",
@@ -8608,6 +8631,18 @@
       ]
     },
     {
+      "id": "365374",
+      "isbn": "9788169435741",
+      "title": "Adrishya Chhayar Autograph",
+      "author": "Sri Sadyojat Chakladar",
+      "publisher": "Deep Prakashan",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery",
+        "Horror"
+      ]
+    },
+    {
       "id": "284958",
       "isbn": null,
       "title": "Adrishya Chokh O Ar Koyekti",
@@ -9498,7 +9533,7 @@
       "isbn": null,
       "title": "Age Ki Sundor Din Kataitam",
       "author": "SHYAMAL KANTI DAS",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 80,
       "genres": [
         "Literature & Fiction"
@@ -9509,7 +9544,7 @@
       "isbn": null,
       "title": "Age Ki Sundor Din Kataitam",
       "author": "Shyamalkanti Das",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -10939,6 +10974,17 @@
       ]
     },
     {
+      "id": "365545",
+      "isbn": "9788199924499",
+      "title": "Agyatabase",
+      "author": "Abhijit Choudhury",
+      "publisher": "Pratibhas",
+      "pages": 256,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "51391",
       "isbn": null,
       "title": "AGYATBAS",
@@ -11079,6 +11125,17 @@
       "pages": null,
       "genres": [
         "History"
+      ]
+    },
+    {
+      "id": "365583",
+      "isbn": "9788199811409",
+      "title": "Ahir Bhairab",
+      "author": "Rabin Chakraborty",
+      "publisher": "Pratibhas",
+      "pages": null,
+      "genres": [
+        "Poetry"
       ]
     },
     {
@@ -15882,7 +15939,7 @@
       "isbn": null,
       "title": "Amar Bob Marley",
       "author": "Rita Marley",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 232,
       "genres": [
         "Poetry"
@@ -16321,7 +16378,7 @@
       "isbn": null,
       "title": "Amar Jiban Ranger Tash",
       "author": "Ranjan Bandyopadhyay",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -16535,6 +16592,17 @@
       "pages": null,
       "genres": [
         "Historical Fiction"
+      ]
+    },
+    {
+      "id": "365455",
+      "isbn": "9788168742208",
+      "title": "Amar Kono Debota Nai",
+      "author": "Amitabha Mukhopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 176,
+      "genres": [
+        "Poetry"
       ]
     },
     {
@@ -16900,7 +16968,7 @@
       "isbn": null,
       "title": "Amar Schoolbela",
       "author": "Antara Dan",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 160,
       "genres": [
         "Literature & Fiction"
@@ -22160,7 +22228,7 @@
       "isbn": null,
       "title": "Ankojanmo O Annanyo",
       "author": "Amrita Bhattacharya",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 198,
       "genres": [
         "Society & Social Sciences Sports"
@@ -22483,7 +22551,7 @@
       "isbn": null,
       "title": "Antaral",
       "author": "Tathagata Mukhopadhyay",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 376,
       "genres": [
         "Literature & Fiction"
@@ -23157,6 +23225,18 @@
       "pages": null,
       "genres": [
         "Biographies, Diaries & True Accounts"
+      ]
+    },
+    {
+      "id": "365620",
+      "isbn": "9788168429840",
+      "title": "Antonionir Cine-Jogot",
+      "author": "Rudra Arif",
+      "publisher": "Pratibhas",
+      "pages": 408,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Theatre & Drama"
       ]
     },
     {
@@ -23937,7 +24017,7 @@
       "isbn": null,
       "title": "Anweshon O Bishleshon 2",
       "author": "Allen Ginsberg",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 192,
       "genres": [
         "Biographies, Diaries & True Accounts"
@@ -24268,6 +24348,18 @@
       ]
     },
     {
+      "id": "365301",
+      "isbn": null,
+      "title": "Anyo Bibhutibhushan",
+      "author": "Shashwati Mondal",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "272374",
       "isbn": "9788198698537",
       "title": "Anyo Konokhane",
@@ -24563,6 +24655,17 @@
       "author": "Bhaktiprasad Mallick",
       "publisher": "Deys Publishing",
       "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365606",
+      "isbn": "9788199747296",
+      "title": "Aparadh Manastatya-Katha: Saradindu O Satyajiter Kathan Biswa",
+      "author": "Aparna Sahana",
+      "publisher": "Pratibhas",
+      "pages": 544,
       "genres": [
         "Literature & Fiction"
       ]
@@ -25233,6 +25336,17 @@
       "genres": [
         "Horror",
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365537",
+      "isbn": "9788168429826",
+      "title": "Aponjonera",
+      "author": "Soumitra Mitra",
+      "publisher": "Pratibhas",
+      "pages": 192,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
       ]
     },
     {
@@ -26396,7 +26510,7 @@
       "isbn": null,
       "title": "Arial Khan",
       "author": "Mashrur Arefin",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 144,
       "genres": [
         "Literature & Fiction"
@@ -26843,7 +26957,7 @@
       "isbn": null,
       "title": "Aro Dao Pran",
       "author": "SAYANTANI PUTATANDU",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -27744,6 +27858,19 @@
       "genres": [
         "Literature & Fiction",
         "Romance"
+      ]
+    },
+    {
+      "id": "365223",
+      "isbn": null,
+      "title": "Asamapta",
+      "author": "Sathi Das",
+      "publisher": "Lalmati Publishers",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Romance",
+        "Society & Social Sciences Sports"
       ]
     },
     {
@@ -31025,7 +31152,7 @@
       "isbn": null,
       "title": "Atmahatyar Adhikar O Onannya Sanad",
       "author": "Manabendra Bandyapadhyay",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 408,
       "genres": [
         "Literature & Fiction"
@@ -32521,6 +32648,17 @@
       "pages": null,
       "genres": [
         "Health, Family & Personal Development"
+      ]
+    },
+    {
+      "id": "365214",
+      "isbn": null,
+      "title": "Baby Food",
+      "author": "Amit Dutta",
+      "publisher": "Smell of Books",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery"
       ]
     },
     {
@@ -35709,7 +35847,7 @@
       "isbn": null,
       "title": "BANGA MAHILAR JAPAN JATRA",
       "author": "HARIPRAVA TAKEDA",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 80,
       "genres": []
     },
@@ -37045,7 +37183,7 @@
       "isbn": null,
       "title": "Bangla Adhunik Kobitay Kobi Samar Sen O Tar Uttaradhikar Sandhan",
       "author": "Ashutosh Biswas",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 248,
       "genres": [
         "Language, Linguistics & Writing"
@@ -38724,7 +38862,7 @@
       "isbn": null,
       "title": "Bangla Upanyaser Rupkalpa O Prajukti",
       "author": "KARTICK LAHIRI",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -38966,7 +39104,7 @@
       "isbn": null,
       "title": "Bangladesher Kathasahitya : Fire Dekha Panchash Bachar (1972-2021)",
       "author": "বাংলাদেশের কথাসাহিত্য : ফিরে দেখা পঞ্চাশ বছর(১৯৭২-২০২১)",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 440,
       "genres": [
         "Literature & Fiction"
@@ -41671,6 +41809,18 @@
       ]
     },
     {
+      "id": "365588",
+      "isbn": "9788168429758",
+      "title": "Bardhaman Kemon Aacho",
+      "author": "Swapankumar Bandyopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 160,
+      "genres": [
+        "History",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "270534",
       "isbn": null,
       "title": "Bardhaman Rajporibarer Sanskriti Charcha",
@@ -42002,6 +42152,17 @@
       ]
     },
     {
+      "id": "365652",
+      "isbn": "9788199924406",
+      "title": "Barnandher Rastapar",
+      "author": "Sudeshna Maitra",
+      "publisher": "Pratibhas",
+      "pages": 56,
+      "genres": [
+        "Poetry"
+      ]
+    },
+    {
       "id": "65027",
       "isbn": null,
       "title": "Barnaparichay Primary TET Gyan Siksha with Practice Sets (Bengali Version)",
@@ -42323,6 +42484,17 @@
       "pages": 460,
       "genres": [
         "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "365645",
+      "isbn": "9788168429765",
+      "title": "Baro Theke Chhabbish",
+      "author": "Amitabh Samajpati",
+      "publisher": "Pratibhas",
+      "pages": 96,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
       ]
     },
     {
@@ -42992,7 +43164,7 @@
       "isbn": null,
       "title": "BASTOBATA O BANGLA UPANYAS",
       "author": "KARTICK LAHIRI",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -44523,7 +44695,7 @@
       "isbn": null,
       "title": "Bengla Bhasatatwa Charcha : 1947 Porjonto",
       "author": "Mostafa Mohameed",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 144,
       "genres": [
         "Language, Linguistics & Writing"
@@ -49493,6 +49665,18 @@
       ]
     },
     {
+      "id": "365564",
+      "isbn": "9788168429819",
+      "title": "Bhaskar Bipin Goswami",
+      "author": "prasanta dawn",
+      "publisher": "Pratibhas",
+      "pages": 176,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "History"
+      ]
+    },
+    {
       "id": "232557",
       "isbn": null,
       "title": "Bhaskar Chakroborty Smarane",
@@ -49980,6 +50164,17 @@
       "pages": 152,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365528",
+      "isbn": "9788168429833",
+      "title": "Bhishmodeber Jibon O Sangit",
+      "author": "prasanta dawn",
+      "publisher": "Pratibhas",
+      "pages": 144,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
       ]
     },
     {
@@ -51091,6 +51286,17 @@
       "title": "Bhoy 21",
       "author": "Sanchari Bhattacharya",
       "publisher": "Anurag Prakashani",
+      "pages": null,
+      "genres": [
+        "Horror"
+      ]
+    },
+    {
+      "id": "365277",
+      "isbn": null,
+      "title": "Bhoy Abaha",
+      "author": "Mahua Banerjee",
+      "publisher": "Ekalavya Prakashan",
       "pages": null,
       "genres": [
         "Horror"
@@ -52250,7 +52456,7 @@
       "isbn": null,
       "title": "Bhubandangar Kinkar",
       "author": "ABIR MUKHERJEE",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 72,
       "genres": [
         "Theatre & Drama"
@@ -54282,6 +54488,17 @@
       "pages": 296,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365255",
+      "isbn": null,
+      "title": "Bichitropotro – Jamjamat Jatayu Sankhya",
+      "author": "Ayan Chattopadhay, Soukhyakanti Dutta, Souradeep Bandyopadhyay",
+      "publisher": "Bichitrapatra Granthan Bibhag",
+      "pages": null,
+      "genres": [
+        "Magazine"
       ]
     },
     {
@@ -58967,6 +59184,17 @@
       ]
     },
     {
+      "id": "365227",
+      "isbn": null,
+      "title": "Bishu Chandaler Thaan",
+      "author": "KARNA SIL",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Horror"
+      ]
+    },
+    {
       "id": "288607",
       "isbn": null,
       "title": "Bishu Goenda: Prothom Porbo",
@@ -61464,6 +61692,29 @@
       ]
     },
     {
+      "id": "365285",
+      "isbn": null,
+      "title": "Bojre Tomar Baje Bashi",
+      "author": "Semanti Mukhopadhyay",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365237",
+      "isbn": null,
+      "title": "Bojre Tomar Baje Bashi 2",
+      "author": "Semanti Mukhopadhyay",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Religion & Spirituality"
+      ]
+    },
+    {
       "id": "241783",
       "isbn": null,
       "title": "Bok Bokom",
@@ -61652,6 +61903,17 @@
       ]
     },
     {
+      "id": "365238",
+      "isbn": null,
+      "title": "Bondho Ghorer Andhokare",
+      "author": "Paramita Ghosh",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery"
+      ]
+    },
+    {
       "id": "101702",
       "isbn": null,
       "title": "BONDHU RUMAL",
@@ -61798,6 +62060,17 @@
       "genres": [
         "Literature & Fiction",
         "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "365310",
+      "isbn": null,
+      "title": "Bonger Dakat",
+      "author": "Ankan Mukhopadhyay",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery"
       ]
     },
     {
@@ -62154,6 +62427,17 @@
       "pages": 199,
       "genres": [
         "Historical Fiction"
+      ]
+    },
+    {
+      "id": "365576",
+      "isbn": "9788168429871",
+      "title": "Borheser Cinema Duniya",
+      "author": "Chandi Mukhopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 144,
+      "genres": [
+        "Arts, Film & Photography"
       ]
     },
     {
@@ -68324,7 +68608,7 @@
       "isbn": null,
       "title": "Chalachitra, Samaj O Satyajit Roy",
       "author": "Amitava Chattopadhyay",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 552,
       "genres": [
         "Literature & Fiction"
@@ -68406,6 +68690,17 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365634",
+      "isbn": "9788199924437",
+      "title": "Chalachitrer Sandhane Mrinal Sen",
+      "author": "Manabendra Nath Saha",
+      "publisher": "Pratibhas",
+      "pages": 256,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
       ]
     },
     {
@@ -69002,7 +69297,7 @@
       "isbn": null,
       "title": "Chandan Roshni",
       "author": "Mohit Kamal",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -69878,6 +70173,18 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365328",
+      "isbn": null,
+      "title": "Chandrakuhak",
+      "author": "Karna Shil",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery",
+        "Horror"
       ]
     },
     {
@@ -70785,7 +71092,7 @@
       "isbn": null,
       "title": "Charles Baudelaire",
       "author": "MOLOY CHOUDHURY",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 80,
       "genres": [
         "Literature & Fiction"
@@ -73255,6 +73562,17 @@
       ]
     },
     {
+      "id": "365658",
+      "isbn": "9788199811454",
+      "title": "Chhay Chalochitrakar",
+      "author": "Chandi Mukhopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 192,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
+      ]
+    },
+    {
       "id": "60040",
       "isbn": null,
       "title": "Chhay ll Shubhrakanti Kar",
@@ -74633,6 +74951,17 @@
       ]
     },
     {
+      "id": "365577",
+      "isbn": "9788199811409",
+      "title": "Chhuye Thako Andhakar",
+      "author": "Indrajit Samanta",
+      "publisher": "Pratibhas",
+      "pages": 64,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "330158",
       "isbn": "9788196899554",
       "title": "Chi Chi-r Rupkatha",
@@ -74843,7 +75172,7 @@
       "isbn": null,
       "title": "Chilekothar Sepai",
       "author": "Akhtaruzzaman Elias",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -76335,7 +76664,7 @@
       "isbn": "9789384265816",
       "title": "CHOBI NIYE CHOBIR DESHE",
       "author": "Dilip Das",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 179,
       "genres": [
         "Literature & Fiction"
@@ -79678,6 +80007,17 @@
       ]
     },
     {
+      "id": "365553",
+      "isbn": "9788168429901",
+      "title": "Cinemar Deshbhag",
+      "author": "Chandi Mukhopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 184,
+      "genres": [
+        "Arts, Film & Photography"
+      ]
+    },
+    {
       "id": "60186",
       "isbn": null,
       "title": "Cinemar Itibrittanta ll Partha Raha",
@@ -79785,7 +80125,7 @@
       "isbn": null,
       "title": "Cinewala 3",
       "author": "Rudra Arif",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 360,
       "genres": [
         "Arts, Film & Photography"
@@ -79796,7 +80136,7 @@
       "isbn": null,
       "title": "Cinewala 4",
       "author": "Rudra Arif",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 272,
       "genres": [
         "Arts, Film & Photography"
@@ -79857,6 +80197,18 @@
       "pages": 227,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365360",
+      "isbn": null,
+      "title": "Citius",
+      "author": "ASHOK CHATTOPADHYAY",
+      "publisher": "D M Library",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Sports"
       ]
     },
     {
@@ -84451,7 +84803,7 @@
       "isbn": null,
       "title": "Dambru",
       "author": "Amrita Bhattacharya",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 192,
       "genres": [
         "Literature & Fiction"
@@ -87637,7 +87989,7 @@
       "isbn": null,
       "title": "Deepak Mazumdar Ekjone",
       "author": "দীপক মজুমদার একজনই",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 144,
       "genres": [
         "Biographies, Diaries & True Accounts"
@@ -88310,7 +88662,7 @@
       "isbn": null,
       "title": "Desh Bidesher Sahitya (Part-II)",
       "author": "Manjubhash Mitra",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 464,
       "genres": [
         "Literature & Fiction"
@@ -90234,7 +90586,7 @@
       "isbn": null,
       "title": "Dharmatito",
       "author": "Amrita Bhattacharya",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 144,
       "genres": [
         "Crime, Thriller & Mystery"
@@ -90436,6 +90788,17 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365667",
+      "isbn": "9788199811485",
+      "title": "Dhirendranather Diary: Potoldanga Theke Jibandeep",
+      "author": "Shyamashree Biswas Sengupta",
+      "publisher": "Pratibhas",
+      "pages": 136,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
       ]
     },
     {
@@ -94405,6 +94768,17 @@
       ]
     },
     {
+      "id": "365442",
+      "isbn": "9788168429000",
+      "title": "Dujonei Rabi Babu Dujonei Atulprasad",
+      "author": "Shyamalkanti Das",
+      "publisher": "Pratibhas",
+      "pages": 80,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
+      ]
+    },
+    {
       "id": "66795",
       "isbn": null,
       "title": "DUKHE KEORA",
@@ -94535,6 +94909,17 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365610",
+      "isbn": "9788168429888",
+      "title": "Duniya Kapano 100 Cinema",
+      "author": "Chandi Mukhopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 320,
+      "genres": [
+        "Theatre & Drama"
       ]
     },
     {
@@ -97559,6 +97944,17 @@
       ]
     },
     {
+      "id": "365498",
+      "isbn": "9788199924475",
+      "title": "Ei Shatabdir Premer Kabita",
+      "author": "Dipak Ray, Sunil Gangopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 1050,
+      "genres": [
+        "Poetry"
+      ]
+    },
+    {
       "id": "57778",
       "isbn": null,
       "title": "Ei Shataker Bangla Kabita ll Mrityunjoy Sen",
@@ -99231,6 +99627,17 @@
       ]
     },
     {
+      "id": "365258",
+      "isbn": null,
+      "title": "Ek-e Rahasya Dui-e Romancha",
+      "author": "Shankar Chatterjee",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery"
+      ]
+    },
+    {
       "id": "102031",
       "isbn": null,
       "title": "EK-KURI PACCHANDER PRABANDHA",
@@ -99746,6 +100153,28 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365429",
+      "isbn": "9788168742260",
+      "title": "Ekbar Bolo Amay Uttam Kumar 2",
+      "author": "Bijesh Saha, Chandi Mukhopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 752,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
+      ]
+    },
+    {
+      "id": "365475",
+      "isbn": "9788168742215",
+      "title": "Ekbar Bolo Amay Uttamkumar 1",
+      "author": "Bijesh Saha, Samarendra Das",
+      "publisher": "Pratibhas",
+      "pages": 752,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
       ]
     },
     {
@@ -100655,7 +101084,7 @@
       "isbn": null,
       "title": "Ekshoti Shrutinatak (1st Part)",
       "author": "Dilip Kumar Mitra",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 352,
       "genres": [
         "Theatre & Drama"
@@ -100666,7 +101095,7 @@
       "isbn": null,
       "title": "Ekshoti Shrutinatak (2nd Part)",
       "author": "Dilip Kumar Mitra",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 384,
       "genres": [
         "Theatre & Drama"
@@ -100677,7 +101106,7 @@
       "isbn": null,
       "title": "Ekshoti Shrutinatak (3rd part)",
       "author": "Dilip Kumar Mitra",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 368,
       "genres": [
         "Theatre & Drama"
@@ -100688,7 +101117,7 @@
       "isbn": null,
       "title": "Ekshoti Shrutinatak (4th Part)",
       "author": "Dilip Kumar Mitra",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 336,
       "genres": [
         "Theatre & Drama"
@@ -100878,7 +101307,7 @@
       "isbn": null,
       "title": "Ekti Golapi O Ekti Badami, Dui Nayiker Kahini",
       "author": "Ranjan Bandyopadhyay",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 120,
       "genres": [
         "Literature & Fiction"
@@ -102195,7 +102624,7 @@
       "isbn": "9788196966836",
       "title": "Eso Paap Kori",
       "author": "Himabanta bandyopadhyay",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Humour",
@@ -102255,6 +102684,17 @@
       "pages": 160,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365294",
+      "isbn": null,
+      "title": "Espionage : Spy Thriller",
+      "author": "Sagarika Roy",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery"
       ]
     },
     {
@@ -102370,7 +102810,7 @@
     {
       "id": "78838",
       "isbn": null,
-      "title": "Eto Kotha Kisher ?",
+      "title": "Eto Kotha Kisher?",
       "author": "Pabitra Sarkar",
       "publisher": "Patra Bharati",
       "pages": 152,
@@ -105549,6 +105989,17 @@
       ]
     },
     {
+      "id": "365595",
+      "isbn": "9788168429925",
+      "title": "Francois Truffaut",
+      "author": "Chandi Mukhopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 224,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
+      ]
+    },
+    {
       "id": "102463",
       "isbn": null,
       "title": "FRANCOIS TRUFFAUT",
@@ -105557,6 +106008,17 @@
       "pages": 201,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365550",
+      "isbn": "9788168429857",
+      "title": "Francois Truffaut: Prem O Dehogrostho Filmmaker",
+      "author": "Rudra Arif",
+      "publisher": "Pratibhas",
+      "pages": 256,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
       ]
     },
     {
@@ -106493,7 +106955,7 @@
       "isbn": null,
       "title": "Gadya Samagra Vol 2",
       "author": "Krishnagopal Mallick",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 248,
       "genres": [
         "Literature & Fiction"
@@ -106746,7 +107208,7 @@
       "isbn": null,
       "title": "Gadyasamagra (Vol. 2)",
       "author": "Ranjan Bondhopadhyay",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 376,
       "genres": [
         "Literature & Fiction"
@@ -106879,7 +107341,7 @@
       "isbn": null,
       "title": "Gadyasanhraha 1",
       "author": "MALAY ROYCHOWDHURY",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 344,
       "genres": [
         "Literature & Fiction"
@@ -110379,7 +110841,7 @@
       "isbn": null,
       "title": "Ganesh Pyne-er Chobi",
       "author": "Mrinal Ghosh",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -112764,7 +113226,7 @@
       "title": "Ghumghat",
       "author": "Sayak Aman",
       "publisher": "Patra Bharati",
-      "pages": 304,
+      "pages": 415,
       "genres": [
         "Romance"
       ]
@@ -113254,6 +113716,18 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365591",
+      "isbn": "9788198482259",
+      "title": "Girish Natyasahityer Baisishtya",
+      "author": "Amarendranath Roy, Sampa Bhattacharya",
+      "publisher": "Pratibhas",
+      "pages": 121,
+      "genres": [
+        "Literature & Fiction",
+        "Theatre & Drama"
       ]
     },
     {
@@ -115730,7 +116204,7 @@
       "isbn": null,
       "title": "Gosaibagan Set Of 3 Volume",
       "author": "Joy Goswami",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Literature & Fiction",
@@ -115742,7 +116216,7 @@
       "isbn": "9789384265700",
       "title": "Gosaibagan Volume 1",
       "author": "Joy Goswami",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 310,
       "genres": [
         "Poetry"
@@ -115753,7 +116227,7 @@
       "isbn": null,
       "title": "Gosaibagan Volume 2",
       "author": "Joy Goswami",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 252,
       "genres": [
         "Literature & Fiction",
@@ -115765,7 +116239,7 @@
       "isbn": "9789385392191",
       "title": "Gosaibagan Volume 3",
       "author": "Joy Goswami",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 320,
       "genres": [
         "Literature & Fiction",
@@ -120103,6 +120577,17 @@
       ]
     },
     {
+      "id": "365386",
+      "isbn": "9788168429383",
+      "title": "Haoway Ushnish",
+      "author": "Shamik Hajra",
+      "publisher": "Pratibhas",
+      "pages": 88,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "123954",
       "isbn": null,
       "title": "Haoya-Nishan",
@@ -121599,7 +122084,7 @@
       "isbn": null,
       "title": "Haspataler Janala",
       "author": "SAILEN SARKAR",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 200,
       "genres": [
         "Romance"
@@ -122611,6 +123096,17 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365426",
+      "isbn": "9788168742253",
+      "title": "He Mahajiban He Mahamaran",
+      "author": "Ranjan Bandyopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 184,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
       ]
     },
     {
@@ -125733,6 +126229,17 @@
       ]
     },
     {
+      "id": "365334",
+      "isbn": null,
+      "title": "Horror Samagra",
+      "author": "Sagarika Ray",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Horror"
+      ]
+    },
+    {
       "id": "212445",
       "isbn": null,
       "title": "Hosteler Din",
@@ -127414,7 +127921,7 @@
       "isbn": null,
       "title": "Imone Kedaray Behage Bahare",
       "author": "Nilanjan Mukherjee",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 104,
       "genres": [
         "Language, Linguistics & Writing"
@@ -128904,7 +129411,7 @@
       "isbn": null,
       "title": "Istahar Sankalan : A Collection Of Bulletins",
       "author": "MOLOY CHOUDHURY",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 128,
       "genres": [
         "Language, Linguistics & Writing"
@@ -129919,7 +130426,7 @@
       "isbn": "9788196866112",
       "title": "J Kotha Bloni Age E Bochor Sei Kotha Bolo",
       "author": "Bratya Basu",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 640,
       "genres": [
         "Biographies, Diaries & True Accounts"
@@ -131224,6 +131731,18 @@
       ]
     },
     {
+      "id": "365336",
+      "isbn": null,
+      "title": "JaJatir Prarthana",
+      "author": "Samiran Das",
+      "publisher": "Abhijan Publishers",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "236013",
       "isbn": null,
       "title": "JAKARANDAR JONGOLE",
@@ -131910,6 +132429,17 @@
       "pages": null,
       "genres": [
         "Magazine"
+      ]
+    },
+    {
+      "id": "365364",
+      "isbn": null,
+      "title": "Jalrange Jiban",
+      "author": "Angelika Bhattacharya",
+      "publisher": "Deys Publishing",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {
@@ -134902,10 +135432,21 @@
       "isbn": null,
       "title": "Jean Arthur Rambaud",
       "author": "MALAY ROYCHOWDHURY",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Biographies, Diaries & True Accounts"
+      ]
+    },
+    {
+      "id": "365616",
+      "isbn": "9788168429918",
+      "title": "Jean Luc Godar",
+      "author": "Chandi Mukhopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 192,
+      "genres": [
+        "Arts, Film & Photography"
       ]
     },
     {
@@ -134927,6 +135468,17 @@
       "title": "JEBHABE DHEU ASE",
       "author": "SABYASACHI SARKAR",
       "publisher": "Ananda Publishers",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365271",
+      "isbn": null,
+      "title": "Jebhabe Nishek Ghate",
+      "author": "Bipul Das",
+      "publisher": "Ekalavya Prakashan",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -137053,7 +137605,7 @@
       "isbn": null,
       "title": "Jibon Pother Bake Bake",
       "author": "Asim Kundu",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 136,
       "genres": [
         "Romance"
@@ -137384,6 +137936,17 @@
       ]
     },
     {
+      "id": "365630",
+      "isbn": "9788199747203",
+      "title": "Jindegi Na Milegi Dobara",
+      "author": "Himabanta bandyopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 64,
+      "genres": [
+        "Poetry"
+      ]
+    },
+    {
       "id": "5294",
       "isbn": null,
       "title": "Jingle Bell",
@@ -137622,7 +138185,7 @@
       "isbn": null,
       "title": "Jochhona Ronger Purush",
       "author": "Antara Dan",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 80,
       "genres": [
         "Literature & Fiction"
@@ -137722,7 +138285,7 @@
       "isbn": null,
       "title": "Jodorowsky’s Atmojiboni",
       "author": "Alejandro Jodorowsky",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Biographies, Diaries & True Accounts"
@@ -139157,7 +139720,7 @@
       "isbn": null,
       "title": "Joyesh O Jibananander Madhyabitter Dinlipi",
       "author": "Sayantan Dasgupta",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -141135,6 +141698,28 @@
       ]
     },
     {
+      "id": "365416",
+      "isbn": null,
+      "title": "Kabita Samagra (dwitiya khanda)",
+      "author": "KALIKRISHNA GUHA",
+      "publisher": "Pratibhas",
+      "pages": null,
+      "genres": [
+        "Poetry"
+      ]
+    },
+    {
+      "id": "365410",
+      "isbn": "9788168429017",
+      "title": "Kabita Samagra (pratham khanda)",
+      "author": "KALIKRISHNA GUHA",
+      "publisher": "Pratibhas",
+      "pages": 328,
+      "genres": [
+        "Poetry"
+      ]
+    },
+    {
       "id": "100884",
       "isbn": null,
       "title": "KABITA SAMAGRA -1",
@@ -141265,6 +141850,28 @@
       "author": "Swami Vivekananda",
       "publisher": "Bindu Bisarga Publishers",
       "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365408",
+      "isbn": "9788168429031",
+      "title": "Kabita samagra : Vol. III",
+      "author": "KALIKRISHNA GUHA",
+      "publisher": "Pratibhas",
+      "pages": 352,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365404",
+      "isbn": "9788168429048",
+      "title": "Kabita Samagra : Vol. IV",
+      "author": "KALIKRISHNA GUHA",
+      "publisher": "Pratibhas",
+      "pages": 304,
       "genres": [
         "Literature & Fiction"
       ]
@@ -142193,7 +142800,7 @@
       "isbn": null,
       "title": "Kabyasamagra (Vol.3)",
       "author": "Binoy Majumdar",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 336,
       "genres": [
         "Poetry"
@@ -142204,7 +142811,7 @@
       "isbn": null,
       "title": "Kabyasamagra (Vol.4)",
       "author": "Binoy Majumdar",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 240,
       "genres": [
         "Poetry"
@@ -143635,6 +144242,17 @@
       "pages": null,
       "genres": [
         "Science Fiction & Fantasy"
+      ]
+    },
+    {
+      "id": "365275",
+      "isbn": null,
+      "title": "Kaler Akhor",
+      "author": "Rituparna Chakraborty",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Historical Fiction"
       ]
     },
     {
@@ -146584,6 +147202,17 @@
       ]
     },
     {
+      "id": "365648",
+      "isbn": "9788199924444",
+      "title": "Kanyarashi Rakshashgan",
+      "author": "Sutapa Chakraborty",
+      "publisher": "Pratibhas",
+      "pages": 88,
+      "genres": [
+        "Poetry"
+      ]
+    },
+    {
       "id": "213374",
       "isbn": null,
       "title": "Kaowaman Paradox",
@@ -148956,7 +149585,7 @@
       "isbn": null,
       "title": "Kebol Stobdhata Jure",
       "author": "Krishnalakshmi Sen",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Poetry"
@@ -150390,6 +151019,17 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365339",
+      "isbn": null,
+      "title": "Khelagharer Kholamkuchi",
+      "author": "Debjani Bhattacharya",
+      "publisher": "D M Library",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
       ]
     },
     {
@@ -155433,7 +156073,7 @@
       "isbn": null,
       "title": "KOLKATA AMAKE AMUL PALTE DIYECHE",
       "author": "SHUBHARANJAN DASHGUPTA",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 112,
       "genres": [
         "Literature & Fiction"
@@ -156899,7 +157539,7 @@
       "isbn": null,
       "title": "Kothao Keu Nei",
       "author": "Humayun Ahmed",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 288,
       "genres": [
         "Literature & Fiction"
@@ -157862,7 +158502,7 @@
       "isbn": null,
       "title": "Krittibas Sharadiya 1432",
       "author": null,
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": []
     },
@@ -157871,7 +158511,7 @@
       "isbn": null,
       "title": "Krittibas Sharadiya 1433 (2026)",
       "author": "কৃত্তিবাস শারদীয় ১৪৩৩ (২০২৬)",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 250,
       "genres": [
         "Magazine",
@@ -162058,6 +162698,17 @@
       ]
     },
     {
+      "id": "365487",
+      "isbn": "9788168535138",
+      "title": "Lokonatyer Sahaj Path",
+      "author": "Dr. Tarun Pradhan",
+      "publisher": "Pratibhas",
+      "pages": 304,
+      "genres": [
+        "Theatre & Drama"
+      ]
+    },
+    {
       "id": "107128",
       "isbn": null,
       "title": "Lokonrittya – Chou",
@@ -162684,6 +163335,18 @@
       ]
     },
     {
+      "id": "365483",
+      "isbn": "9788168535107",
+      "title": "Luptopray Pakhider Gaan",
+      "author": "Ranjit Das",
+      "publisher": "Pratibhas",
+      "pages": 64,
+      "genres": [
+        "Nature",
+        "Poetry"
+      ]
+    },
+    {
       "id": "62980",
       "isbn": null,
       "title": "LUSIFARER LOKJAN EBONG ANNANYA",
@@ -162767,7 +163430,7 @@
       "isbn": null,
       "title": "Ma Bari Nei",
       "author": "SAILEN SARKAR",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 176,
       "genres": [
         "Children's Collection"
@@ -165579,6 +166242,18 @@
       ]
     },
     {
+      "id": "365323",
+      "isbn": null,
+      "title": "Mahanadi Mahakanya",
+      "author": "Ankan Mukhopadhyay",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
+        "History"
+      ]
+    },
+    {
       "id": "93247",
       "isbn": null,
       "title": "Mahanagar",
@@ -166626,6 +167301,18 @@
       "pages": null,
       "genres": [
         "Biographies, Diaries & True Accounts"
+      ]
+    },
+    {
+      "id": "365556",
+      "isbn": "9788199606340",
+      "title": "Mahilatar Mahibas",
+      "author": "Dipti Kumar Bhattacharya",
+      "publisher": "Pratibhas",
+      "pages": 240,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Society & Social Sciences Sports"
       ]
     },
     {
@@ -169708,7 +170395,7 @@
       "isbn": null,
       "title": "Manush Manusher Jonye",
       "author": "Birendranath Chakraborty",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Biographies, Diaries & True Accounts"
@@ -169885,7 +170572,7 @@
       "title": "Mapa Hasi Chapa Kanna",
       "author": "Sanjib Chattopadhyay",
       "publisher": "Patra Bharati",
-      "pages": 959,
+      "pages": 960,
       "genres": [
         "Humour"
       ]
@@ -171536,7 +172223,7 @@
       "isbn": null,
       "title": "Maya Market",
       "author": "Nibedita Acharya",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 72,
       "genres": [
         "Religion & Spirituality"
@@ -171704,6 +172391,17 @@
       "author": "Rupak Ghatak",
       "publisher": "Ananda Publishers",
       "pages": 152,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365390",
+      "isbn": "9788168429062",
+      "title": "Mayabi Table 3",
+      "author": "Ranjan Bandyopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 352,
       "genres": [
         "Literature & Fiction"
       ]
@@ -177078,6 +177776,17 @@
       ]
     },
     {
+      "id": "365392",
+      "isbn": "9788168429079",
+      "title": "Monkemon",
+      "author": "Ranjan Bandyopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 264,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
+      ]
+    },
+    {
       "id": "57473",
       "isbn": "9788183744096",
       "title": "MONKEMON",
@@ -177263,6 +177972,17 @@
       "pages": null,
       "genres": [
         "Horror"
+      ]
+    },
+    {
+      "id": "365332",
+      "isbn": null,
+      "title": "Mora Moumachir Hul",
+      "author": "Sagarika Roy",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery"
       ]
     },
     {
@@ -183162,7 +183882,7 @@
       "isbn": null,
       "title": "Nanarange Debiprasad",
       "author": "prasanta dawn",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 176,
       "genres": [
         "Arts, Film & Photography"
@@ -183477,6 +184197,18 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365316",
+      "isbn": null,
+      "title": "Narabalir Guha",
+      "author": "Sagarika Ray",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery",
+        "Horror"
       ]
     },
     {
@@ -184365,7 +185097,7 @@
       "isbn": null,
       "title": "Naroke Ek Morshum",
       "author": "MOLOY CHOUDHURY",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 56,
       "genres": [
         "Language, Linguistics & Writing"
@@ -185151,7 +185883,7 @@
       "isbn": null,
       "title": "Natok Samagra Vol 1",
       "author": "Ajitesh Bandyopadhyay",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -185173,7 +185905,7 @@
       "isbn": null,
       "title": "Natok Samagra Vol 2",
       "author": "Ajitesh Bandyopadhyay",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -185206,7 +185938,7 @@
       "isbn": null,
       "title": "Natoker Andore Samajer Antore",
       "author": "RAMENDU MAJUMDAR",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 432,
       "genres": [
         "Theatre & Drama"
@@ -185564,7 +186296,7 @@
       "isbn": null,
       "title": "Natyatattwa Mimangsa",
       "author": "Dr Sadhan Kumar Bhattacharya",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 480,
       "genres": [
         "Theatre & Drama"
@@ -188191,6 +188923,18 @@
       "pages": null,
       "genres": [
         "Children's Collection"
+      ]
+    },
+    {
+      "id": "365500",
+      "isbn": "9788199924413",
+      "title": "Nil Rani",
+      "author": "Tathagata Mukhopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 560,
+      "genres": [
+        "Crime, Thriller & Mystery",
+        "Historical Fiction"
       ]
     },
     {
@@ -190871,7 +191615,7 @@
       "isbn": null,
       "title": "Nisangatar Shatabarsha",
       "author": "GABRIEL GARCIA MARQUEZ",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 352,
       "genres": [
         "Literature & Fiction"
@@ -190909,6 +191653,17 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365267",
+      "isbn": null,
+      "title": "Nishacharer Char",
+      "author": "Ankan Mukhopadhyay",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Horror"
       ]
     },
     {
@@ -190989,6 +191744,17 @@
       ]
     },
     {
+      "id": "365232",
+      "isbn": null,
+      "title": "Nisheker Pore",
+      "author": "Bipul Das",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "316895",
       "isbn": null,
       "title": "Nishi",
@@ -191059,7 +191825,7 @@
       "isbn": null,
       "title": "Nishi Raat Banka Chand",
       "author": "Sankarlal Bhattacharya",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 149,
       "genres": []
     },
@@ -191240,6 +192006,17 @@
       "pages": 72,
       "genres": [
         "Poetry"
+      ]
+    },
+    {
+      "id": "365262",
+      "isbn": null,
+      "title": "Nishirat Bakachand",
+      "author": "Dipika Majumdar",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery"
       ]
     },
     {
@@ -192825,6 +193602,17 @@
       ]
     },
     {
+      "id": "365422",
+      "isbn": "9788168429086",
+      "title": "Notun Aloy Uttam",
+      "author": "Joydeb Chattopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 200,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
+      ]
+    },
+    {
       "id": "35165",
       "isbn": "9788183746748",
       "title": "Notun Bish Rahasya",
@@ -193536,6 +194324,17 @@
       ]
     },
     {
+      "id": "365637",
+      "isbn": "9788199606333",
+      "title": "Obhabe Dakte Nei, Manimala Miss",
+      "author": "Sujit Das",
+      "publisher": "Pratibhas",
+      "pages": 64,
+      "genres": [
+        "Poetry"
+      ]
+    },
+    {
       "id": "105283",
       "isbn": null,
       "title": "OBHAJONER MAHABHARAT",
@@ -193640,7 +194439,7 @@
       "isbn": null,
       "title": "Ochena Jibon (Prothom Khondo)",
       "author": "Swarnavo Bandopadhay",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 176,
       "genres": [
         "Crime, Thriller & Mystery"
@@ -193886,6 +194685,17 @@
       "author": "Alpana Roy",
       "publisher": "Deys Publishing",
       "pages": 158,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365461",
+      "isbn": null,
+      "title": "Oi Ashantole",
+      "author": "Rahul Dasgupta",
+      "publisher": "Pratibhas",
+      "pages": 160,
       "genres": [
         "Literature & Fiction"
       ]
@@ -194663,6 +195473,17 @@
       ]
     },
     {
+      "id": "365243",
+      "isbn": null,
+      "title": "Ondhokarer Odhyay",
+      "author": "Shankar Chatterjee",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery"
+      ]
+    },
+    {
       "id": "288585",
       "isbn": "9789347434143",
       "title": "Ondhokarer Panchkahon",
@@ -194693,6 +195514,18 @@
       "publisher": "Dhansere",
       "pages": 192,
       "genres": [
+        "Horror"
+      ]
+    },
+    {
+      "id": "365292",
+      "isbn": null,
+      "title": "Ondhokarer Shiri Beye",
+      "author": "Rituparna Chakraborty",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery",
         "Horror"
       ]
     },
@@ -195309,6 +196142,17 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365325",
+      "isbn": null,
+      "title": "Operation Pastorius O Onnanno",
+      "author": "Sajal Dasgupta",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "History"
       ]
     },
     {
@@ -198862,7 +199706,7 @@
       "isbn": null,
       "title": "Panchali Theke Oscar Set Of 2 Volumes",
       "author": "Anirudha Dhar, Atanu Chakraborty, Ujjwal Chakraborty",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -198873,7 +199717,7 @@
       "isbn": null,
       "title": "Panchali Theke Oscar Vol 1",
       "author": "Ujjwal Chakraborty",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -200533,7 +201377,7 @@
       "isbn": null,
       "title": "Panchti Upanyas",
       "author": "Asim Kundu",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 256,
       "genres": [
         "Health, Family & Personal Development"
@@ -202871,6 +203715,18 @@
       ]
     },
     {
+      "id": "365348",
+      "isbn": null,
+      "title": "Paroya Kori Na",
+      "author": "Debashis Choudhury",
+      "publisher": "SHOPIZEN",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery",
+        "Romance"
+      ]
+    },
+    {
       "id": "97314",
       "isbn": null,
       "title": "Parpurusher Santan",
@@ -205046,6 +205902,17 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365356",
+      "isbn": null,
+      "title": "Pelucidar",
+      "author": "EDGAR RICE BURROUGHS, PRATIM DAS",
+      "publisher": "D M Library",
+      "pages": null,
+      "genres": [
+        "Science Fiction & Fantasy"
       ]
     },
     {
@@ -211954,6 +212821,17 @@
       ]
     },
     {
+      "id": "365300",
+      "isbn": null,
+      "title": "Prem O Aprem",
+      "author": "Nandita Mishra Chakraborty",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "55267",
       "isbn": null,
       "title": "Prem o Majlish",
@@ -212013,7 +212891,7 @@
       "isbn": null,
       "title": "Prem, Othocho Prem Noy",
       "author": "TASLIMA NASREEN",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 96,
       "genres": [
         "Romance"
@@ -215292,6 +216170,18 @@
       ]
     },
     {
+      "id": "365230",
+      "isbn": null,
+      "title": "Puran Punarkathan",
+      "author": "Bageswar Pushpadanta",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Religion & Spirituality"
+      ]
+    },
+    {
       "id": "54533",
       "isbn": null,
       "title": "Puran Purush",
@@ -216133,6 +217023,17 @@
       ]
     },
     {
+      "id": "365383",
+      "isbn": "9788168429895",
+      "title": "Purono Diner Cinema: Banglar Chayachitra",
+      "author": "Chandi Mukhopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 336,
+      "genres": [
+        "Theatre & Drama"
+      ]
+    },
+    {
       "id": "38165",
       "isbn": null,
       "title": "PURONO JAMAY ROD",
@@ -216897,6 +217798,17 @@
       "author": "Vijayendra Mohanti, Vivek Goyel",
       "publisher": "Readers Express",
       "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365559",
+      "isbn": "9788168429789",
+      "title": "Rabi , Ranu O RaktaKarabi",
+      "author": "Ranjan Bandyopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 144,
       "genres": [
         "Literature & Fiction"
       ]
@@ -218118,6 +219030,17 @@
       ]
     },
     {
+      "id": "365444",
+      "isbn": "9788168742246",
+      "title": "RABINDRANATH : Pratham Khanda",
+      "author": "Mosharraf Hossain Chowdhury",
+      "publisher": "Pratibhas",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
+      ]
+    },
+    {
       "id": "60375",
       "isbn": null,
       "title": "Rabindranath And His Many Abodes",
@@ -218418,6 +219341,17 @@
       "genres": [
         "Biographies, Diaries & True Accounts",
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365454",
+      "isbn": "9788168535190",
+      "title": "Rabindranath Samagra Pranayjiban",
+      "author": "Ranjan Bandyopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 152,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
       ]
     },
     {
@@ -218784,6 +219718,17 @@
       "pages": null,
       "genres": [
         "Children's Collection"
+      ]
+    },
+    {
+      "id": "365506",
+      "isbn": "9788199606371",
+      "title": "Rabindranather Dharmachinta",
+      "author": "Shankar Shil",
+      "publisher": "Pratibhas",
+      "pages": 83,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {
@@ -219211,6 +220156,18 @@
       ]
     },
     {
+      "id": "365465",
+      "isbn": null,
+      "title": "Rabindrasangeet-er Sahajpath – Part 2: Prakriti Parjay",
+      "author": "Atanu Roy",
+      "publisher": "Pratibhas",
+      "pages": 192,
+      "genres": [
+        "Literature & Fiction",
+        "Politics"
+      ]
+    },
+    {
       "id": "97418",
       "isbn": null,
       "title": "RABINDRASANGEETER RUP – RUPANTAR",
@@ -219230,6 +220187,18 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365470",
+      "isbn": "9788168535169",
+      "title": "Rabindrasangiter Sahajpath ( Pratham Khanda)",
+      "author": "Atanu Ray",
+      "publisher": "Pratibhas",
+      "pages": 216,
+      "genres": [
+        "Literature & Fiction",
+        "Poetry"
       ]
     },
     {
@@ -219657,7 +220626,7 @@
       "isbn": null,
       "title": "Rachana Sangraha II",
       "author": "HARINARAYAN CHATTOPADHYAY",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 560,
       "genres": [
         "Literature & Fiction"
@@ -220926,6 +221895,18 @@
       ]
     },
     {
+      "id": "365241",
+      "isbn": null,
+      "title": "Rahasya Rubaiyat",
+      "author": "Anirban Bhattacharya",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "19616",
       "isbn": null,
       "title": "Rahasya Samagra",
@@ -221317,6 +222298,17 @@
       "pages": null,
       "genres": [
         "Action & Adventure"
+      ]
+    },
+    {
+      "id": "365249",
+      "isbn": null,
+      "title": "Rahasyamayi : Guptachar Lisa",
+      "author": "Sajal Dasgupta",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery"
       ]
     },
     {
@@ -223287,6 +224279,18 @@
       ]
     },
     {
+      "id": "365432",
+      "isbn": "9788168742291",
+      "title": "Rakkhos",
+      "author": "Shyamalkanti Das",
+      "publisher": "Pratibhas",
+      "pages": 80,
+      "genres": [
+        "Literature & Fiction",
+        "Poetry"
+      ]
+    },
+    {
       "id": "91344",
       "isbn": null,
       "title": "RAKKHOSER BOI",
@@ -225035,6 +226039,17 @@
       ]
     },
     {
+      "id": "365399",
+      "isbn": "9788168742277",
+      "title": "Ranarajya",
+      "author": "Samir Biswas",
+      "publisher": "Pratibhas",
+      "pages": 208,
+      "genres": [
+        "Theatre & Drama"
+      ]
+    },
+    {
       "id": "101941",
       "isbn": null,
       "title": "RANCHITE JYOTIRINDRANATH : BEDOBYASER BISHRAM’PARBA",
@@ -226236,7 +227251,7 @@
       "isbn": null,
       "title": "Rash Rahasya Atanko",
       "author": "SAYANTANI PUTATANDU",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Crime, Thriller & Mystery"
@@ -226651,6 +227666,18 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365515",
+      "isbn": "9788168429772",
+      "title": "Rathi Thakurer Shanir Dasha",
+      "author": "Ranjan Bandyopadhyay",
+      "publisher": "Pratibhas",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Historical Fiction"
       ]
     },
     {
@@ -228079,6 +229106,17 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365623",
+      "isbn": "9788168429932",
+      "title": "Ritwik Ghatak",
+      "author": "Chandi Mukhopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 288,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
       ]
     },
     {
@@ -230081,6 +231119,18 @@
       "pages": null,
       "genres": [
         "Crime, Thriller & Mystery"
+      ]
+    },
+    {
+      "id": "365253",
+      "isbn": null,
+      "title": "Rudraksh 2",
+      "author": "Tanmoy Deb",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Religion & Spirituality"
       ]
     },
     {
@@ -233944,6 +234994,18 @@
       ]
     },
     {
+      "id": "365600",
+      "isbn": "9788199924468",
+      "title": "Sahitya O Chalachitra: Satyajit Rayer Chalachitra",
+      "author": "Manabendranath Saha",
+      "publisher": "Pratibhas",
+      "pages": 216,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Theatre & Drama"
+      ]
+    },
+    {
       "id": "49526",
       "isbn": null,
       "title": "Sahitya O Samalochanar Roop-Riti",
@@ -234214,6 +235276,17 @@
       "author": "Sunil Gangopadhyay",
       "publisher": "Deys Publishing",
       "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365626",
+      "isbn": "9788199793323",
+      "title": "Sahityer Parampara Shilper Bistar",
+      "author": "Prabir Gangopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 152,
       "genres": [
         "Literature & Fiction"
       ]
@@ -236875,6 +237948,17 @@
       ]
     },
     {
+      "id": "365584",
+      "isbn": "9788199778849",
+      "title": "Sanatan Rupobati Byartho Premikara",
+      "author": "Nilanjan Mukhopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 120,
+      "genres": [
+        "Humour"
+      ]
+    },
+    {
       "id": "83979",
       "isbn": null,
       "title": "SANATON DHARMO SHIKSHA",
@@ -238881,7 +239965,7 @@
       "isbn": null,
       "title": "Santras",
       "author": "Koushik Sen",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 128,
       "genres": [
         "Literature & Fiction"
@@ -241485,7 +242569,7 @@
       "isbn": null,
       "title": "Satyajit : Ajana Charcha",
       "author": "Chandi Mukhopadhyay",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 184,
       "genres": [
         "Biographies, Diaries & True Accounts"
@@ -241868,6 +242952,17 @@
       ]
     },
     {
+      "id": "365511",
+      "isbn": "9788168429864",
+      "title": "Satyajiter Rabindranath: Grahane Barjane",
+      "author": "Chandi Mukhopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 250,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
+      ]
+    },
+    {
       "id": "37435",
       "isbn": null,
       "title": "Satyajiter Sahitya",
@@ -241971,6 +243066,17 @@
       "isbn": null,
       "title": "Satyen Mohantir Case 2",
       "author": "Sagarika Roy",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery"
+      ]
+    },
+    {
+      "id": "365221",
+      "isbn": null,
+      "title": "Satyen Mohantir Case 3",
+      "author": "Sagarika Ray",
       "publisher": "Ekalavya Prakashan",
       "pages": null,
       "genres": [
@@ -244066,7 +245172,7 @@
       "isbn": null,
       "title": "Sera Bharatiya Cinema",
       "author": "Nirmal Dhar",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 296,
       "genres": [
         "Arts, Film & Photography"
@@ -247466,7 +248572,7 @@
       "isbn": null,
       "title": "Shaon Rate Jadi Smarane Ashi More",
       "author": "Jaganmoy Mitra",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 176,
       "genres": [
         "Biographies, Diaries & True Accounts"
@@ -247537,6 +248643,17 @@
       "pages": null,
       "genres": [
         "Poetry"
+      ]
+    },
+    {
+      "id": "365305",
+      "isbn": null,
+      "title": "Sharabhujer Nepathye",
+      "author": "Dipika Majumdar",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery"
       ]
     },
     {
@@ -247844,7 +248961,7 @@
       "isbn": null,
       "title": "Sharadiya Bhoy 1433",
       "author": "শারদীয় ভয় ১৪৩৩",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Magazine"
@@ -248142,7 +249259,7 @@
       "isbn": null,
       "title": "Sharadiya Krittibash Pujabarshiki 1431",
       "author": "2024",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": []
     },
@@ -250153,6 +251270,17 @@
       ]
     },
     {
+      "id": "365525",
+      "isbn": "9788199747241",
+      "title": "Shikar Theke Shikhare: Mebarer Jonmokotha",
+      "author": "Tanushree Gorai",
+      "publisher": "Pratibhas",
+      "pages": 160,
+      "genres": [
+        "History"
+      ]
+    },
+    {
       "id": "232099",
       "isbn": null,
       "title": "Shikarer Golpo",
@@ -250452,6 +251580,18 @@
       ]
     },
     {
+      "id": "365568",
+      "isbn": null,
+      "title": "Shilpa-Prabandhabali",
+      "author": "Devi Prasad Roy Choudhury, Prashanta Dawn",
+      "publisher": "Pratibhas",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "204242",
       "isbn": "9788172154646",
       "title": "Shilpe Bharat O Bahirbharat",
@@ -250511,7 +251651,7 @@
       "isbn": null,
       "title": "Shilpokalar Nana Diganta",
       "author": "prasanta dawn",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 240,
       "genres": [
         "Arts, Film & Photography"
@@ -252743,6 +253883,17 @@
       ]
     },
     {
+      "id": "365376",
+      "isbn": "9788168429352",
+      "title": "Shrestha Kobita",
+      "author": "Rajib Sinha",
+      "publisher": "Pratibhas",
+      "pages": null,
+      "genres": [
+        "Poetry"
+      ]
+    },
+    {
       "id": "132658",
       "isbn": null,
       "title": "Shrestha Lekhak Shrestha Galpa",
@@ -252762,6 +253913,17 @@
       "pages": null,
       "genres": [
         "Crime, Thriller & Mystery",
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365414",
+      "isbn": "9788168429055",
+      "title": "Shrestha Prabandha",
+      "author": "KALIKRISHNA GUHA",
+      "publisher": "Pratibhas",
+      "pages": 624,
+      "genres": [
         "Literature & Fiction"
       ]
     },
@@ -252875,6 +254037,17 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365484",
+      "isbn": "9788199533233",
+      "title": "Shrestho Kobita",
+      "author": "Deepak Ray",
+      "publisher": "Pratibhas",
+      "pages": 360,
+      "genres": [
+        "Poetry"
       ]
     },
     {
@@ -253373,6 +254546,17 @@
       "pages": null,
       "genres": [
         "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "365538",
+      "isbn": null,
+      "title": "Shudhu Malatir Jonno",
+      "author": "SAILEN SARKAR",
+      "publisher": "Pratibhas",
+      "pages": 112,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {
@@ -256226,7 +257410,7 @@
       "isbn": null,
       "title": "SMRITI SATTA O CINEMA",
       "author": "AMITABHA NAG",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 168,
       "genres": [
         "Theatre & Drama"
@@ -256484,6 +257668,17 @@
       "genres": []
     },
     {
+      "id": "365219",
+      "isbn": null,
+      "title": "Smritir Bhire Ekla",
+      "author": "Sathi Das",
+      "publisher": "Lalmati Publishers",
+      "pages": null,
+      "genres": [
+        "Poetry"
+      ]
+    },
+    {
       "id": "110330",
       "isbn": null,
       "title": "Smritir Chabi Rabindranath Tagore Vol 1",
@@ -256665,7 +257860,7 @@
       "isbn": null,
       "title": "Snanghar O Ichchhesamuho",
       "author": "Shyamashree Biswas Sengupta",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Poetry"
@@ -257956,6 +259151,17 @@
       ]
     },
     {
+      "id": "365480",
+      "isbn": "9788168742222",
+      "title": "Sonar Juti",
+      "author": "Chandi Mukhopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 200,
+      "genres": [
+        "Arts, Film & Photography"
+      ]
+    },
+    {
       "id": "93512",
       "isbn": "9788194007982",
       "title": "SONAR KANYE SULUNGTUNG",
@@ -258496,6 +259702,18 @@
       ]
     },
     {
+      "id": "365283",
+      "isbn": null,
+      "title": "Soubal Shakuni",
+      "author": "SUCHETANA SEN KUMAR",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
+        "History"
+      ]
+    },
+    {
       "id": "33592",
       "isbn": null,
       "title": "Soubhagyalaver Gopon Tips",
@@ -258571,6 +259789,17 @@
       "genres": [
         "Arts, Film & Photography",
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365217",
+      "isbn": null,
+      "title": "Soumitra Chattopadhyay: Lekha, Kabita O Kathopakathane",
+      "author": "Soumitra Chattopadhyay",
+      "publisher": "NBA Pvt. Ltd",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
       ]
     },
     {
@@ -259656,7 +260885,7 @@
       "isbn": "9789384265120",
       "title": "Srestha Kabita",
       "author": "Joy Goswami",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 478,
       "genres": [
         "Poetry"
@@ -262032,6 +263261,17 @@
       ]
     },
     {
+      "id": "365531",
+      "isbn": null,
+      "title": "Srimadbhagbat Gita (Sajal)",
+      "author": "শ্রীমদ্ভগবত গীতা (সজল)",
+      "publisher": "Sajal Pustakaloy",
+      "pages": null,
+      "genres": [
+        "Religion & Spirituality"
+      ]
+    },
+    {
       "id": "93895",
       "isbn": null,
       "title": "Srimadbhagvat Mahapuran, With Commentary, Volume-1, Bangla(1577)",
@@ -262200,6 +263440,18 @@
       ]
     },
     {
+      "id": "365661",
+      "isbn": null,
+      "title": "Sriramkrishner Amritakahini",
+      "author": "Ranjan Bandyopadhyay",
+      "publisher": "Pratibhas",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Religion & Spirituality"
+      ]
+    },
+    {
       "id": "63607",
       "isbn": null,
       "title": "SRIRAMKRISHNER KRIPADHANYA GIRISHCHANDRA",
@@ -262347,7 +263599,7 @@
       "isbn": null,
       "title": "Sruti Nataker Katha",
       "author": "শ্রুতিনাটকের কথা",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Theatre & Drama"
@@ -263468,18 +264720,7 @@
     {
       "id": "95263",
       "isbn": "9781944820626",
-      "title": "Subimak Basak Sankalan VOL. 1",
-      "author": "Subimal Basak",
-      "publisher": "Sristisukh Publication",
-      "pages": null,
-      "genres": [
-        "Literature & Fiction"
-      ]
-    },
-    {
-      "id": "95906",
-      "isbn": null,
-      "title": "Subimak Basak Sankalan VOL. 2",
+      "title": "Subimal Basak Sankalan VOL. 1",
       "author": "Subimal Basak",
       "publisher": "Sristisukh Publication",
       "pages": null,
@@ -263489,6 +264730,17 @@
     },
     {
       "id": "101656",
+      "isbn": null,
+      "title": "Subimal Basak Sankalan VOL. 2",
+      "author": "Subimal Basak",
+      "publisher": "Sristisukh Publication",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "95906",
       "isbn": null,
       "title": "Subimal Basak Sankalan VOL. 2",
       "author": "Subimal Basak",
@@ -265397,7 +266649,7 @@
       "title": "Suniler Sera 101",
       "author": "Sunil Gangopadhyay",
       "publisher": "Patra Bharati",
-      "pages": 759,
+      "pages": 760,
       "genres": [
         "Literature & Fiction"
       ]
@@ -265661,7 +266913,7 @@
       "title": "Supermaner Pita",
       "author": "Binod Ghoshal",
       "publisher": "Patra Bharati",
-      "pages": 192,
+      "pages": 194,
       "genres": [
         "Action & Adventure"
       ]
@@ -265951,7 +267203,7 @@
     {
       "id": "76457",
       "isbn": "9789395635028",
-      "title": "Surjo Binodini",
+      "title": "SURJO BINODINI",
       "author": "Avik Mukhopadhyay",
       "publisher": "Patra Bharati",
       "pages": 176,
@@ -265998,17 +267250,6 @@
       "title": "Surjodoyer Age",
       "author": "Sathi Das",
       "publisher": "Lalmati Publishers",
-      "pages": null,
-      "genres": [
-        "Literature & Fiction"
-      ]
-    },
-    {
-      "id": "19094",
-      "isbn": null,
-      "title": "Surjomandirer Sesh Prahori",
-      "author": "Himadri Kishore Dasgupta",
-      "publisher": "Parul Prakashani",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -266096,7 +267337,7 @@
       "isbn": null,
       "title": "Surya Sen, Chattagram Sashastra Biplab o Swadhinata Sangram",
       "author": "Amalendu Dey",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -266129,7 +267370,7 @@
       "isbn": null,
       "title": "Suryadayer Swapna",
       "author": "Rajashree Basu Adhikary",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 144,
       "genres": [
         "Literature & Fiction"
@@ -266140,7 +267381,7 @@
       "isbn": "9788196890841",
       "title": "Suryadayer Swapna",
       "author": "RAJASRI BASU ADHIKARI",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 144,
       "genres": [
         "Literature & Fiction"
@@ -266660,6 +267901,18 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365344",
+      "isbn": null,
+      "title": "Swadhinata Uttarparbe Bangiya Samaje Matuader Rajnaitik Jagoron Ebong Uttoron",
+      "author": "Kanu Haldar",
+      "publisher": "D M Library",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "History"
       ]
     },
     {
@@ -270586,6 +271839,18 @@
       ]
     },
     {
+      "id": "365247",
+      "isbn": null,
+      "title": "Tantradwar",
+      "author": "Partha Batabyal",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery",
+        "Horror"
+      ]
+    },
+    {
       "id": "134141",
       "isbn": null,
       "title": "Tantrakta Dashabidhasanskar Ebong Sraddha Paddhati",
@@ -271121,6 +272386,17 @@
       "pages": 48,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "365265",
+      "isbn": null,
+      "title": "Tara Phire Ase",
+      "author": "Sreejit Sarkar",
+      "publisher": "Ekalavya Prakashan",
+      "pages": null,
+      "genres": [
+        "Horror"
       ]
     },
     {
@@ -272308,7 +273584,7 @@
       "isbn": null,
       "title": "Tarunyer Uchchhas : Silpokolay Notun Mukh",
       "author": "Debashish chanda",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 160,
       "genres": [
         "Theatre & Drama"
@@ -278233,7 +279509,7 @@
       "isbn": null,
       "title": "Theatre-Er Golpo",
       "author": "Dilip Kumar Mitra",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 176,
       "genres": [
         "Theatre & Drama"
@@ -279796,7 +281072,7 @@
       "isbn": null,
       "title": "Tinti Hungary Uponyas",
       "author": "MALAY ROYCHOWDHURY",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 368,
       "genres": [
         "Literature & Fiction"
@@ -280773,7 +282049,7 @@
       "title": "Tobu Elo Jochhona",
       "author": "Abhik Dutta",
       "publisher": "Patra Bharati",
-      "pages": 320,
+      "pages": 128,
       "genres": [
         "Literature & Fiction",
         "Romance"
@@ -281060,7 +282336,7 @@
       "isbn": null,
       "title": "Tomar Aadhar Tomar Aalo",
       "author": "Nabakumar Basu",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 520,
       "genres": [
         "Literature & Fiction"
@@ -281972,7 +283248,7 @@
       "isbn": null,
       "title": "Trimukhi Prem",
       "author": "Shekhar Basu",
-      "publisher": "PRATIBHAS",
+      "publisher": "Pratibhas",
       "pages": 240,
       "genres": [
         "Romance"
@@ -282458,7 +283734,7 @@
     {
       "id": "2377",
       "isbn": "9788183745802",
-      "title": "Tufan Mailer Jatri",
+      "title": "TUFAN MAILER JATRI",
       "author": "Dilip Kumar Chattopadhyay",
       "publisher": "Patra Bharati",
       "pages": 100,
@@ -283038,7 +284314,7 @@
     {
       "id": "51254",
       "isbn": null,
-      "title": "TUNTUNIR BOI",
+      "title": "Tuntunir Boi",
       "author": "Upendra Kishore Roychowdhury",
       "publisher": "Patra Bharati",
       "pages": 72,
@@ -285669,6 +286945,17 @@
       ]
     },
     {
+      "id": "365520",
+      "isbn": "9788199924420",
+      "title": "Upanyas Samagra 2",
+      "author": "Ranjan Bandyopadhyay",
+      "publisher": "Pratibhas",
+      "pages": 670,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "365073",
       "isbn": null,
       "title": "Upanyas Samagra 2",
@@ -287511,6 +288798,17 @@
       ]
     },
     {
+      "id": "365655",
+      "isbn": null,
+      "title": "Uttar Anubhutimala",
+      "author": "Shashankashekar Hait",
+      "publisher": "Pratibhas",
+      "pages": 64,
+      "genres": [
+        "Poetry"
+      ]
+    },
+    {
       "id": "48329",
       "isbn": null,
       "title": "Uttar Banger Itihash O Sanskriti",
@@ -288895,7 +290193,7 @@
       "isbn": null,
       "title": "VIRUS",
       "author": "MADHUMITA SARKAR",
-      "publisher": "Dey Publications",
+      "publisher": "Deys Publishing",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -289456,10 +290754,10 @@
     {
       "id": "322186",
       "isbn": "9789394913448",
-      "title": "Vyasdeber Mahabharate Nei",
+      "title": "VYASDEBER MAHABHARATE NEI",
       "author": "Raja Bhattacharya",
       "publisher": "Patra Bharati",
-      "pages": 267,
+      "pages": 268,
       "genres": [
         "Literature & Fiction",
         "Religion & Spirituality"
