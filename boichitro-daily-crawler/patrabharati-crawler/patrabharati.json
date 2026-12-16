@@ -1,9 +1,9 @@
 {
   "source": "https://www.patrabharati.com",
-  "last_synced_at": "2026-12-15T21:58:53+00:00",
+  "last_synced_at": "2026-12-16T13:41:15+00:00",
   "total_books": 750,
   "new_books_this_run": 0,
-  "updated_books_this_run": 317,
+  "updated_books_this_run": 750,
   "books": [
     {
       "id": "16ana-bhoy-bengali-horror-book",
@@ -4471,23 +4471,23 @@
       ]
     },
     {
-      "id": "kishore-kalpabigyan-samagra-syed-mustafa-siraj",
-      "isbn": "9788183743174",
-      "title": "Kishore Kalpabigyan Samagra",
-      "author": "Syed Mustafa Siraj",
-      "publisher": "Patra Bharati",
-      "pages": 495,
-      "genres": [
-        "Science Fiction"
-      ]
-    },
-    {
       "id": "kishore-kalpabigyan-samagra-sunil-gangopadhyay",
       "isbn": "9788183741576",
       "title": "Kishore Kalpabigyan Samagra",
       "author": "Sunil Gangopadhyay",
       "publisher": "Patra Bharati",
       "pages": 359,
+      "genres": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "id": "kishore-kalpabigyan-samagra-syed-mustafa-siraj",
+      "isbn": "9788183743174",
+      "title": "Kishore Kalpabigyan Samagra",
+      "author": "Syed Mustafa Siraj",
+      "publisher": "Patra Bharati",
+      "pages": 495,
       "genres": [
         "Science Fiction"
       ]
@@ -4990,6 +4990,7 @@
       "publisher": "Patra Bharati",
       "pages": 48,
       "genres": [
+        "Children & Teenagers",
         "Comics"
       ]
     },
@@ -5340,6 +5341,7 @@
       "publisher": "Patra Bharati",
       "pages": 64,
       "genres": [
+        "Children & Teenagers",
         "Comics"
       ]
     },
@@ -6733,6 +6735,7 @@
       "publisher": "Patra Bharati",
       "pages": 172,
       "genres": [
+        "Children & Teenagers",
         "Classics"
       ]
     },
