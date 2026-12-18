@@ -1,9 +1,9 @@
 {
   "source": "https://www.patrabharati.com",
-  "last_synced_at": "2026-12-17T08:43:58+00:00",
-  "total_books": 750,
-  "new_books_this_run": 0,
-  "updated_books_this_run": 328,
+  "last_synced_at": "2026-12-18T08:36:39+00:00",
+  "total_books": 751,
+  "new_books_this_run": 1,
+  "updated_books_this_run": 652,
   "books": [
     {
       "id": "16ana-bhoy-bengali-horror-book",
@@ -1593,8 +1593,7 @@
       "publisher": "Patra Bharati",
       "pages": 320,
       "genres": [
-        "Essays & Non-Fiction",
-        "Travelogues"
+        "Essays & Non-Fiction"
       ]
     },
     {
@@ -3271,7 +3270,8 @@
       "publisher": "Patra Bharati",
       "pages": 52,
       "genres": [
-        "Children & Teenagers"
+        "Children & Teenagers",
+        "Classics"
       ]
     },
     {
@@ -4373,8 +4373,7 @@
       "publisher": "Patra Bharati",
       "pages": 328,
       "genres": [
-        "Comics",
-        "Kishore Bharati"
+        "Comics"
       ]
     },
     {
@@ -4385,8 +4384,7 @@
       "publisher": "Patra Bharati",
       "pages": 328,
       "genres": [
-        "Comics",
-        "Kishore Bharati"
+        "Comics"
       ]
     },
     {
@@ -4431,8 +4429,7 @@
       "publisher": "Patra Bharati",
       "pages": 328,
       "genres": [
-        "Comics",
-        "Kishore Bharati"
+        "Comics"
       ]
     },
     {
@@ -4443,8 +4440,7 @@
       "publisher": "Patra Bharati",
       "pages": 328,
       "genres": [
-        "Comics",
-        "Kishore Bharati"
+        "Comics"
       ]
     },
     {
@@ -4470,23 +4466,23 @@
       ]
     },
     {
-      "id": "kishore-kalpabigyan-samagra-syed-mustafa-siraj",
-      "isbn": "9788183743174",
-      "title": "Kishore Kalpabigyan Samagra",
-      "author": "Syed Mustafa Siraj",
-      "publisher": "Patra Bharati",
-      "pages": 495,
-      "genres": [
-        "Science Fiction"
-      ]
-    },
-    {
       "id": "kishore-kalpabigyan-samagra-sunil-gangopadhyay",
       "isbn": "9788183741576",
       "title": "Kishore Kalpabigyan Samagra",
       "author": "Sunil Gangopadhyay",
       "publisher": "Patra Bharati",
       "pages": 359,
+      "genres": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "id": "kishore-kalpabigyan-samagra-syed-mustafa-siraj",
+      "isbn": "9788183743174",
+      "title": "Kishore Kalpabigyan Samagra",
+      "author": "Syed Mustafa Siraj",
+      "publisher": "Patra Bharati",
+      "pages": 495,
       "genres": [
         "Science Fiction"
       ]
@@ -4989,7 +4985,6 @@
       "publisher": "Patra Bharati",
       "pages": 48,
       "genres": [
-        "Children & Teenagers",
         "Comics"
       ]
     },
@@ -5340,7 +5335,6 @@
       "publisher": "Patra Bharati",
       "pages": 64,
       "genres": [
-        "Children & Teenagers",
         "Comics"
       ]
     },
@@ -5497,6 +5491,15 @@
       "genres": [
         "Essays & Non-Fiction"
       ]
+    },
+    {
+      "id": "nongor",
+      "isbn": "9788117814055",
+      "title": "Nongor",
+      "author": "Sathi Das",
+      "publisher": "Patra Bharati",
+      "pages": 256,
+      "genres": null
     },
     {
       "id": "noroker-sesh-jatrira-rajasri-basu-adhikari",
@@ -6202,7 +6205,8 @@
       "publisher": "Patra Bharati",
       "pages": 56,
       "genres": [
-        "Children & Teenagers"
+        "Children & Teenagers",
+        "Comics"
       ]
     },
     {
@@ -6733,7 +6737,6 @@
       "publisher": "Patra Bharati",
       "pages": 172,
       "genres": [
-        "Children & Teenagers",
         "Classics"
       ]
     },
