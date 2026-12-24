@@ -1,9 +1,9 @@
 {
   "source": "https://www.patrabharati.com",
-  "last_synced_at": "2026-12-23T09:00:50+00:00",
+  "last_synced_at": "2026-12-24T09:06:53+00:00",
   "total_books": 751,
   "new_books_this_run": 0,
-  "updated_books_this_run": 655,
+  "updated_books_this_run": 523,
   "books": [
     {
       "id": "16ana-bhoy-bengali-horror-book",
@@ -1361,8 +1361,7 @@
       "publisher": "Patra Bharati",
       "pages": 208,
       "genres": [
-        "Children & Teenagers",
-        "Thriller, Horror & Dark Fantasy"
+        "Children & Teenagers"
       ]
     },
     {
@@ -1593,7 +1592,8 @@
       "publisher": "Patra Bharati",
       "pages": 320,
       "genres": [
-        "Essays & Non-Fiction"
+        "Essays & Non-Fiction",
+        "Travelogues"
       ]
     },
     {
@@ -4466,23 +4466,23 @@
       ]
     },
     {
-      "id": "kishore-kalpabigyan-samagra-sunil-gangopadhyay",
-      "isbn": "9788183741576",
-      "title": "Kishore Kalpabigyan Samagra",
-      "author": "Sunil Gangopadhyay",
-      "publisher": "Patra Bharati",
-      "pages": 359,
-      "genres": [
-        "Science Fiction"
-      ]
-    },
-    {
       "id": "kishore-kalpabigyan-samagra-syed-mustafa-siraj",
       "isbn": "9788183743174",
       "title": "Kishore Kalpabigyan Samagra",
       "author": "Syed Mustafa Siraj",
       "publisher": "Patra Bharati",
       "pages": 495,
+      "genres": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "id": "kishore-kalpabigyan-samagra-sunil-gangopadhyay",
+      "isbn": "9788183741576",
+      "title": "Kishore Kalpabigyan Samagra",
+      "author": "Sunil Gangopadhyay",
+      "publisher": "Patra Bharati",
+      "pages": 359,
       "genres": [
         "Science Fiction"
       ]
@@ -5619,7 +5619,6 @@
       "publisher": "Patra Bharati",
       "pages": 135,
       "genres": [
-        "Children & Teenagers",
         "Science Fiction"
       ]
     },
@@ -5843,8 +5842,7 @@
       "publisher": "Patra Bharati",
       "pages": 160,
       "genres": [
-        "Children & Teenagers",
-        "Thriller, Horror & Dark Fantasy"
+        "Children & Teenagers"
       ]
     },
     {
@@ -6003,8 +6001,7 @@
       "publisher": "Patra Bharati",
       "pages": 168,
       "genres": [
-        "Literary Fiction",
-        "Thriller, Horror & Dark Fantasy"
+        "Literary Fiction"
       ]
     },
     {
@@ -7358,7 +7355,6 @@
       "publisher": "Patra Bharati",
       "pages": 288,
       "genres": [
-        "Children & Teenagers",
         "Science Fiction"
       ]
     },

@@ -1,9 +1,9 @@
 {
   "source": "https://boichitro.in",
-  "last_synced_at": "2026-12-23T09:06:40+00:00",
-  "total_books": 27018,
-  "new_books_this_run": 171,
-  "updated_books_this_run": 26851,
+  "last_synced_at": "2026-12-24T09:12:12+00:00",
+  "total_books": 27086,
+  "new_books_this_run": 72,
+  "updated_books_this_run": 27017,
   "books": [
     {
       "id": "103221",
@@ -7277,6 +7277,28 @@
       ]
     },
     {
+      "id": "368726",
+      "isbn": null,
+      "title": "ACHRAYA NAGARUJUNA AND SUHRLLEKHA",
+      "author": "Sanjib Kumar Das",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "368733",
+      "isbn": null,
+      "title": "ACHRAYA NAGRAJUN AND YUKTISASTIKAKA",
+      "author": "Sanjib Kumar Das",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Religion & Spirituality"
+      ]
+    },
+    {
       "id": "82693",
       "isbn": "9780143457046",
       "title": "Acid",
@@ -8459,7 +8481,7 @@
     {
       "id": "124007",
       "isbn": null,
-      "title": "Adhyatma sadhanar marma",
+      "title": "Adhyatma Sadhanar Marmasandhane",
       "author": "Prangopal Mukhopadhya",
       "publisher": "Tathagata",
       "pages": null,
@@ -11156,6 +11178,17 @@
       "pages": null,
       "genres": [
         "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "368964",
+      "isbn": null,
+      "title": "Aguner Sahodar",
+      "author": "Chittaranjan Chakraborty, Manabendu Roy",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {
@@ -15558,6 +15591,17 @@
       ]
     },
     {
+      "id": "368844",
+      "isbn": null,
+      "title": "Amader Drishtite Gonit",
+      "author": "Pradip Kumar Majumdar",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "48060",
       "isbn": null,
       "title": "Amader Dujaner Katha Ebong Onnanyo",
@@ -18271,6 +18315,18 @@
       "pages": null,
       "genres": [
         "Arts, Film & Photography"
+      ]
+    },
+    {
+      "id": "368984",
+      "isbn": null,
+      "title": "AMI O AMAR DEHA",
+      "author": "Manmathamohan Basu",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Religion & Spirituality"
       ]
     },
     {
@@ -26476,6 +26532,19 @@
       ]
     },
     {
+      "id": "369049",
+      "isbn": null,
+      "title": "Arakan Rajsabhay Bangala Sahitya",
+      "author": "Abdul Karim, Muhammad Enamul Haq",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
+        "History",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "59210",
       "isbn": null,
       "title": "Arakshaniya",
@@ -31619,6 +31688,17 @@
       ]
     },
     {
+      "id": "368739",
+      "isbn": null,
+      "title": "Atisa and Bodhipathapradipa",
+      "author": "Sanjib Kumar Das",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Religion & Spirituality"
+      ]
+    },
+    {
       "id": "33197",
       "isbn": null,
       "title": "Atisa Dipankar Srigyan",
@@ -31859,6 +31939,17 @@
       "author": "Manabendra Bandyapadhyay",
       "publisher": "Pratibhas",
       "pages": 408,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "368868",
+      "isbn": null,
+      "title": "Atmaja",
+      "author": "Atanu Majumdar",
+      "publisher": "Tathagata",
+      "pages": null,
       "genres": [
         "Literature & Fiction"
       ]
@@ -38774,6 +38865,17 @@
       ]
     },
     {
+      "id": "368836",
+      "isbn": null,
+      "title": "Bangla Farsi-Arabic Upadan",
+      "author": "Dr. Golam Maksud Hilali, Dr. Muhammad Enamul Hoq",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "102279",
       "isbn": null,
       "title": "BANGLA FILMER GAN O SATYAJIT ROY",
@@ -40814,6 +40916,18 @@
       "pages": null,
       "genres": [
         "History"
+      ]
+    },
+    {
+      "id": "368769",
+      "isbn": null,
+      "title": "Banglar Karigar: Jatbinyas O Shilpa",
+      "author": "Saibal Datta, Sudhanshu Kumar Ray",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "History",
+        "Literature & Fiction"
       ]
     },
     {
@@ -46653,6 +46767,18 @@
       ]
     },
     {
+      "id": "368996",
+      "isbn": null,
+      "title": "Bhagaban Tathagata",
+      "author": "Indira Devi",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Religion & Spirituality"
+      ]
+    },
+    {
       "id": "108374",
       "isbn": "9789350407523",
       "title": "Bhagabaner Apan Besh",
@@ -47064,6 +47190,17 @@
       "author": "ARUNAVA DUTTA",
       "publisher": "Girija Library",
       "pages": 252,
+      "genres": [
+        "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "368855",
+      "isbn": null,
+      "title": "Bhaktadhin Bhagawan",
+      "author": "Somnath Nandy",
+      "publisher": "Tathagata",
+      "pages": null,
       "genres": [
         "Religion & Spirituality"
       ]
@@ -64535,6 +64672,29 @@
       ]
     },
     {
+      "id": "368830",
+      "isbn": null,
+      "title": "Bouddha Bharat",
+      "author": "Sree Saratkumar Roy",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "368822",
+      "isbn": null,
+      "title": "Bouddha Dharma",
+      "author": "Satyendra Nath Tagore",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Religion & Spirituality"
+      ]
+    },
+    {
       "id": "297034",
       "isbn": null,
       "title": "Bouddha Parinoy-Padhhati",
@@ -64880,6 +65040,17 @@
       "pages": null,
       "genres": [
         "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "368741",
+      "isbn": null,
+      "title": "Brahmabidyar Jatkinchit",
+      "author": "Sri Makhanlal Roy Chowdhury",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {
@@ -65997,6 +66168,18 @@
       "genres": [
         "Literature & Fiction",
         "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "368962",
+      "isbn": null,
+      "title": "Brindaboner Choy Goswami",
+      "author": "Nareshchandra Jana",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Literature & Fiction"
       ]
     },
     {
@@ -91349,6 +91532,19 @@
       ]
     },
     {
+      "id": "369063",
+      "isbn": null,
+      "title": "Deshbhag: Batoyara O Tattwatalash",
+      "author": "Arindrajit Bandyopadhyay",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
+        "History",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "102437",
       "isbn": null,
       "title": "DESHBHAG: BINASH O BINIRMAN",
@@ -91402,6 +91598,17 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369032",
+      "isbn": null,
+      "title": "Deshbhager Cinema",
+      "author": "SUSHIL SAHA",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Arts, Film & Photography"
       ]
     },
     {
@@ -119084,6 +119291,17 @@
       ]
     },
     {
+      "id": "369042",
+      "isbn": null,
+      "title": "Gosai-Mitrar Dooars Bhraman",
+      "author": "Rupan Sarkar",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Travel & Tourism"
+      ]
+    },
+    {
       "id": "216637",
       "isbn": null,
       "title": "Gosaibagan Set Of 3 Volume",
@@ -124206,7 +124424,7 @@
     {
       "id": "76454",
       "isbn": null,
-      "title": "HARIYE JAOWA HIRE",
+      "title": "Hariye Jaowa Hire",
       "author": "PATRA BHARATI",
       "publisher": "Patra Bharati",
       "pages": 256,
@@ -124295,7 +124513,7 @@
     {
       "id": "57646",
       "isbn": "9788183745062",
-      "title": "HARIYE JAOWA LEKHA-VOL 2",
+      "title": "Hariye Jaowa Lekha Vol 2",
       "author": "Shirshendu Mukhopadhyay",
       "publisher": "Patra Bharati",
       "pages": 400,
@@ -131352,7 +131570,7 @@
     {
       "id": "2765",
       "isbn": "9788194136682",
-      "title": "INDIRA",
+      "title": "Indira",
       "author": "Bankim Chandra Chattopadhyay",
       "publisher": "Patra Bharati",
       "pages": 32,
@@ -131612,7 +131830,7 @@
       "title": "Inner Engineering",
       "author": "Sadhguru",
       "publisher": "Patra Bharati",
-      "pages": 302,
+      "pages": 301,
       "genres": [
         "Religion & Spirituality"
       ]
@@ -134730,7 +134948,7 @@
     {
       "id": "21686",
       "isbn": "9788183742474",
-      "title": "Jagumama Rahasya Samagra : Volume 2",
+      "title": "JAGUMAMA RAHASYA SAMAGRA VOLUME 2",
       "author": "Tridib Kumar Chattopadhyay",
       "publisher": "Patra Bharati",
       "pages": 268,
@@ -134777,10 +134995,10 @@
     {
       "id": "303340",
       "isbn": "9789347601170",
-      "title": "JAHA BOLIBO KOTHYO BOLIBO",
+      "title": "Jaha Bolibo Kothyo Bolibo",
       "author": "যাহা বলিব কথ্য বলিব",
       "publisher": "Patra Bharati",
-      "pages": 216,
+      "pages": 215,
       "genres": [
         "Literature & Fiction"
       ]
@@ -134960,6 +135178,17 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "368838",
+      "isbn": null,
+      "title": "Jain Ramayaner Kahini",
+      "author": "Nitai Mallick",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Religion & Spirituality"
       ]
     },
     {
@@ -139275,6 +139504,18 @@
       ]
     },
     {
+      "id": "368971",
+      "isbn": null,
+      "title": "Jeshu Khrista O Buddha Dharmo",
+      "author": "Karma Jnana Vajra Repa",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Religion & Spirituality"
+      ]
+    },
+    {
       "id": "84151",
       "isbn": null,
       "title": "JESOB GALPO CHHOTO THEKE BORO HOY",
@@ -140439,6 +140680,18 @@
       ]
     },
     {
+      "id": "369077",
+      "isbn": null,
+      "title": "Jibanananda Srishti O Sankat",
+      "author": "Susmita Som",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "61249",
       "isbn": null,
       "title": "Jibanananda, Sudhindranath Ebang … ll Himani Bandyopadhyay",
@@ -141492,6 +141745,17 @@
       ]
     },
     {
+      "id": "368743",
+      "isbn": null,
+      "title": "Jinputrader Saitrish Anushilan",
+      "author": "Sanjib Kumar Das",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Religion & Spirituality"
+      ]
+    },
+    {
       "id": "305731",
       "isbn": "9789394254770",
       "title": "Jipidar Diary",
@@ -141717,7 +141981,7 @@
     {
       "id": "83699",
       "isbn": "9789394913288",
-      "title": "Jochona o Jananir Galpo",
+      "title": "Jochona O Jananir Galpo",
       "author": "Humayun Ahmed",
       "publisher": "Patra Bharati",
       "pages": 464,
@@ -151481,6 +151745,17 @@
       ]
     },
     {
+      "id": "368810",
+      "isbn": null,
+      "title": "Karmapa: 1110–2010, 900 Years",
+      "author": "Ramkrishna Das",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
+      ]
+    },
+    {
       "id": "315766",
       "isbn": null,
       "title": "Karmapurbo o Karmakalin Sikshak Siksha (MEd, 1st Sem)",
@@ -152333,6 +152608,17 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369044",
+      "isbn": null,
+      "title": "Katha Chhitmahal",
+      "author": "Debabrata Chaki",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "History"
       ]
     },
     {
@@ -155803,6 +156089,17 @@
       "pages": null,
       "genres": [
         "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "368757",
+      "isbn": "9788168086104",
+      "title": "Khujechhi Toke Raat Birete",
+      "author": "Himi Mitra Roy",
+      "publisher": "Book Farm",
+      "pages": 136,
+      "genres": [
+        "Crime, Thriller & Mystery"
       ]
     },
     {
@@ -163358,6 +163655,17 @@
       ]
     },
     {
+      "id": "369070",
+      "isbn": null,
+      "title": "Kurano Sei Fulguli",
+      "author": "Suchandra Roy",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "107523",
       "isbn": null,
       "title": "Kurbani Athaba Carnival",
@@ -167428,6 +167736,18 @@
       ]
     },
     {
+      "id": "368946",
+      "isbn": null,
+      "title": "Lucknowr Nabab Nama",
+      "author": "SAIKAT NEOGY, Soumyabrata Dasgupta",
+      "publisher": "Rajasree Publication",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
+        "History"
+      ]
+    },
+    {
       "id": "288843",
       "isbn": "9788199706361",
       "title": "Ludo",
@@ -170787,6 +171107,18 @@
       ]
     },
     {
+      "id": "368989",
+      "isbn": null,
+      "title": "Mahapraner Bhubone",
+      "author": "Tapas Adhikary",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Nature"
+      ]
+    },
+    {
       "id": "210993",
       "isbn": null,
       "title": "Mahaprasthan",
@@ -173093,6 +173425,17 @@
       "genres": [
         "Crime, Thriller & Mystery",
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "368766",
+      "isbn": "9788168086234",
+      "title": "Manchitra Abhijan",
+      "author": "Ajitesh Nag",
+      "publisher": "Book Farm",
+      "pages": 136,
+      "genres": [
+        "Crime, Thriller & Mystery"
       ]
     },
     {
@@ -181489,6 +181832,17 @@
       "pages": 184,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "368870",
+      "isbn": null,
+      "title": "Mokshabhumi Narmadar Pathe",
+      "author": "Swami Sahadevananda",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Travel & Tourism"
       ]
     },
     {
@@ -212189,6 +212543,17 @@
       ]
     },
     {
+      "id": "368874",
+      "isbn": null,
+      "title": "Pikaso Jibon and Silpa",
+      "author": "Anjali Choudhary",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
+      ]
+    },
+    {
       "id": "25785",
       "isbn": null,
       "title": "PIKUR DAYERI O ANYANYA",
@@ -215410,6 +215775,18 @@
       ]
     },
     {
+      "id": "368851",
+      "isbn": null,
+      "title": "Prachin Bharate Ganit Charcha",
+      "author": "Pradip Kumar Majumdar",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "217797",
       "isbn": null,
       "title": "Prachin Bharate Greek Parjatak",
@@ -215418,6 +215795,18 @@
       "pages": null,
       "genres": [
         "Historical Fiction"
+      ]
+    },
+    {
+      "id": "368846",
+      "isbn": null,
+      "title": "Prachin Bharate Jyamiti Charcha",
+      "author": "Pradip Kumar Majumdar",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
+        "Literature & Fiction"
       ]
     },
     {
@@ -215441,6 +215830,18 @@
       "genres": [
         "Literature & Fiction",
         "Society & Social Sciences Sports"
+      ]
+    },
+    {
+      "id": "368849",
+      "isbn": null,
+      "title": "Prachin Bharate Trikonomiti Charcha",
+      "author": "Pradip Kumar Majumdar",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
+        "Literature & Fiction"
       ]
     },
     {
@@ -217331,6 +217732,17 @@
       ]
     },
     {
+      "id": "368973",
+      "isbn": null,
+      "title": "Prasanga: Ramkinkar Beijer shilpa vabna",
+      "author": "Shibaprasad Beij",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
+      ]
+    },
+    {
       "id": "74162",
       "isbn": null,
       "title": "PRASANGA: RAMKRISHNA RABINDRANATH",
@@ -217350,6 +217762,31 @@
       "pages": 123,
       "genres": [
         "Children's Collection"
+      ]
+    },
+    {
+      "id": "368986",
+      "isbn": null,
+      "title": "Prascho-O-Praschato Darshoner Itihas Vol 1",
+      "author": "Sarvepalli Radhakrishnan",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
+        "History",
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "368960",
+      "isbn": null,
+      "title": "Prascho-O-Praschato Darshoner Itihas Vol 2",
+      "author": "Sarvepalli Radhakrishnan",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
+        "History"
       ]
     },
     {
@@ -220104,6 +220541,17 @@
       ]
     },
     {
+      "id": "368872",
+      "isbn": null,
+      "title": "Probase Dyber Base",
+      "author": "Kunal Chattopadhyay",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Travel & Tourism"
+      ]
+    },
+    {
       "id": "228337",
       "isbn": "9789393472274",
       "title": "Probaser Hijibiji",
@@ -221306,6 +221754,18 @@
       "author": "T. Roy",
       "publisher": "S Chand",
       "pages": 624,
+      "genres": [
+        "State Level(PSC)",
+        "WBPSC Clerkship"
+      ]
+    },
+    {
+      "id": "368776",
+      "isbn": "9788198513229",
+      "title": "PSC Sub-Inspector of Schools Gateway",
+      "author": "Bikram Sardar, Dr. Samaresh Adak, Shyamal Sardar",
+      "publisher": "Oxizone books",
+      "pages": 944,
       "genres": [
         "State Level(PSC)",
         "WBPSC Clerkship"
@@ -227090,7 +227550,7 @@
     {
       "id": "2527",
       "isbn": "9788194136675",
-      "title": "RADHARANI",
+      "title": "Radharani",
       "author": "BANKIM CHANDRA CHATTOPADHYA",
       "publisher": "Patra Bharati",
       "pages": 28,
@@ -230733,7 +231193,7 @@
     {
       "id": "257918",
       "isbn": "9789393171368",
-      "title": "Ram Bola Tulsidas",
+      "title": "Rambola Tulsidas",
       "author": "Sanjib Chattopadhyay",
       "publisher": "Patra Bharati",
       "pages": 96,
@@ -234450,6 +234910,18 @@
       ]
     },
     {
+      "id": "369030",
+      "isbn": null,
+      "title": "Rekho, Ma, Madhure Mone",
+      "author": "Asit Baran Giri",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "342072",
       "isbn": null,
       "title": "Relationship",
@@ -237539,7 +238011,7 @@
     {
       "id": "51245",
       "isbn": "9788183744867",
-      "title": "Ruku Suku Samagra",
+      "title": "RUKU SUKU SAMAGRA",
       "author": "Sanjib Chattopadhyay",
       "publisher": "Patra Bharati",
       "pages": 352,
@@ -239301,6 +239773,28 @@
       ]
     },
     {
+      "id": "368816",
+      "isbn": null,
+      "title": "Sachitra Prakritibad Abhidhan – Volume 2, A-Na",
+      "author": "Mahatma Ramkamal Vidyalankar, Shri Sharatchandra Shastri",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "368814",
+      "isbn": null,
+      "title": "Sachitra Prakritibad Abhidhan — Volume 1, A–Na",
+      "author": "Mahatma Ramkamal Vidyalankar, Shri Sharatchandra Shastri",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "111856",
       "isbn": null,
       "title": "SACHITRA SAHAJ PARIBARIK HOMEO CHIKITSA",
@@ -240082,7 +240576,7 @@
     {
       "id": "37549",
       "isbn": "9788183746663",
-      "title": "SADHU OJHA ASCHE",
+      "title": "Sadhu Ojha asche",
       "author": "MRIGANKA BHATTACHARYA",
       "publisher": "Patra Bharati",
       "pages": 176,
@@ -240867,7 +241361,7 @@
       "title": "Sahaj Path Samagra 1,2 & 3",
       "author": "Rabindranath Tagore",
       "publisher": "Patra Bharati",
-      "pages": 172,
+      "pages": 174,
       "genres": [
         "Children's Collection"
       ]
@@ -242003,6 +242497,18 @@
       "pages": null,
       "genres": [
         "Health, Fitness and Nutrition"
+      ]
+    },
+    {
+      "id": "369017",
+      "isbn": null,
+      "title": "Sajanikanter Shoni O Robi",
+      "author": "Dr. Mallika Dasgupta",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Literature & Fiction"
       ]
     },
     {
@@ -244307,6 +244813,17 @@
       ]
     },
     {
+      "id": "369011",
+      "isbn": null,
+      "title": "Sana ar Hopsur Galpo",
+      "author": "Ambarish Ghosh",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Children's Collection"
+      ]
+    },
+    {
       "id": "16509",
       "isbn": null,
       "title": "Sananda",
@@ -245996,6 +246513,18 @@
       ]
     },
     {
+      "id": "368827",
+      "isbn": null,
+      "title": "Sankhyodarshan",
+      "author": "Upendranath Mukhopadhyay",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Religion & Spirituality"
+      ]
+    },
+    {
       "id": "115287",
       "isbn": "9789354255960",
       "title": "Sankirtan",
@@ -246671,6 +247200,18 @@
       "pages": null,
       "genres": [
         "Poetry"
+      ]
+    },
+    {
+      "id": "368825",
+      "isbn": null,
+      "title": "SaptaGoswami",
+      "author": "Satish Chandra Mitra",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Religion & Spirituality"
       ]
     },
     {
@@ -248987,6 +249528,18 @@
       ]
     },
     {
+      "id": "368834",
+      "isbn": null,
+      "title": "Satya Selukas Ki Bichitra Ei Rajniti",
+      "author": "Dulal Chottapadhyay",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Politics"
+      ]
+    },
+    {
       "id": "97822",
       "isbn": null,
       "title": "Satya Selukas! Ki Bichitra….. (সত্য সেলুকস! কি বিচিত্র…)",
@@ -251249,7 +251802,7 @@
     {
       "id": "2348",
       "isbn": "9788183745963",
-      "title": "Senorita",
+      "title": "SENORITA",
       "author": "Krishnendu Mukhopadhyay",
       "publisher": "Patra Bharati",
       "pages": 111,
@@ -252133,6 +252686,18 @@
       "genres": []
     },
     {
+      "id": "368853",
+      "isbn": null,
+      "title": "Sera Jagadish Gupta Vol-II",
+      "author": "Sarosij Basu",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "212568",
       "isbn": null,
       "title": "Sera Jayanta Manik",
@@ -252842,17 +253407,6 @@
       "author": "Samaresh Majumdar",
       "publisher": "Patra Bharati",
       "pages": 674,
-      "genres": [
-        "Literature & Fiction"
-      ]
-    },
-    {
-      "id": "132422",
-      "isbn": null,
-      "title": "Sera Voutik",
-      "author": "HARINARAYAN CHATTOPADHYAY",
-      "publisher": "Latika Prakashani",
-      "pages": null,
       "genres": [
         "Literature & Fiction"
       ]
@@ -254033,6 +254587,17 @@
       ]
     },
     {
+      "id": "369055",
+      "isbn": null,
+      "title": "Shahar Kolkatar Upekkhito Ful O Katha",
+      "author": "Kallol Sarkar",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Nature"
+      ]
+    },
+    {
       "id": "100341",
       "isbn": null,
       "title": "SHAHARANPURER DAKAT",
@@ -254630,6 +255195,18 @@
       "genres": [
         "Arts, Film & Photography",
         "Children's Collection"
+      ]
+    },
+    {
+      "id": "368982",
+      "isbn": null,
+      "title": "Shakyamuni Charit O Nirbantatwa",
+      "author": "Sadhu Agharnath Gupta",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Religion & Spirituality"
       ]
     },
     {
@@ -259006,6 +259583,20 @@
       ]
     },
     {
+      "id": "368842",
+      "isbn": null,
+      "title": "SHIVAJI",
+      "author": "Jadunath Sarkar",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Historical Fiction",
+        "History",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "320133",
       "isbn": "9789393833716",
       "title": "Shivaji",
@@ -261252,6 +261843,17 @@
       "title": "SHRIMAD BHAGWAT GEETA",
       "author": "Swami Jagadiswarananda",
       "publisher": "Udbodhan",
+      "pages": null,
+      "genres": [
+        "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "368859",
+      "isbn": null,
+      "title": "Shrimadbhagabad Gita (Vol. II)",
+      "author": "Sri Bhupendranath Sanyal",
+      "publisher": "Tathagata",
       "pages": null,
       "genres": [
         "Religion & Spirituality"
@@ -264801,6 +265403,17 @@
       ]
     },
     {
+      "id": "368967",
+      "isbn": null,
+      "title": "Smritir Soroni Beye",
+      "author": "Swapan Bhattacharyya",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
+      ]
+    },
+    {
       "id": "367041",
       "isbn": null,
       "title": "Smritir Uthon Theke",
@@ -265900,6 +266513,17 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "368807",
+      "isbn": "9788168086180",
+      "title": "Sonali Chakra",
+      "author": "Soumitra Biswas",
+      "publisher": "Book Farm",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery"
       ]
     },
     {
@@ -267495,17 +268119,6 @@
       ]
     },
     {
-      "id": "132378",
-      "isbn": null,
-      "title": "Sreshtha Galpo",
-      "author": "Prabhat Kumar Mukhopadhyay",
-      "publisher": "Latika Prakashani",
-      "pages": null,
-      "genres": [
-        "Literature & Fiction"
-      ]
-    },
-    {
       "id": "4001",
       "isbn": null,
       "title": "SRESHTHA KABITA",
@@ -268249,20 +268862,9 @@
       "title": "Srestho Jibanananda",
       "author": "Jibanananda Das",
       "publisher": "Patra Bharati",
-      "pages": 879,
+      "pages": 880,
       "genres": [
         "Poetry"
-      ]
-    },
-    {
-      "id": "130705",
-      "isbn": null,
-      "title": "Srestho Lekhok Srestho Golpo",
-      "author": "Baridbaran Ghosh",
-      "publisher": "Latika Prakashani",
-      "pages": null,
-      "genres": [
-        "Literature & Fiction"
       ]
     },
     {
@@ -269769,7 +270371,7 @@
       "title": "SRI UCHHISHTA GANPATI RAHASYA",
       "author": "SURAJ KUMAR DAS",
       "publisher": "Patra Bharati",
-      "pages": 183,
+      "pages": 184,
       "genres": [
         "Religion & Spirituality"
       ]
@@ -270217,6 +270819,17 @@
       ]
     },
     {
+      "id": "368878",
+      "isbn": null,
+      "title": "Srimad Bhagavad Gita",
+      "author": "Sri Sri Krishnanandaswami",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Religion & Spirituality"
+      ]
+    },
+    {
       "id": "368618",
       "isbn": null,
       "title": "Srimad Bhagavad Gita",
@@ -270334,6 +270947,39 @@
       "title": "Srimadbhagabad Gita 3 Volumes combined",
       "author": "Sri Bhupendra Nath Sanyal, Sri Shyama Charan Lahiri",
       "publisher": "Prachi Publication",
+      "pages": null,
+      "genres": [
+        "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "368863",
+      "isbn": null,
+      "title": "Srimadbhagabad Gita Vol-I",
+      "author": "Sri Bhupendranath Sanyal",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "368857",
+      "isbn": null,
+      "title": "SRIMADBHAGABAD GITA VOL-III",
+      "author": "Sri Bhupendranath Sanyal",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "368975",
+      "isbn": null,
+      "title": "Srimadbhagabad Gita: A Psychological View",
+      "author": "Dr. Rituparna Basak",
+      "publisher": "Tathagata",
       "pages": null,
       "genres": [
         "Religion & Spirituality"
@@ -273094,6 +273740,18 @@
       ]
     },
     {
+      "id": "369025",
+      "isbn": null,
+      "title": "Sukumar O Samakal",
+      "author": "Sushmita Som",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Historical Fiction"
+      ]
+    },
+    {
       "id": "108101",
       "isbn": null,
       "title": "Sukumar Rachana Samagra",
@@ -273606,18 +274264,6 @@
       "pages": null,
       "genres": [
         "Crime, Thriller & Mystery"
-      ]
-    },
-    {
-      "id": "132120",
-      "isbn": null,
-      "title": "SUNDAY SUSPENSE",
-      "author": "সানডে সাসপেন্স",
-      "publisher": "Latika Prakashani",
-      "pages": null,
-      "genres": [
-        "Crime, Thriller & Mystery",
-        "Literature & Fiction"
       ]
     },
     {
@@ -275969,6 +276615,17 @@
       ]
     },
     {
+      "id": "368969",
+      "isbn": null,
+      "title": "Swami Vivekanander Khudrashilpa Chinta",
+      "author": "Chiranjoy Chakraborty",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "28842",
       "isbn": null,
       "title": "SWAMI VIVEKANANDER KOTHAMRITA",
@@ -278099,6 +278756,17 @@
       "genres": [
         "Biographies, Diaries & True Accounts",
         "History"
+      ]
+    },
+    {
+      "id": "368746",
+      "isbn": null,
+      "title": "Syamaprasadiya : Shyama Prasad Mukherjee Bisayak 50Ti Lekhar Sonkalon",
+      "author": "Dr. Ayan Banerjee, Dr. Smaranika Banerjee",
+      "publisher": "Deep Prakashan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
       ]
     },
     {
@@ -287235,6 +287903,18 @@
       ]
     },
     {
+      "id": "368840",
+      "isbn": null,
+      "title": "THERIGATHA",
+      "author": "Vikhu Shilvadra",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Religion & Spirituality"
+      ]
+    },
+    {
       "id": "366476",
       "isbn": null,
       "title": "Thik Barota Bhoy",
@@ -288249,6 +288929,17 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369006",
+      "isbn": null,
+      "title": "Tin Bouddhashan O Char Purnashan",
+      "author": "Jyotish Chandra Ghosh",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Travel & Tourism"
       ]
     },
     {
@@ -293830,6 +294521,19 @@
       ]
     },
     {
+      "id": "369037",
+      "isbn": null,
+      "title": "Unish Shatak : Kato Katha",
+      "author": "Ashis Khastagir",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
+        "History",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "90566",
       "isbn": null,
       "title": "UNISH SHATAKE BANGALIR BUDDHI CHORCHAY BRAMHOSAMAJ",
@@ -293838,6 +294542,17 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "368731",
+      "isbn": null,
+      "title": "Unish Shataker Bangla-Bangali O Vidyasagar",
+      "author": "Dr. Shanti Singha",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
       ]
     },
     {
@@ -296154,6 +296869,20 @@
       ]
     },
     {
+      "id": "368956",
+      "isbn": null,
+      "title": "Upper Primary TET Pure Science (2nd Edition)",
+      "author": "Kartick Chandra Mondal",
+      "publisher": "Mondal Prakashani",
+      "pages": null,
+      "genres": [
+        "Exam Preparation",
+        "Teaching & Training",
+        "Upper Primary Tet",
+        "WB Primary Tet"
+      ]
+    },
+    {
       "id": "368191",
       "isbn": null,
       "title": "Upper Primary TET Pure Science (Mondal’s Sure Success Series)",
@@ -298046,6 +298775,17 @@
       ]
     },
     {
+      "id": "368979",
+      "isbn": null,
+      "title": "Vidyasagar Smaranika",
+      "author": "Haripada Chakravarti",
+      "publisher": "Tathagata",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "223815",
       "isbn": null,
       "title": "Vidyasagar Somajh o Sanskriti",
@@ -298074,6 +298814,17 @@
       "author": "Himabanta bandyopadhyay",
       "publisher": "Pratibhas",
       "pages": 160,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
+      ]
+    },
+    {
+      "id": "368728",
+      "isbn": null,
+      "title": "Vidyasagar-Smriti",
+      "author": "Purnachandra Dey, Udbhatsagar",
+      "publisher": "Tathagata",
+      "pages": null,
       "genres": [
         "Biographies, Diaries & True Accounts"
       ]
@@ -301293,6 +302044,28 @@
       ]
     },
     {
+      "id": "369071",
+      "isbn": null,
+      "title": "দেশভাগ ও সুন্দরবন : স্মৃতিপটে ইতিকথা",
+      "author": "Swapan Kumar Mandal",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "History"
+      ]
+    },
+    {
+      "id": "369057",
+      "isbn": null,
+      "title": "প্যারীচাঁদ মিত্র রচনাবলী",
+      "author": "PEARY CHAND MITRA",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "367778",
       "isbn": null,
       "title": "ব্যাসবাক্য সম্প্রসারণ",
@@ -301334,6 +302107,17 @@
       "pages": null,
       "genres": [
         "Cooking"
+      ]
+    },
+    {
+      "id": "369079",
+      "isbn": null,
+      "title": "রামায়ণী কথা",
+      "author": "Dinesh Chandra Sen",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {
