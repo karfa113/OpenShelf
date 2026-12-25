@@ -1,9 +1,9 @@
 {
   "source": "https://boichitro.in",
-  "last_synced_at": "2026-12-24T09:12:12+00:00",
-  "total_books": 27086,
-  "new_books_this_run": 72,
-  "updated_books_this_run": 27017,
+  "last_synced_at": "2026-12-25T09:25:43+00:00",
+  "total_books": 27225,
+  "new_books_this_run": 139,
+  "updated_books_this_run": 27086,
   "books": [
     {
       "id": "103221",
@@ -2480,6 +2480,18 @@
       ]
     },
     {
+      "id": "369446",
+      "isbn": null,
+      "title": "A Tribute to Raja Rammohan Roy On His 250th Birth Anniversary",
+      "author": "Jyoti Bikash Nath",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "27739",
       "isbn": null,
       "title": "A Useful Guide Book for CTET",
@@ -4422,6 +4434,19 @@
       ]
     },
     {
+      "id": "369317",
+      "isbn": null,
+      "title": "Abadi Sundarban",
+      "author": "Swapan Kumar Mandal",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Nature",
+        "Travel & Tourism"
+      ]
+    },
+    {
       "id": "57490",
       "isbn": null,
       "title": "Abagahan ll Ghanashyam Chowdhury",
@@ -5113,6 +5138,17 @@
       "title": "Abashyambhabi",
       "author": "Ajitesh Nag",
       "publisher": "Ananda Publishers",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369659",
+      "isbn": null,
+      "title": "Abatamasi",
+      "author": "Surajit Basu",
+      "publisher": "Sopan",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -15425,6 +15461,17 @@
       ]
     },
     {
+      "id": "369740",
+      "isbn": null,
+      "title": "Alpo Swolpa Golpo",
+      "author": "Pradip De Sarkar",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "210790",
       "isbn": "9789393703934",
       "title": "Alposwalpo Golpo । Aparna Ganguly । অল্পস্বল্প গল্প । অপর্ণা গাঙ্গুলী",
@@ -25110,6 +25157,18 @@
       ]
     },
     {
+      "id": "369532",
+      "isbn": "9788118331766",
+      "title": "Apakalpa 3 (Taroti Aparthibo Galper Shangkalan)",
+      "author": "Shabnam Dutta",
+      "publisher": "Freedom",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery",
+        "Horror"
+      ]
+    },
+    {
       "id": "126327",
       "isbn": null,
       "title": "Apan Katha",
@@ -28358,6 +28417,18 @@
       ]
     },
     {
+      "id": "369130",
+      "isbn": null,
+      "title": "Arunesh Ghosh Rachana Samagra 1",
+      "author": "Arunesh Ghosh",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "302758",
       "isbn": "9789347434655",
       "title": "Arunima Abash",
@@ -30374,6 +30445,18 @@
       "genres": [
         "Biographies, Diaries & True Accounts",
         "History"
+      ]
+    },
+    {
+      "id": "369561",
+      "isbn": null,
+      "title": "Asome Bangaler Tin Shotru",
+      "author": "Muzib Swadeshi",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Politics"
       ]
     },
     {
@@ -40818,6 +40901,17 @@
       ]
     },
     {
+      "id": "369386",
+      "isbn": null,
+      "title": "Banglar Haraphe Odia Sahitya Ebong Odia Haraphe Banglar Sahitya",
+      "author": "DR. SANTANU DALAI",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "238698",
       "isbn": "9789350610046",
       "title": "Banglar Itihas",
@@ -41524,6 +41618,17 @@
       "title": "Banglar Sera Kalpabigyan",
       "author": "Himangshu Sarkar",
       "publisher": "Asian Publication",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369689",
+      "isbn": null,
+      "title": "Banglar Shabda-Mela",
+      "author": "Asis Khastagir",
+      "publisher": "Sopan",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -46348,6 +46453,18 @@
       ]
     },
     {
+      "id": "369775",
+      "isbn": null,
+      "title": "Betaal Oshtabingshoti",
+      "author": "Suporno Sarkar",
+      "publisher": "Readers Express",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery",
+        "Horror"
+      ]
+    },
+    {
       "id": "318079",
       "isbn": "9789370170803",
       "title": "Betal",
@@ -49166,6 +49283,17 @@
       ]
     },
     {
+      "id": "369346",
+      "isbn": null,
+      "title": "Bharate Bauddha Dharmer Itihas",
+      "author": "Lama Taranatha, sumanpal bhikkhu",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "339286",
       "isbn": null,
       "title": "Bharate Betar",
@@ -50908,6 +51036,17 @@
       "title": "Bhasha Artha Satya",
       "author": "Sukanta Chowdhury",
       "publisher": "Ananda Publishers",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369116",
+      "isbn": null,
+      "title": "Bhasha Niye Jato Kotha",
+      "author": "Goutam Guho Roy",
+      "publisher": "Sopan",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -58967,6 +59106,18 @@
       ]
     },
     {
+      "id": "369623",
+      "isbn": null,
+      "title": "Bipanna Poribeser Akhyan",
+      "author": "Biswajit Panda",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Nature"
+      ]
+    },
+    {
       "id": "102507",
       "isbn": null,
       "title": "BIPANNAKALER BHELA",
@@ -60755,6 +60906,17 @@
       "pages": null,
       "genres": [
         "History"
+      ]
+    },
+    {
+      "id": "369305",
+      "isbn": null,
+      "title": "Bishoy Abhidhan",
+      "author": "Satyabrata Ghosal",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {
@@ -63588,6 +63750,17 @@
       ]
     },
     {
+      "id": "369153",
+      "isbn": null,
+      "title": "Bombay Blood",
+      "author": "Shukdev Das",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "73059",
       "isbn": null,
       "title": "BON FARINGER DANA",
@@ -65510,6 +65683,19 @@
       ]
     },
     {
+      "id": "369647",
+      "isbn": null,
+      "title": "Brattajaner Brittanta ( Prasanga: Bharat-Bangladesh Chhitmahal )",
+      "author": "Debabrata Chaki",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
+        "History",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "292691",
       "isbn": "9789388965866",
       "title": "Bratya",
@@ -66745,7 +66931,7 @@
       "publisher": "Deys Publishing",
       "pages": null,
       "genres": [
-        "Health, Family & Personal Development"
+        "Agriculture"
       ]
     },
     {
@@ -68501,6 +68687,17 @@
       ]
     },
     {
+      "id": "369204",
+      "isbn": null,
+      "title": "Campuse",
+      "author": "Ranjan Roy",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "328361",
       "isbn": null,
       "title": "Camus-Kafka",
@@ -68865,6 +69062,20 @@
       "genres": [
         "Crime, Thriller & Mystery",
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369660",
+      "isbn": null,
+      "title": "Caste, Class, Status and Protest",
+      "author": "Dr. Bipul Mandal",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "History",
+        "Politics",
+        "Society & Social Sciences Sports"
       ]
     },
     {
@@ -74955,6 +75166,17 @@
       ]
     },
     {
+      "id": "369786",
+      "isbn": null,
+      "title": "Chena Bamuner Poite",
+      "author": "Kishalaya Gupta",
+      "publisher": "Akshar Sanglap Prakashan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "366328",
       "isbn": null,
       "title": "Chena Bandhu Achena Path",
@@ -75480,6 +75702,17 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369784",
+      "isbn": null,
+      "title": "Chhande Gantha, Chharar Katha",
+      "author": "Animesh Mondal",
+      "publisher": "Akshar Sanglap Prakashan",
+      "pages": null,
+      "genres": [
+        "Poetry"
       ]
     },
     {
@@ -78458,6 +78691,17 @@
       "author": "EKRAM ALI",
       "publisher": "Dhansere",
       "pages": 96,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369715",
+      "isbn": null,
+      "title": "Chitmahaler Galpo",
+      "author": "BARENDU MANDAL",
+      "publisher": "Sopan",
+      "pages": null,
       "genres": [
         "Literature & Fiction"
       ]
@@ -83580,6 +83824,18 @@
       ]
     },
     {
+      "id": "369752",
+      "isbn": null,
+      "title": "Communism: Swapno O Bastobota",
+      "author": "Jishnu Basu",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "History",
+        "Politics"
+      ]
+    },
+    {
       "id": "358397",
       "isbn": null,
       "title": "Communist Party Ki O Keno?",
@@ -84069,6 +84325,17 @@
       "author": "Dhiman Dasgupta",
       "publisher": "Banishilpa",
       "pages": 182,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369178",
+      "isbn": null,
+      "title": "Compromise",
+      "author": "SHUKDEB DAS",
+      "publisher": "Sopan",
+      "pages": null,
       "genres": [
         "Literature & Fiction"
       ]
@@ -85994,6 +86261,17 @@
       ]
     },
     {
+      "id": "369162",
+      "isbn": null,
+      "title": "Dag",
+      "author": "Sukdeb Das",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "346335",
       "isbn": null,
       "title": "Dagdha",
@@ -87178,6 +87456,17 @@
       "genres": [
         "Literature & Fiction",
         "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "369331",
+      "isbn": null,
+      "title": "Dampatya: Abhighat O Abhipray",
+      "author": "ARINDRAJIT BANERJEE",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {
@@ -92777,6 +93066,18 @@
       ]
     },
     {
+      "id": "369369",
+      "isbn": null,
+      "title": "Dhangser Mukhe Prithibi",
+      "author": "Narendu Bhattacharya",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Nature"
+      ]
+    },
+    {
       "id": "336109",
       "isbn": "9789347922176",
       "title": "Dhanmundi 32 Porabarir Sanlap",
@@ -94201,6 +94502,17 @@
       ]
     },
     {
+      "id": "369407",
+      "isbn": null,
+      "title": "Dibyendu Paliter Chotogolpo : Jibonbikshon O Shilpangik",
+      "author": "Dr. Partha Saha",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "109595",
       "isbn": null,
       "title": "Dictatorer Khoje ? Etodur ?",
@@ -94617,6 +94929,17 @@
       "title": "DINABANDHU RACHANABALI",
       "author": "Dinabandhu Mitra",
       "publisher": "Ashok Book Agency",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369402",
+      "isbn": null,
+      "title": "Dinajpurer Biyer Gaan Rup O Boichitra",
+      "author": "Goutam Sarkar",
+      "publisher": "Sopan",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -99358,6 +99681,17 @@
       ]
     },
     {
+      "id": "369806",
+      "isbn": null,
+      "title": "E Dussamay",
+      "author": "Mitali Jana",
+      "publisher": "Akshar Sanglap Prakashan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "116080",
       "isbn": null,
       "title": "E Ganj Balukamoy E Deho Pinjar",
@@ -101450,6 +101784,18 @@
       ]
     },
     {
+      "id": "369595",
+      "isbn": null,
+      "title": "Ek Faguner Golpo",
+      "author": "SHUKDEB DAS",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Romance"
+      ]
+    },
+    {
       "id": "357049",
       "isbn": null,
       "title": "Ek Fali Chand",
@@ -102562,6 +102908,17 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369473",
+      "isbn": "9788169435796",
+      "title": "Ekadashi Chhayaranira",
+      "author": "Riksundar Bandyopadhyay",
+      "publisher": "Deep Prakashan",
+      "pages": null,
+      "genres": [
+        "Horror"
       ]
     },
     {
@@ -103957,6 +104314,18 @@
       ]
     },
     {
+      "id": "369109",
+      "isbn": null,
+      "title": "Ekta Violin Bajano Dine",
+      "author": "Bandish Ghosh",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Poetry"
+      ]
+    },
+    {
       "id": "15933",
       "isbn": null,
       "title": "Ektara",
@@ -104672,6 +105041,17 @@
       "title": "Elora",
       "author": "Prasenjit Dasgupta",
       "publisher": "Patralekha",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369729",
+      "isbn": null,
+      "title": "Elvis O Amolasundari",
+      "author": "Shamik Ghosh",
+      "publisher": "Sopan",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -119081,6 +119461,18 @@
       ]
     },
     {
+      "id": "369365",
+      "isbn": null,
+      "title": "Gopon Kotha",
+      "author": "Manika Saha",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "2279",
       "isbn": null,
       "title": "Gopon Prem",
@@ -119389,6 +119781,19 @@
       "publisher": "Parul Prakashani",
       "pages": null,
       "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369184",
+      "isbn": null,
+      "title": "Gourabmoy Gour-Banga",
+      "author": "Kedarnath Gupta",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
+        "History",
         "Literature & Fiction"
       ]
     },
@@ -124424,7 +124829,7 @@
     {
       "id": "76454",
       "isbn": null,
-      "title": "Hariye Jaowa Hire",
+      "title": "HARIYE JAOWA HIRE",
       "author": "PATRA BHARATI",
       "publisher": "Patra Bharati",
       "pages": 256,
@@ -124513,7 +124918,7 @@
     {
       "id": "57646",
       "isbn": "9788183745062",
-      "title": "Hariye Jaowa Lekha Vol 2",
+      "title": "HARIYE JAOWA LEKHA-VOL 2",
       "author": "Shirshendu Mukhopadhyay",
       "publisher": "Patra Bharati",
       "pages": 400,
@@ -126253,6 +126658,18 @@
       "pages": 108,
       "genres": [
         "Children's Collection"
+      ]
+    },
+    {
+      "id": "369440",
+      "isbn": null,
+      "title": "Hazards and Livelihoods of the Sunderbans",
+      "author": "Gautam Kumar Das",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Nature"
       ]
     },
     {
@@ -128777,6 +129194,19 @@
       "pages": 147,
       "genres": [
         "Historical Fiction"
+      ]
+    },
+    {
+      "id": "369322",
+      "isbn": null,
+      "title": "History of Dinajpur",
+      "author": "Dr. Bipul Mandal, Dr. Kartik Chandra Sutradhar, Dr. Poulami Bhowal, Ramendra Nath Bhowmick",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
+        "History",
+        "Literature & Fiction"
       ]
     },
     {
@@ -131513,6 +131943,19 @@
       ]
     },
     {
+      "id": "369434",
+      "isbn": null,
+      "title": "India’s Freedom Movement: A Chronological Dictionary (1600–1947)",
+      "author": "ASITABHA DAS",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
+        "History",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "181660",
       "isbn": null,
       "title": "INDIA’S LARGEST SELLING GK UPDATED",
@@ -131830,7 +132273,7 @@
       "title": "Inner Engineering",
       "author": "Sadhguru",
       "publisher": "Patra Bharati",
-      "pages": 301,
+      "pages": 302,
       "genres": [
         "Religion & Spirituality"
       ]
@@ -133262,6 +133705,17 @@
       ]
     },
     {
+      "id": "369159",
+      "isbn": null,
+      "title": "Iti Nomrota",
+      "author": "Sukdeb Das",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "224495",
       "isbn": "9788170660392",
       "title": "Iti Palash",
@@ -134080,6 +134534,18 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369097",
+      "isbn": null,
+      "title": "Jaag Gaan",
+      "author": "Sukhbilas Barma",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Poetry"
       ]
     },
     {
@@ -134948,7 +135414,7 @@
     {
       "id": "21686",
       "isbn": "9788183742474",
-      "title": "JAGUMAMA RAHASYA SAMAGRA VOLUME 2",
+      "title": "Jagumama Rahasya Samagra : Volume 2",
       "author": "Tridib Kumar Chattopadhyay",
       "publisher": "Patra Bharati",
       "pages": 268,
@@ -134959,7 +135425,7 @@
     {
       "id": "2137",
       "isbn": "9788183744348",
-      "title": "JAGUMAMA RAHASYA SAMAGRA VOLUME 3",
+      "title": "Jagumama Rahasya Samagra : Volume 3",
       "author": "Tridib Kumar Chattopadhyay",
       "publisher": "Patra Bharati",
       "pages": 255,
@@ -135178,6 +135644,18 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369772",
+      "isbn": null,
+      "title": "Jain Dharme Tapasyar Swarup",
+      "author": "Dr. Abhijit Bhattacharya",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "History",
+        "Religion & Spirituality"
       ]
     },
     {
@@ -135695,7 +136173,7 @@
     {
       "id": "66497",
       "isbn": "9789394913141",
-      "title": "Jalangir Andhakare",
+      "title": "JALANGIR ANDHAKARE",
       "author": "Himadri Kishore Dasgupta",
       "publisher": "Patra Bharati",
       "pages": 224,
@@ -137553,6 +138031,18 @@
       ]
     },
     {
+      "id": "369637",
+      "isbn": null,
+      "title": "Jara Bhalobesechhilo",
+      "author": "Anita Agnihotri",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Romance"
+      ]
+    },
+    {
       "id": "61174",
       "isbn": null,
       "title": "Jara Bhalobesechhilo ll Nilanjan Chattopadhyay",
@@ -137996,6 +138486,18 @@
       "pages": null,
       "genres": [
         "Biographies, Diaries & True Accounts"
+      ]
+    },
+    {
+      "id": "369551",
+      "isbn": null,
+      "title": "Jati-Rajniti Theke Jatiya Rajniti",
+      "author": "Juthika Barma",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Politics"
       ]
     },
     {
@@ -141745,6 +142247,18 @@
       ]
     },
     {
+      "id": "369758",
+      "isbn": null,
+      "title": "Jinnah: Itihaser Tragic Hero",
+      "author": "Atin Das",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "History"
+      ]
+    },
+    {
       "id": "368743",
       "isbn": null,
       "title": "Jinputrader Saitrish Anushilan",
@@ -141981,7 +142495,7 @@
     {
       "id": "83699",
       "isbn": "9789394913288",
-      "title": "Jochona O Jananir Galpo",
+      "title": "Jochona o Jananir Galpo",
       "author": "Humayun Ahmed",
       "publisher": "Patra Bharati",
       "pages": 464,
@@ -150609,7 +151123,7 @@
     {
       "id": "216311",
       "isbn": "9789395635998",
-      "title": "Kancher Swarga",
+      "title": "kancher Swarga",
       "author": "Bhaswar Chattopadhyay",
       "publisher": "Patra Bharati",
       "pages": 200,
@@ -152710,6 +153224,18 @@
       ]
     },
     {
+      "id": "369710",
+      "isbn": null,
+      "title": "Katha Sundarban",
+      "author": "Goutam Kumar Das",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Nature"
+      ]
+    },
+    {
       "id": "66653",
       "isbn": null,
       "title": "KATHA SUNDARBAN",
@@ -152773,6 +153299,17 @@
       "pages": null,
       "genres": [
         "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "369373",
+      "isbn": null,
+      "title": "Kathabayan Kathabunan",
+      "author": "Santanu Mondal",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {
@@ -155730,6 +156267,17 @@
       "title": "KHOLA MONE",
       "author": "Narayan Sanyal",
       "publisher": "Deys Publishing",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369577",
+      "isbn": null,
+      "title": "Khola Toronga",
+      "author": "Umadas Bhattacharya",
+      "publisher": "Sopan",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -159765,6 +160313,18 @@
       ]
     },
     {
+      "id": "369789",
+      "isbn": null,
+      "title": "Kobitar Bandish",
+      "author": "Meghdut Ankan",
+      "publisher": "Akshar Sanglap Prakashan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Poetry"
+      ]
+    },
+    {
       "id": "97520",
       "isbn": null,
       "title": "Kobitar Bhashya Onno Path (কবিতার ভাষ‍্য : অন‍্য পাঠ)",
@@ -161801,6 +162361,18 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369121",
+      "isbn": null,
+      "title": "Kotha Rammondir",
+      "author": "Arindrajit Bandyopadhyay",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Religion & Spirituality"
       ]
     },
     {
@@ -165360,6 +165932,17 @@
       ]
     },
     {
+      "id": "369173",
+      "isbn": null,
+      "title": "Last Corridor",
+      "author": "SHUKDEB DAS",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "124504",
       "isbn": null,
       "title": "Last Tram",
@@ -166642,6 +167225,17 @@
       "pages": null,
       "genres": [
         "Crime, Thriller & Mystery"
+      ]
+    },
+    {
+      "id": "369260",
+      "isbn": null,
+      "title": "Listening to the Practitioners : The SHG Movement in West Bengal",
+      "author": "Debraj Bhattachary, Suman Nath",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {
@@ -172593,6 +173187,32 @@
       ]
     },
     {
+      "id": "369358",
+      "isbn": null,
+      "title": "Maldah: Sahityik Upadan (Adi-Madhya-Anta)",
+      "author": "Susmita Shome",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
+        "History",
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369411",
+      "isbn": null,
+      "title": "Maldaha: Itihas-Kingbadanti",
+      "author": "Susmita Shome",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
+        "History",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "65363",
       "isbn": null,
       "title": "MALDAHAR ITIHAS",
@@ -173288,6 +173908,18 @@
       "pages": 288,
       "genres": [
         "Crime, Thriller & Mystery",
+        "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "369539",
+      "isbn": null,
+      "title": "Manasacharit",
+      "author": "Swami Sankarananda",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
         "Religion & Spirituality"
       ]
     },
@@ -178206,6 +178838,17 @@
       ]
     },
     {
+      "id": "369782",
+      "isbn": null,
+      "title": "Megh Mallar",
+      "author": "Anirban Roy",
+      "publisher": "Akshar Sanglap Prakashan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "101366",
       "isbn": null,
       "title": "MEGH MEGH BADAL BADAL",
@@ -179170,6 +179813,18 @@
       "publisher": "Penguin",
       "pages": 320,
       "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369087",
+      "isbn": null,
+      "title": "Metaphor: Jibananander Upanyas",
+      "author": "SWATI GUHA",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
         "Literature & Fiction"
       ]
     },
@@ -181242,6 +181897,19 @@
       ]
     },
     {
+      "id": "369724",
+      "isbn": null,
+      "title": "Moghol Harem",
+      "author": "Subir Kumar Pal",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
+        "History",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "73999",
       "isbn": null,
       "title": "MOGHOL SAMRATDER ANDARMAHAL",
@@ -182463,6 +183131,17 @@
       "pages": null,
       "genres": [
         "Magazine"
+      ]
+    },
+    {
+      "id": "369802",
+      "isbn": null,
+      "title": "Mone Rekho",
+      "author": "Mitali Jana",
+      "publisher": "Akshar Sanglap Prakashan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {
@@ -190193,6 +190872,17 @@
       ]
     },
     {
+      "id": "369137",
+      "isbn": null,
+      "title": "Naribiswa Pratarka O Parisar",
+      "author": "ARINDRAJIT BANERJEE",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "224827",
       "isbn": null,
       "title": "Narider Somokalin Hindi Kobita",
@@ -191692,6 +192382,20 @@
       ]
     },
     {
+      "id": "369426",
+      "isbn": null,
+      "title": "Naxalite student-youth movement of 1970",
+      "author": "Shyamal Kumar Ghosh",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
+        "History",
+        "Literature & Fiction",
+        "Politics"
+      ]
+    },
+    {
       "id": "49302",
       "isbn": null,
       "title": "Nayak Jakhan Kush",
@@ -191990,6 +192694,17 @@
       "pages": null,
       "genres": [
         "Crime, Thriller & Mystery"
+      ]
+    },
+    {
+      "id": "369800",
+      "isbn": null,
+      "title": "Neel Diganta",
+      "author": "Md Monirul Islam",
+      "publisher": "Akshar Sanglap Prakashan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {
@@ -201182,6 +201897,17 @@
       ]
     },
     {
+      "id": "369192",
+      "isbn": null,
+      "title": "Onno Netaji",
+      "author": "Hiten Nag",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
+      ]
+    },
+    {
       "id": "225827",
       "isbn": null,
       "title": "Onno Sohor Onno Sorir",
@@ -204088,12 +204814,24 @@
     {
       "id": "2178",
       "isbn": "9788183741835",
-      "title": "Pakhi Hijrer Biye",
+      "title": "PAKHI HIJRER BIYE",
       "author": "Mrinalkanti Dutta",
       "publisher": "Patra Bharati",
       "pages": 256,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369582",
+      "isbn": null,
+      "title": "Pakhi Neere Fereni",
+      "author": "Habibur Rahman",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Nature"
       ]
     },
     {
@@ -208032,10 +208770,10 @@
     {
       "id": "37553",
       "isbn": null,
-      "title": "PARAMESHWARI SITA",
+      "title": "Parameshwari Sita",
       "author": "Sanjib Chattopadhyay",
       "publisher": "Patra Bharati",
-      "pages": 127,
+      "pages": 126,
       "genres": [
         "Literature & Fiction"
       ]
@@ -210368,6 +211106,28 @@
       "title": "Patapaharir Banadebata ll Nillohit",
       "author": "Nillohit",
       "publisher": "Ananda Publishers",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369149",
+      "isbn": null,
+      "title": "Pataquerical Ballad",
+      "author": "Charles Bernstein, Runa Bandyopadhyay",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369142",
+      "isbn": null,
+      "title": "Pataquerical Ballad",
+      "author": "Runa Bandyopadhyay",
+      "publisher": "Sopan",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -216721,6 +217481,18 @@
       ]
     },
     {
+      "id": "369628",
+      "isbn": null,
+      "title": "Prakriti, Proibesh O Manobjibon: Sahitik Sohabosthan",
+      "author": "Bhabani Kar, Subhadip Sarkar",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Nature"
+      ]
+    },
+    {
       "id": "202393",
       "isbn": null,
       "title": "Prakritik Bhugol (Physical Geography) Theory & Practical – Semester – 1",
@@ -221191,6 +221963,17 @@
       "author": "Trishna Basak",
       "publisher": "Dhansere",
       "pages": 96,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369694",
+      "isbn": null,
+      "title": "Projukti Tokko Goppo",
+      "author": "Shankhadeep Bhattacharya",
+      "publisher": "Sopan",
+      "pages": null,
       "genres": [
         "Literature & Fiction"
       ]
@@ -228529,7 +229312,7 @@
     {
       "id": "79053",
       "isbn": null,
-      "title": "Rahasyabhedi Neel",
+      "title": "RAHASYABHEDI NEEL",
       "author": "Saikat Mukhopadhyay",
       "publisher": "Patra Bharati",
       "pages": 243,
@@ -228786,6 +229569,18 @@
       ]
     },
     {
+      "id": "369797",
+      "isbn": null,
+      "title": "Rahasyamoy Murti",
+      "author": "Partha Sarathi Paramani",
+      "publisher": "Akshar Sanglap Prakashan",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery",
+        "Horror"
+      ]
+    },
+    {
       "id": "367828",
       "isbn": null,
       "title": "Rahasyamoy Saranda",
@@ -228800,7 +229595,7 @@
     {
       "id": "2393",
       "isbn": "9788183745796",
-      "title": "Rahasyamoy Sei Barita",
+      "title": "RAHASYAMOY SEI BARITA",
       "author": "Samaresh Majumdar",
       "publisher": "Patra Bharati",
       "pages": 108,
@@ -234831,6 +235626,17 @@
       ]
     },
     {
+      "id": "369604",
+      "isbn": null,
+      "title": "Red Volunteers",
+      "author": "Ranjan Roy",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "36018",
       "isbn": null,
       "title": "Red-Handed 20 Criminal Cases That Shook India",
@@ -234952,6 +235758,17 @@
       "pages": 174,
       "genres": [
         "Academic"
+      ]
+    },
+    {
+      "id": "369457",
+      "isbn": null,
+      "title": "Relentless Revolutionary: Saumyendranath Tagore and Communist Movement in Bengal, 1920–1947",
+      "author": "Satyabrata Bhattacharyya",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {
@@ -236003,7 +236820,7 @@
       "title": "Robibar",
       "author": "Barun Chanda",
       "publisher": "Patra Bharati",
-      "pages": 167,
+      "pages": 165,
       "genres": [
         "Literature & Fiction"
       ]
@@ -238011,7 +238828,7 @@
     {
       "id": "51245",
       "isbn": "9788183744867",
-      "title": "RUKU SUKU SAMAGRA",
+      "title": "Ruku Suku Samagra",
       "author": "Sanjib Chattopadhyay",
       "publisher": "Patra Bharati",
       "pages": 352,
@@ -240576,7 +241393,7 @@
     {
       "id": "37549",
       "isbn": "9788183746663",
-      "title": "Sadhu Ojha asche",
+      "title": "SADHU OJHA ASCHE",
       "author": "MRIGANKA BHATTACHARYA",
       "publisher": "Patra Bharati",
       "pages": 176,
@@ -241361,7 +242178,7 @@
       "title": "Sahaj Path Samagra 1,2 & 3",
       "author": "Rabindranath Tagore",
       "publisher": "Patra Bharati",
-      "pages": 174,
+      "pages": 172,
       "genres": [
         "Children's Collection"
       ]
@@ -243639,6 +244456,18 @@
       ]
     },
     {
+      "id": "369613",
+      "isbn": null,
+      "title": "Sambad Samaik Patrey Vidyasagar (1851–1900)",
+      "author": "Swapan Basu",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "75738",
       "isbn": null,
       "title": "SAMBAD SAMBADIK SAMBADIKATA- 1",
@@ -244732,6 +245561,18 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369104",
+      "isbn": null,
+      "title": "Samudrakatha",
+      "author": "Gautam Kumar Das",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Nature"
       ]
     },
     {
@@ -246621,6 +247462,17 @@
       "pages": 144,
       "genres": [
         "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "369215",
+      "isbn": null,
+      "title": "Sannyasi Dakur Danka",
+      "author": "Debabrata Chaki",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {
@@ -251802,7 +252654,7 @@
     {
       "id": "2348",
       "isbn": "9788183745963",
-      "title": "SENORITA",
+      "title": "Senorita",
       "author": "Krishnendu Mukhopadhyay",
       "publisher": "Patra Bharati",
       "pages": 111,
@@ -253654,6 +254506,17 @@
       ]
     },
     {
+      "id": "369791",
+      "isbn": null,
+      "title": "Sesh Mohona",
+      "author": "Tapati Basu",
+      "publisher": "Akshar Sanglap Prakashan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "56701",
       "isbn": null,
       "title": "Sesh Mrita Pakhi",
@@ -253689,7 +254552,7 @@
     {
       "id": "2382",
       "isbn": "9788183746380",
-      "title": "Sesh Nager Bish",
+      "title": "SESH NAGER BISH",
       "author": "Tridib Kumar Chattopadhyay",
       "publisher": "Patra Bharati",
       "pages": 127,
@@ -255016,6 +255879,18 @@
       "pages": null,
       "genres": [
         "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "369769",
+      "isbn": null,
+      "title": "Shaktakabi Kamalakanta(Samagra Padabali Saha)",
+      "author": "Pradip Biswas",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "History"
       ]
     },
     {
@@ -266024,6 +266899,17 @@
       ]
     },
     {
+      "id": "369392",
+      "isbn": null,
+      "title": "Soja Pather Pathik",
+      "author": "Udayan Guha",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "82682",
       "isbn": "9780670089932",
       "title": "Sojourn",
@@ -266848,6 +267734,18 @@
       "publisher": "Joydhak Prakashan",
       "pages": null,
       "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369296",
+      "isbn": null,
+      "title": "Sonar Kapat Rupar Khil",
+      "author": "ADITI SARKAR",
+      "publisher": "Deep Prakashan",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery",
         "Literature & Fiction"
       ]
     },
@@ -268862,7 +269760,7 @@
       "title": "Srestho Jibanananda",
       "author": "Jibanananda Das",
       "publisher": "Patra Bharati",
-      "pages": 880,
+      "pages": 879,
       "genres": [
         "Poetry"
       ]
@@ -270371,7 +271269,7 @@
       "title": "SRI UCHHISHTA GANPATI RAHASYA",
       "author": "SURAJ KUMAR DAS",
       "publisher": "Patra Bharati",
-      "pages": 184,
+      "pages": 183,
       "genres": [
         "Religion & Spirituality"
       ]
@@ -274173,6 +275071,18 @@
       "publisher": "Gangchil",
       "pages": null,
       "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369341",
+      "isbn": null,
+      "title": "Sundarbaner Punthi O Panchali",
+      "author": "Goutam Kumar Das",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
         "Literature & Fiction"
       ]
     },
@@ -285007,6 +285917,18 @@
       ]
     },
     {
+      "id": "369764",
+      "isbn": null,
+      "title": "The Housemaid",
+      "author": "Freida Mcfadden",
+      "publisher": "Penguin",
+      "pages": null,
+      "genres": [
+        "Crime, Thriller & Mystery",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "100003",
       "isbn": null,
       "title": "THE HUNGRY STONES AND OTHER STORIES",
@@ -285105,6 +286027,18 @@
       "pages": null,
       "genres": [
         "History"
+      ]
+    },
+    {
+      "id": "369810",
+      "isbn": null,
+      "title": "The Inner Kingdom",
+      "author": "Jai Madaan",
+      "publisher": "Penguin",
+      "pages": null,
+      "genres": [
+        "Health, Family & Personal Development",
+        "Religion & Spirituality"
       ]
     },
     {
@@ -288151,6 +289085,18 @@
       ]
     },
     {
+      "id": "369751",
+      "isbn": null,
+      "title": "Thoughts on Women in 19th Century Bengal",
+      "author": "Jyoti Bikash Nath",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "294188",
       "isbn": "9789361332982",
       "title": "Thousand Miles",
@@ -290250,6 +291196,17 @@
       "title": "Tista-Kaljani Parer Galpo",
       "author": "Parimal Kumar Sen",
       "publisher": "Sristisukh Publication",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369416",
+      "isbn": null,
+      "title": "Tistaburi",
+      "author": "Dipak Kumar Roy",
+      "publisher": "Sopan",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -297559,6 +298516,18 @@
       ]
     },
     {
+      "id": "369568",
+      "isbn": null,
+      "title": "Uttar Banglar Palligiti O Palagan",
+      "author": "Dr. Sukhabilas Barma, Harishchandra Pal",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction",
+        "Poetry"
+      ]
+    },
+    {
       "id": "310521",
       "isbn": null,
       "title": "Uttar Falguni",
@@ -301922,12 +302891,45 @@
       ]
     },
     {
+      "id": "369762",
+      "isbn": null,
+      "title": "অলিম্পিকের গল্প",
+      "author": "Dr. Shibaji Chowdhuri",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Sports"
+      ]
+    },
+    {
       "id": "200939",
       "isbn": "9788170669098",
       "title": "আঁধার রাতের অতিথি",
       "author": "Sunil Gangopadhyay",
       "publisher": "Ananda Publishers",
       "pages": 114,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369241",
+      "isbn": null,
+      "title": "আইডেন্টিটি",
+      "author": "SHUKDEB DAS",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369546",
+      "isbn": null,
+      "title": "আখ্যানের বিপ্রতীপ স্বর",
+      "author": "Tapodhir Bhattacharya",
+      "publisher": "Sopan",
+      "pages": null,
       "genres": [
         "Literature & Fiction"
       ]
@@ -301941,6 +302943,18 @@
       "pages": null,
       "genres": [
         "Travel & Tourism"
+      ]
+    },
+    {
+      "id": "369271",
+      "isbn": null,
+      "title": "আমার গল্পেরা",
+      "author": "Kakali Debnath",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Children's Collection",
+        "Literature & Fiction"
       ]
     },
     {
@@ -301967,6 +302981,50 @@
       ]
     },
     {
+      "id": "369435",
+      "isbn": null,
+      "title": "ঈশ্বরচন্দ্র : এক নক্ষত্রের প্রয়াণ",
+      "author": "Udayan Mitra",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
+      ]
+    },
+    {
+      "id": "369231",
+      "isbn": null,
+      "title": "উত্তরবঙ্গের আদিবাসীদের কলমে আপনকথা",
+      "author": "Dr. Partha Saha, Pramod Nath",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "History"
+      ]
+    },
+    {
+      "id": "369794",
+      "isbn": null,
+      "title": "উৎসর্গপত্র",
+      "author": "ANIRBAN RAY",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "History"
+      ]
+    },
+    {
+      "id": "369325",
+      "isbn": null,
+      "title": "কথা সোপান শারদীয় ১৪২৯",
+      "author": "সংগ্রহ",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "367844",
       "isbn": null,
       "title": "কবিতা কোলাজ এবং দলগত আবৃত্তির স্ক্রিপ্ট",
@@ -301986,6 +303044,17 @@
       "pages": null,
       "genres": [
         "Poetry"
+      ]
+    },
+    {
+      "id": "369533",
+      "isbn": null,
+      "title": "কালী কলেরা কলকাতা",
+      "author": "Prabhat Kumar Mukhopadhyay",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "History"
       ]
     },
     {
@@ -302022,6 +303091,29 @@
       ]
     },
     {
+      "id": "369283",
+      "isbn": null,
+      "title": "কোথায় এমন হরিৎক্ষেত্র",
+      "author": "Sayantan Mukhopadhyay",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369266",
+      "isbn": null,
+      "title": "গান্ধী ১৫০",
+      "author": "Debabrata Chaki, Debaprasad Roy",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "History"
+      ]
+    },
+    {
       "id": "313010",
       "isbn": null,
       "title": "গোয়েন্দা নাথি ও বিদেশি সম্বাদপত্রে শ্রী অরবিন্দ",
@@ -302030,6 +303122,76 @@
       "pages": 296,
       "genres": [
         "Biographies, Diaries & True Accounts"
+      ]
+    },
+    {
+      "id": "369650",
+      "isbn": null,
+      "title": "চক্রান্তের আবর্তে নেতাজি",
+      "author": "Subhas Ranjan Dasgupt",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "History",
+        "Politics"
+      ]
+    },
+    {
+      "id": "369246",
+      "isbn": null,
+      "title": "চলার পথে ভৌগোলিকের রোজ নামচা",
+      "author": "Mamata Desai",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Travel & Tourism"
+      ]
+    },
+    {
+      "id": "369565",
+      "isbn": null,
+      "title": "জীবিত মোগল বংশধর",
+      "author": "Subir Kumar Pal",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "History"
+      ]
+    },
+    {
+      "id": "369157",
+      "isbn": null,
+      "title": "ডালু ভাষা : ভাষা অন্বেষণ-২",
+      "author": "Dipak Kumar Roy",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Language, Linguistics & Writing"
+      ]
+    },
+    {
+      "id": "369578",
+      "isbn": null,
+      "title": "তবকাত-ই-নাসিরী",
+      "author": "Minhaj-i-Siraj",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
+        "History"
+      ]
+    },
+    {
+      "id": "369720",
+      "isbn": null,
+      "title": "তারিখ-ই-ফিরোজশাহী",
+      "author": "Ziauddin Barani",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "History"
       ]
     },
     {
@@ -302044,6 +303206,66 @@
       ]
     },
     {
+      "id": "369631",
+      "isbn": null,
+      "title": "তিস্তাভূমির গল্প",
+      "author": "Goutam Guha Roy, Subhamoy Sarkar",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369600",
+      "isbn": null,
+      "title": "তীর্থংকর পার্শ্বনাথ : পরম্পরার আলোকে",
+      "author": "Dr. Abhijit Bhattacharya",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
+        "History",
+        "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "369736",
+      "isbn": null,
+      "title": "দুই বাংলার দেশভাগের আখ্যান",
+      "author": "SUSHIL SAHA",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "History",
+        "Politics",
+        "Society & Social Sciences Sports"
+      ]
+    },
+    {
+      "id": "369589",
+      "isbn": null,
+      "title": "দেবেন্দ্রনাথ ঠাকুর : আত্মজীবনী",
+      "author": "Debendranath Tagore",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
+      ]
+    },
+    {
+      "id": "369168",
+      "isbn": null,
+      "title": "দেশভাগ ও উত্তরের সাহিত্য",
+      "author": "Purushottam Sinha",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "History",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "369071",
       "isbn": null,
       "title": "দেশভাগ ও সুন্দরবন : স্মৃতিপটে ইতিকথা",
@@ -302052,6 +303274,62 @@
       "pages": null,
       "genres": [
         "History"
+      ]
+    },
+    {
+      "id": "369422",
+      "isbn": null,
+      "title": "দেশভাগ: নির্বাসিতের আখ্যান",
+      "author": "Tapodhir Bhattacharya",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "History"
+      ]
+    },
+    {
+      "id": "369366",
+      "isbn": null,
+      "title": "দেশভাগের দায়ভাগ",
+      "author": "Prabhat Kumar Mukhopadhyay",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "History"
+      ]
+    },
+    {
+      "id": "369450",
+      "isbn": null,
+      "title": "নাট্যকার মনোজ মিত্র: পাঁচ দশক (১৯৫৯-২০০৯)",
+      "author": "Jayanta Kumar Sinha Mahapatra",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Theatre & Drama"
+      ]
+    },
+    {
+      "id": "369236",
+      "isbn": null,
+      "title": "পাকিস্তানের উর্দু গল্প",
+      "author": "Mabinul Hawk",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369300",
+      "isbn": null,
+      "title": "পাঠান্তরে ছোটগল্প: বিভাজন পূর্ববর্তী রূপরেখা",
+      "author": "ARINDRAJIT BANERJEE, Rana Bhattacharya",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {
@@ -302066,11 +303344,136 @@
       ]
     },
     {
+      "id": "369664",
+      "isbn": null,
+      "title": "প্রতাপাদিত্য",
+      "author": "Nikhilnath Roy",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "History"
+      ]
+    },
+    {
+      "id": "369667",
+      "isbn": null,
+      "title": "বঙ্গীয়সমাজ",
+      "author": "Satish Chandra Roy Chowdhury",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "History",
+        "Society & Social Sciences Sports"
+      ]
+    },
+    {
+      "id": "369111",
+      "isbn": null,
+      "title": "বহতা সময়ের একলা পথিক অনিতা অগ্নিহোত্রী",
+      "author": "Dr. Shampa Bhattacharya (Basu)",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369674",
+      "isbn": null,
+      "title": "বাংলা ছোটগল্পে নিম্নবিত্তের পরিসর",
+      "author": "ARINDRAJIT BANERJEE, Dr. Siddheswar Banerjee",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369618",
+      "isbn": null,
+      "title": "বাঙালিনীর কথাভুবন",
+      "author": "Pritam Chakraborty",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369254",
+      "isbn": null,
+      "title": "বাঙালির শক্তিশেল : এন. আর. সি. থেকে সি. এ. এ.",
+      "author": "Tapodhir Bhattacharya",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Politics"
+      ]
+    },
+    {
+      "id": "369525",
+      "isbn": null,
+      "title": "বিনির্মিত কলকাতা",
+      "author": "Prabhat Kumar Mukhopadhyay",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "History"
+      ]
+    },
+    {
+      "id": "369336",
+      "isbn": null,
+      "title": "বোড়ো ভাষার রূপরেখা",
+      "author": "Dipak Kumar Roy",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Language, Linguistics & Writing"
+      ]
+    },
+    {
       "id": "367778",
       "isbn": null,
       "title": "ব্যাসবাক্য সম্প্রসারণ",
       "author": "Aryatirtha",
       "publisher": "Ghare Baire Publication",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369144",
+      "isbn": null,
+      "title": "মনীষী পঞ্চানন বর্মার ক্ষাত্র আন্দোলন : দ্বন্দ্ব ও সমন্বয়",
+      "author": "Dipak Kumar Roy",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "History"
+      ]
+    },
+    {
+      "id": "369684",
+      "isbn": null,
+      "title": "মসির-ই-আলমগিরি",
+      "author": "Mirza Muhammad Kazim, Muhammad Saqi Mustaid Khan, Sukanta Kumar Dey",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "History"
+      ]
+    },
+    {
+      "id": "369290",
+      "isbn": null,
+      "title": "মহাজাতক",
+      "author": "Arindam Basu",
+      "publisher": "Sopan",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -302088,6 +303491,39 @@
       ]
     },
     {
+      "id": "369226",
+      "isbn": null,
+      "title": "মালদহ : স্থাপত্য শিল্প ও বাস্তু শৈলী",
+      "author": "Susmita Som",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Historical Fiction"
+      ]
+    },
+    {
+      "id": "369311",
+      "isbn": null,
+      "title": "মালদহ ভাষা-শিক্ষা, সাহিত্য-সংস্কৃতি",
+      "author": "Sushmita Som",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369133",
+      "isbn": null,
+      "title": "মাশান",
+      "author": "Dilip Kumar Barma",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "314030",
       "isbn": "9789387883932",
       "title": "মিলিটারি মেসো ও পাঁচু",
@@ -302096,6 +303532,41 @@
       "pages": 90,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369220",
+      "isbn": null,
+      "title": "মোকাম ইংলিশবাজার",
+      "author": "Dipak Mondal",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "History"
+      ]
+    },
+    {
+      "id": "369608",
+      "isbn": null,
+      "title": "রাজবংশী ইতিহাস ও লোকসংস্কৃতি",
+      "author": "Jitesh Chandra Roy",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "History",
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369106",
+      "isbn": null,
+      "title": "রাজবংশী ভাষার ইতিহাস",
+      "author": "Debendranath Barma",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Language, Linguistics & Writing",
+        "Science Fiction & Fantasy"
       ]
     },
     {
@@ -302110,10 +303581,136 @@
       ]
     },
     {
+      "id": "369704",
+      "isbn": "9788168086241",
+      "title": "রামায়ণ আদিকাণ্ড",
+      "author": "Charbak Dipta",
+      "publisher": "Book Farm",
+      "pages": 52,
+      "genres": [
+        "Literature & Fiction",
+        "Religion & Spirituality"
+      ]
+    },
+    {
       "id": "369079",
       "isbn": null,
       "title": "রামায়ণী কথা",
       "author": "Dinesh Chandra Sen",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369398",
+      "isbn": null,
+      "title": "লালনের খোঁজে",
+      "author": "Tanvir Mokammel",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts"
+      ]
+    },
+    {
+      "id": "369181",
+      "isbn": null,
+      "title": "সত্যি ভূত মিথ্যে ভূত",
+      "author": "Kalachand Mukhopadhyay",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Horror",
+        "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "369124",
+      "isbn": null,
+      "title": "সাংবাদিকের কলমে বর্ডার",
+      "author": "Parthasarathi Roy",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369557",
+      "isbn": null,
+      "title": "সাময়িকপত্রে বৌদ্ধপ্রসঙ্গ",
+      "author": "SUMIT BARUA",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "History",
+        "Literature & Fiction",
+        "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "369353",
+      "isbn": null,
+      "title": "সাহিত্য বর্ষা : প্রতিচ্ছবি ও প্রতিঘাত",
+      "author": "ARINDRAJIT BANERJEE, Dr. Janaki Prasad Debnath",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369199",
+      "isbn": null,
+      "title": "সুহানের আশ্চর্য পুকুর",
+      "author": "Ambarish Ghosh",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Children's Collection"
+      ]
+    },
+    {
+      "id": "369096",
+      "isbn": null,
+      "title": "স্বাধীনতা উত্তর ভারত : আর্থ-সামাজিক ও রাজনৈতিক চালচিত্র",
+      "author": "Suman Kalyan Moulik",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Historical Fiction",
+        "History"
+      ]
+    },
+    {
+      "id": "369387",
+      "isbn": null,
+      "title": "স্বাধীনতার তিনকুড়ি পনেরো: প্রসঙ্গ ছেড়ে আসা পৈতৃক গ্রাম",
+      "author": "Ananda Gopal Ghosh",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "History"
+      ]
+    },
+    {
+      "id": "369518",
+      "isbn": null,
+      "title": "হরিদাস পালিতের নির্বাচিত প্রবন্ধ সংকলন",
+      "author": "Haridas Palit",
+      "publisher": "Sopan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369276",
+      "isbn": null,
+      "title": "৩ নভেলা ৬ গল্প",
+      "author": "Anil Ghosh",
       "publisher": "Sopan",
       "pages": null,
       "genres": [
@@ -302159,6 +303756,17 @@
       "title": "‘Hattamalar Desh’ Athaba Juger Hawa ll Sumitra",
       "author": "Sumitra",
       "publisher": "Deys Publishing",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "369210",
+      "isbn": null,
+      "title": "…Ebong Amader Katha",
+      "author": "Manika Saha",
+      "publisher": "Sopan",
       "pages": null,
       "genres": [
         "Literature & Fiction"
