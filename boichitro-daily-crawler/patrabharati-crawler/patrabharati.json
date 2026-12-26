@@ -1,9 +1,9 @@
 {
   "source": "https://www.patrabharati.com",
-  "last_synced_at": "2026-12-25T09:19:48+00:00",
-  "total_books": 751,
-  "new_books_this_run": 0,
-  "updated_books_this_run": 651,
+  "last_synced_at": "2026-12-26T08:55:55+00:00",
+  "total_books": 752,
+  "new_books_this_run": 1,
+  "updated_books_this_run": 662,
   "books": [
     {
       "id": "16ana-bhoy-bengali-horror-book",
@@ -1809,6 +1809,17 @@
       "publisher": "Patra Bharati",
       "pages": null,
       "genres": null
+    },
+    {
+      "id": "budhodar-aaro-teen",
+      "isbn": "9789347601187",
+      "title": "Budhodar Aaro Teen",
+      "author": "Saikat Mukhopadhyay",
+      "publisher": "Patra Bharati",
+      "pages": 167,
+      "genres": [
+        "Children & Teenagers"
+      ]
     },
     {
       "id": "budhodar-teen-rahasya-antique-hunter",
@@ -6735,7 +6746,6 @@
       "publisher": "Patra Bharati",
       "pages": 172,
       "genres": [
-        "Children & Teenagers",
         "Classics"
       ]
     },
