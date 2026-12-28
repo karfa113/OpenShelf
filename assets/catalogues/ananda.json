@@ -1,6 +1,6 @@
 {
   "source": "https://www.anandapub.in",
-  "last_synced_at": "2026-12-27T09:03:18+00:00",
+  "last_synced_at": "2026-12-28T09:59:56+00:00",
   "total_books": 3385,
   "new_books_this_run": 0,
   "updated_books_this_run": 3385,
@@ -9642,6 +9642,17 @@
       ]
     },
     {
+      "id": "3069",
+      "isbn": "9788177567724",
+      "title": "Dashti Kishor Upanyas",
+      "author": "Atin Bandyopadhyay",
+      "publisher": "Ananda Publishers",
+      "pages": 712,
+      "genres": [
+        "Dashti Kishor Upanyas"
+      ]
+    },
+    {
       "id": "2927",
       "isbn": "9788177566079",
       "title": "Dashti Kishor Upanyas",
@@ -9741,17 +9752,6 @@
       ]
     },
     {
-      "id": "3069",
-      "isbn": "9788177567724",
-      "title": "Dashti Kishor Upanyas",
-      "author": "Atin Bandyopadhyay",
-      "publisher": "Ananda Publishers",
-      "pages": 712,
-      "genres": [
-        "Dashti Kishor Upanyas"
-      ]
-    },
-    {
       "id": "5722",
       "isbn": "9789354256059",
       "title": "Dashti Kishor Upanyas",
@@ -9782,6 +9782,94 @@
       "pages": 536,
       "genres": [
         "Chotoder Boi"
+      ]
+    },
+    {
+      "id": "3234",
+      "isbn": "9788177569506",
+      "title": "Dashti Upanyas",
+      "author": "Joy Goswami",
+      "publisher": "Ananda Publishers",
+      "pages": 910,
+      "genres": [
+        "Upanyas"
+      ]
+    },
+    {
+      "id": "2468",
+      "isbn": "9788177560947",
+      "title": "Dashti Upanyas",
+      "author": "Samaresh Majumdar",
+      "publisher": "Ananda Publishers",
+      "pages": 692,
+      "genres": [
+        "Upanyas"
+      ]
+    },
+    {
+      "id": "4530",
+      "isbn": "9789354254130",
+      "title": "Dashti Upanyas",
+      "author": "Abhijit Tarafdar",
+      "publisher": "Ananda Publishers",
+      "pages": 1040,
+      "genres": [
+        "Upanyas"
+      ]
+    },
+    {
+      "id": "4532",
+      "isbn": "9789354253317",
+      "title": "Dashti Upanyas",
+      "author": "Sukanta Gangopadhyay",
+      "publisher": "Ananda Publishers",
+      "pages": 984,
+      "genres": [
+        "Upanyas"
+      ]
+    },
+    {
+      "id": "2760",
+      "isbn": "9788177564174",
+      "title": "Dashti Upanyas",
+      "author": "Moti Nandi",
+      "publisher": "Ananda Publishers",
+      "pages": 656,
+      "genres": [
+        "Upanyas"
+      ]
+    },
+    {
+      "id": "2517",
+      "isbn": "9788177561432",
+      "title": "Dashti Upanyas",
+      "author": "Ramapada Choudhuri",
+      "publisher": "Ananda Publishers",
+      "pages": 656,
+      "genres": [
+        "Upanyas"
+      ]
+    },
+    {
+      "id": "2541",
+      "isbn": "9788177561746",
+      "title": "Dashti Upanyas",
+      "author": "Suchitra Bhattacharya",
+      "publisher": "Ananda Publishers",
+      "pages": 632,
+      "genres": [
+        "Upanyas"
+      ]
+    },
+    {
+      "id": "2295",
+      "isbn": "9788172158439",
+      "title": "Dashti Upanyas",
+      "author": "Buddhadeb Guha",
+      "publisher": "Ananda Publishers",
+      "pages": 756,
+      "genres": [
+        "Upanyas"
       ]
     },
     {
@@ -9890,94 +9978,6 @@
       "author": "Sharadindu Bandyopadhyay",
       "publisher": "Ananda Publishers",
       "pages": 620,
-      "genres": [
-        "Upanyas"
-      ]
-    },
-    {
-      "id": "2468",
-      "isbn": "9788177560947",
-      "title": "Dashti Upanyas",
-      "author": "Samaresh Majumdar",
-      "publisher": "Ananda Publishers",
-      "pages": 692,
-      "genres": [
-        "Upanyas"
-      ]
-    },
-    {
-      "id": "4530",
-      "isbn": "9789354254130",
-      "title": "Dashti Upanyas",
-      "author": "Abhijit Tarafdar",
-      "publisher": "Ananda Publishers",
-      "pages": 1040,
-      "genres": [
-        "Upanyas"
-      ]
-    },
-    {
-      "id": "4532",
-      "isbn": "9789354253317",
-      "title": "Dashti Upanyas",
-      "author": "Sukanta Gangopadhyay",
-      "publisher": "Ananda Publishers",
-      "pages": 984,
-      "genres": [
-        "Upanyas"
-      ]
-    },
-    {
-      "id": "2760",
-      "isbn": "9788177564174",
-      "title": "Dashti Upanyas",
-      "author": "Moti Nandi",
-      "publisher": "Ananda Publishers",
-      "pages": 656,
-      "genres": [
-        "Upanyas"
-      ]
-    },
-    {
-      "id": "2517",
-      "isbn": "9788177561432",
-      "title": "Dashti Upanyas",
-      "author": "Ramapada Choudhuri",
-      "publisher": "Ananda Publishers",
-      "pages": 656,
-      "genres": [
-        "Upanyas"
-      ]
-    },
-    {
-      "id": "2541",
-      "isbn": "9788177561746",
-      "title": "Dashti Upanyas",
-      "author": "Suchitra Bhattacharya",
-      "publisher": "Ananda Publishers",
-      "pages": 632,
-      "genres": [
-        "Upanyas"
-      ]
-    },
-    {
-      "id": "2295",
-      "isbn": "9788172158439",
-      "title": "Dashti Upanyas",
-      "author": "Buddhadeb Guha",
-      "publisher": "Ananda Publishers",
-      "pages": 756,
-      "genres": [
-        "Upanyas"
-      ]
-    },
-    {
-      "id": "3234",
-      "isbn": "9788177569506",
-      "title": "Dashti Upanyas",
-      "author": "Joy Goswami",
-      "publisher": "Ananda Publishers",
-      "pages": 910,
       "genres": [
         "Upanyas"
       ]
@@ -13008,23 +13008,23 @@
       ]
     },
     {
-      "id": "2691",
-      "isbn": "9788177563436",
-      "title": "Galpasamagra",
-      "author": "Gour Kishor Ghosh",
-      "publisher": "Ananda Publishers",
-      "pages": 560,
-      "genres": [
-        "Galpagrantha - Galpasangraha - Galpasamagra"
-      ]
-    },
-    {
       "id": "1395",
       "isbn": "9788170662761",
       "title": "Galpasamagra",
       "author": "Kamal Kumar Majumdar",
       "publisher": "Ananda Publishers",
       "pages": 400,
+      "genres": [
+        "Galpagrantha - Galpasangraha - Galpasamagra"
+      ]
+    },
+    {
+      "id": "2691",
+      "isbn": "9788177563436",
+      "title": "Galpasamagra",
+      "author": "Gour Kishor Ghosh",
+      "publisher": "Ananda Publishers",
+      "pages": 560,
       "genres": [
         "Galpagrantha - Galpasangraha - Galpasamagra"
       ]
@@ -13074,17 +13074,6 @@
       ]
     },
     {
-      "id": "2364",
-      "isbn": "9788172159474",
-      "title": "Galpasamagra 2",
-      "author": "Dibyendu Palit",
-      "publisher": "Ananda Publishers",
-      "pages": 536,
-      "genres": [
-        "Galpagrantha - Galpasangraha - Galpasamagra"
-      ]
-    },
-    {
       "id": "1162",
       "isbn": "9789350408902",
       "title": "Galpasamagra 2",
@@ -13102,6 +13091,17 @@
       "author": "Subodh Ghosh",
       "publisher": "Ananda Publishers",
       "pages": 418,
+      "genres": [
+        "Galpagrantha - Galpasangraha - Galpasamagra"
+      ]
+    },
+    {
+      "id": "2364",
+      "isbn": "9788172159474",
+      "title": "Galpasamagra 2",
+      "author": "Dibyendu Palit",
+      "publisher": "Ananda Publishers",
+      "pages": 536,
       "genres": [
         "Galpagrantha - Galpasangraha - Galpasamagra"
       ]
@@ -17672,6 +17672,28 @@
       ]
     },
     {
+      "id": "708",
+      "isbn": "9789350404119",
+      "title": "Kabita Samagra",
+      "author": "Soumitra Chattopadhyay",
+      "publisher": "Ananda Publishers",
+      "pages": 822,
+      "genres": [
+        "Kabita Samagra"
+      ]
+    },
+    {
+      "id": "460",
+      "isbn": "9789350401514",
+      "title": "Kabita Samagra",
+      "author": "Mallika Sengupta",
+      "publisher": "Ananda Publishers",
+      "pages": 664,
+      "genres": [
+        "Kabita Samagra"
+      ]
+    },
+    {
       "id": "787",
       "isbn": "9789350404928",
       "title": "Kabita Samagra",
@@ -17722,28 +17744,6 @@
       "author": "Arun Kumar Sarkar",
       "publisher": "Ananda Publishers",
       "pages": 178,
-      "genres": [
-        "Kabita Samagra"
-      ]
-    },
-    {
-      "id": "708",
-      "isbn": "9789350404119",
-      "title": "Kabita Samagra",
-      "author": "Soumitra Chattopadhyay",
-      "publisher": "Ananda Publishers",
-      "pages": 822,
-      "genres": [
-        "Kabita Samagra"
-      ]
-    },
-    {
-      "id": "460",
-      "isbn": "9789350401514",
-      "title": "Kabita Samagra",
-      "author": "Mallika Sengupta",
-      "publisher": "Ananda Publishers",
-      "pages": 664,
       "genres": [
         "Kabita Samagra"
       ]
@@ -17848,28 +17848,6 @@
       ]
     },
     {
-      "id": "926",
-      "isbn": "9789350406489",
-      "title": "Kabita Samagra 2",
-      "author": "Srijato",
-      "publisher": "Ananda Publishers",
-      "pages": 398,
-      "genres": [
-        "Kabita Samagra"
-      ]
-    },
-    {
-      "id": "927",
-      "isbn": "9789350406496",
-      "title": "Kabita Samagra 2",
-      "author": "Subodh Sarkar",
-      "publisher": "Ananda Publishers",
-      "pages": 536,
-      "genres": [
-        "Kabita Samagra"
-      ]
-    },
-    {
       "id": "1809",
       "isbn": "9788172150907",
       "title": "Kabita Samagra 2",
@@ -17892,6 +17870,28 @@
       ]
     },
     {
+      "id": "926",
+      "isbn": "9789350406489",
+      "title": "Kabita Samagra 2",
+      "author": "Srijato",
+      "publisher": "Ananda Publishers",
+      "pages": 398,
+      "genres": [
+        "Kabita Samagra"
+      ]
+    },
+    {
+      "id": "927",
+      "isbn": "9789350406496",
+      "title": "Kabita Samagra 2",
+      "author": "Subodh Sarkar",
+      "publisher": "Ananda Publishers",
+      "pages": 536,
+      "genres": [
+        "Kabita Samagra"
+      ]
+    },
+    {
       "id": "996",
       "isbn": "9789350407202",
       "title": "Kabita Samagra 2",
@@ -17903,12 +17903,12 @@
       ]
     },
     {
-      "id": "1898",
-      "isbn": "9788172152369",
+      "id": "2302",
+      "isbn": "9788172158514",
       "title": "Kabita Samagra 3",
-      "author": "Nirendra Nath Chakrabarty",
+      "author": "Sunil Gangopadhyay",
       "publisher": "Ananda Publishers",
-      "pages": 320,
+      "pages": 280,
       "genres": [
         "Kabita Samagra"
       ]
@@ -17925,12 +17925,12 @@
       ]
     },
     {
-      "id": "2302",
-      "isbn": "9788172158514",
+      "id": "1898",
+      "isbn": "9788172152369",
       "title": "Kabita Samagra 3",
-      "author": "Sunil Gangopadhyay",
+      "author": "Nirendra Nath Chakrabarty",
       "publisher": "Ananda Publishers",
-      "pages": 280,
+      "pages": 320,
       "genres": [
         "Kabita Samagra"
       ]
@@ -23557,23 +23557,23 @@
       ]
     },
     {
-      "id": "812",
-      "isbn": "9789350405277",
-      "title": "Natak Samagra 1",
-      "author": "Soumitra Chattopadhyay",
-      "publisher": "Ananda Publishers",
-      "pages": 568,
-      "genres": [
-        "Natak O Natak Samparkita"
-      ]
-    },
-    {
       "id": "2774",
       "isbn": "9788177564327",
       "title": "Natak Samagra 1",
       "author": "Bratya Basu",
       "publisher": "Ananda Publishers",
       "pages": 356,
+      "genres": [
+        "Natak O Natak Samparkita"
+      ]
+    },
+    {
+      "id": "812",
+      "isbn": "9789350405277",
+      "title": "Natak Samagra 1",
+      "author": "Soumitra Chattopadhyay",
+      "publisher": "Ananda Publishers",
+      "pages": 568,
       "genres": [
         "Natak O Natak Samparkita"
       ]
@@ -25295,45 +25295,23 @@
       ]
     },
     {
-      "id": "1079",
-      "isbn": "9789350408049",
+      "id": "1220",
+      "isbn": "9789350409510",
       "title": "Panchashti Galpa",
-      "author": "Hasan Azizul Haque",
+      "author": "Imdadul Haq Milan, Imdadul Haque Milan",
       "publisher": "Ananda Publishers",
-      "pages": 512,
+      "pages": 528,
       "genres": [
         "Panchasti Galpa"
       ]
     },
     {
-      "id": "2902",
-      "isbn": "9788177565768",
+      "id": "456",
+      "isbn": "9789350401477",
       "title": "Panchashti Galpa",
-      "author": "Swapnamay Chakrabarty",
+      "author": "Tilottama Majumdar",
       "publisher": "Ananda Publishers",
-      "pages": 422,
-      "genres": [
-        "Panchasti Galpa"
-      ]
-    },
-    {
-      "id": "3452",
-      "isbn": "9789388870948",
-      "title": "Panchashti Galpa",
-      "author": "Chanchal Kumar Ghosh",
-      "publisher": "Ananda Publishers",
-      "pages": 482,
-      "genres": [
-        "Panchasti Galpa"
-      ]
-    },
-    {
-      "id": "957",
-      "isbn": "9789350406793",
-      "title": "Panchashti Galpa",
-      "author": "Nandita Bagchi",
-      "publisher": "Ananda Publishers",
-      "pages": 412,
+      "pages": 568,
       "genres": [
         "Panchasti Galpa"
       ]
@@ -25361,6 +25339,28 @@
       ]
     },
     {
+      "id": "458",
+      "isbn": "9789350401491",
+      "title": "Panchashti Galpa",
+      "author": "Binata Ray Choudhuri",
+      "publisher": "Ananda Publishers",
+      "pages": 472,
+      "genres": [
+        "Panchasti Galpa"
+      ]
+    },
+    {
+      "id": "459",
+      "isbn": "9789350401507",
+      "title": "Panchashti Galpa",
+      "author": "Bipul Das",
+      "publisher": "Ananda Publishers",
+      "pages": 388,
+      "genres": [
+        "Panchasti Galpa"
+      ]
+    },
+    {
       "id": "2009",
       "isbn": "9788172154004",
       "title": "Panchashti Galpa",
@@ -25383,23 +25383,12 @@
       ]
     },
     {
-      "id": "2329",
-      "isbn": "9788172158873",
+      "id": "1079",
+      "isbn": "9789350408049",
       "title": "Panchashti Galpa",
-      "author": "Atin Bandyopadhyay",
+      "author": "Hasan Azizul Haque",
       "publisher": "Ananda Publishers",
-      "pages": 428,
-      "genres": [
-        "Panchasti Galpa"
-      ]
-    },
-    {
-      "id": "2853",
-      "isbn": "9788177565232",
-      "title": "Panchashti Galpa",
-      "author": "Ashok Basu",
-      "publisher": "Ananda Publishers",
-      "pages": 336,
+      "pages": 512,
       "genres": [
         "Panchasti Galpa"
       ]
@@ -25416,12 +25405,34 @@
       ]
     },
     {
+      "id": "2902",
+      "isbn": "9788177565768",
+      "title": "Panchashti Galpa",
+      "author": "Swapnamay Chakrabarty",
+      "publisher": "Ananda Publishers",
+      "pages": 422,
+      "genres": [
+        "Panchasti Galpa"
+      ]
+    },
+    {
       "id": "2917",
       "isbn": "9788177565959",
       "title": "Panchashti Galpa",
       "author": "Nabakumar Basu",
       "publisher": "Ananda Publishers",
       "pages": 368,
+      "genres": [
+        "Panchasti Galpa"
+      ]
+    },
+    {
+      "id": "3452",
+      "isbn": "9789388870948",
+      "title": "Panchashti Galpa",
+      "author": "Chanchal Kumar Ghosh",
+      "publisher": "Ananda Publishers",
+      "pages": 482,
       "genres": [
         "Panchasti Galpa"
       ]
@@ -25493,23 +25504,23 @@
       ]
     },
     {
-      "id": "1220",
-      "isbn": "9789350409510",
+      "id": "957",
+      "isbn": "9789350406793",
       "title": "Panchashti Galpa",
-      "author": "Imdadul Haq Milan, Imdadul Haque Milan",
+      "author": "Nandita Bagchi",
       "publisher": "Ananda Publishers",
-      "pages": 528,
+      "pages": 412,
       "genres": [
         "Panchasti Galpa"
       ]
     },
     {
-      "id": "459",
-      "isbn": "9789350401507",
+      "id": "2329",
+      "isbn": "9788172158873",
       "title": "Panchashti Galpa",
-      "author": "Bipul Das",
+      "author": "Atin Bandyopadhyay",
       "publisher": "Ananda Publishers",
-      "pages": 388,
+      "pages": 428,
       "genres": [
         "Panchasti Galpa"
       ]
@@ -25526,34 +25537,23 @@
       ]
     },
     {
+      "id": "2853",
+      "isbn": "9788177565232",
+      "title": "Panchashti Galpa",
+      "author": "Ashok Basu",
+      "publisher": "Ananda Publishers",
+      "pages": 336,
+      "genres": [
+        "Panchasti Galpa"
+      ]
+    },
+    {
       "id": "1078",
       "isbn": "9789350408032",
       "title": "Panchashti Galpa",
       "author": "Abhijit Tarafdar",
       "publisher": "Ananda Publishers",
       "pages": 542,
-      "genres": [
-        "Panchasti Galpa"
-      ]
-    },
-    {
-      "id": "456",
-      "isbn": "9789350401477",
-      "title": "Panchashti Galpa",
-      "author": "Tilottama Majumdar",
-      "publisher": "Ananda Publishers",
-      "pages": 568,
-      "genres": [
-        "Panchasti Galpa"
-      ]
-    },
-    {
-      "id": "458",
-      "isbn": "9789350401491",
-      "title": "Panchashti Galpa",
-      "author": "Binata Ray Choudhuri",
-      "publisher": "Ananda Publishers",
-      "pages": 472,
       "genres": [
         "Panchasti Galpa"
       ]
@@ -26879,23 +26879,23 @@
       ]
     },
     {
-      "id": "2596",
-      "isbn": "9788177562354",
-      "title": "Prabandha Sangraha",
-      "author": "Ashok Mitra",
-      "publisher": "Ananda Publishers",
-      "pages": 384,
-      "genres": [
-        "Prabandha - Prabandhaguchcha - Prabandhasangraha"
-      ]
-    },
-    {
       "id": "1813",
       "isbn": "9788172150990",
       "title": "Prabandha Sangraha",
       "author": "Amlan Datta",
       "publisher": "Ananda Publishers",
       "pages": 652,
+      "genres": [
+        "Prabandha - Prabandhaguchcha - Prabandhasangraha"
+      ]
+    },
+    {
+      "id": "2596",
+      "isbn": "9788177562354",
+      "title": "Prabandha Sangraha",
+      "author": "Ashok Mitra",
+      "publisher": "Ananda Publishers",
+      "pages": 384,
       "genres": [
         "Prabandha - Prabandhaguchcha - Prabandhasangraha"
       ]
@@ -27506,17 +27506,6 @@
       ]
     },
     {
-      "id": "989",
-      "isbn": "9789350407134",
-      "title": "Premer Kabita",
-      "author": "Srijato",
-      "publisher": "Ananda Publishers",
-      "pages": 204,
-      "genres": [
-        "Kabita Samagra"
-      ]
-    },
-    {
       "id": "2690",
       "isbn": "9788177563412",
       "title": "Premer Kabita",
@@ -27536,6 +27525,17 @@
       "pages": 144,
       "genres": [
         "Kabita"
+      ]
+    },
+    {
+      "id": "989",
+      "isbn": "9789350407134",
+      "title": "Premer Kabita",
+      "author": "Srijato",
+      "publisher": "Ananda Publishers",
+      "pages": 204,
+      "genres": [
+        "Kabita Samagra"
       ]
     },
     {
@@ -32401,23 +32401,23 @@
       ]
     },
     {
-      "id": "1490",
-      "isbn": "9788170664604",
-      "title": "Shankhachil",
-      "author": "Sanjib Chattopadhyay",
-      "publisher": "Ananda Publishers",
-      "pages": 126,
-      "genres": [
-        "Upanyas"
-      ]
-    },
-    {
       "id": "991",
       "isbn": "9789350407158",
       "title": "Shankhachil",
       "author": "Sayantani Putatunda",
       "publisher": "Ananda Publishers",
       "pages": 144,
+      "genres": [
+        "Upanyas"
+      ]
+    },
+    {
+      "id": "1490",
+      "isbn": "9788170664604",
+      "title": "Shankhachil",
+      "author": "Sanjib Chattopadhyay",
+      "publisher": "Ananda Publishers",
+      "pages": 126,
       "genres": [
         "Upanyas"
       ]

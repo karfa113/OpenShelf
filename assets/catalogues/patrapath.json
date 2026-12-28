@@ -1,9 +1,9 @@
 {
   "source": "https://www.patrapath.com",
-  "last_synced_at": "2026-12-27T09:12:16+00:00",
-  "total_books": 80,
+  "last_synced_at": "2026-12-28T10:10:27+00:00",
+  "total_books": 79,
   "new_books_this_run": 0,
-  "updated_books_this_run": 80,
+  "updated_books_this_run": 79,
   "books": [
     {
       "id": "abar-baro-bhooter-goppo-SKU-0264",
@@ -165,18 +165,6 @@
       "genres": [
         "Transleted Non-Fiction",
         "Political"
-      ]
-    },
-    {
-      "id": "bikramdar-goyendagiri-part-one",
-      "isbn": "9789348752161",
-      "title": "BIKRAMDAR GOYENDAGIRI : Part One",
-      "author": "সঞ্জীব সিনহা",
-      "publisher": "Patrapath Prakashani",
-      "pages": 352,
-      "genres": [
-        "Collection of Stories",
-        "Detective Thriller"
       ]
     },
     {
