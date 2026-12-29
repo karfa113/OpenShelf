@@ -1,8 +1,8 @@
 {
   "source": "https://www.anandapub.in",
-  "last_synced_at": "2026-12-28T09:59:56+00:00",
-  "total_books": 3385,
-  "new_books_this_run": 0,
+  "last_synced_at": "2026-12-29T09:47:15+00:00",
+  "total_books": 3386,
+  "new_books_this_run": 1,
   "updated_books_this_run": 3385,
   "books": [
     {
@@ -8383,6 +8383,17 @@
       "author": "Bishwanath Garai",
       "publisher": "Ananda Publishers",
       "pages": 64,
+      "genres": [
+        "Kabita"
+      ]
+    },
+    {
+      "id": "5979",
+      "isbn": "9789372640618",
+      "title": "Chaturdike Ananta",
+      "author": "Nilanjan Bandyopadhyay",
+      "publisher": "Ananda Publishers",
+      "pages": 96,
       "genres": [
         "Kabita"
       ]

@@ -1,9 +1,9 @@
 {
   "source": "https://www.patrabharati.com",
-  "last_synced_at": "2026-12-28T10:04:43+00:00",
-  "total_books": 752,
-  "new_books_this_run": 0,
-  "updated_books_this_run": 489,
+  "last_synced_at": "2026-12-29T09:52:06+00:00",
+  "total_books": 753,
+  "new_books_this_run": 1,
+  "updated_books_this_run": 752,
   "books": [
     {
       "id": "16ana-bhoy-bengali-horror-book",
@@ -1042,6 +1042,17 @@
       "genres": null
     },
     {
+      "id": "baro-mashe-aaro-broto",
+      "isbn": "9788168847965",
+      "title": "Baro Mashe Aaro Broto",
+      "author": "Aaranya Roy",
+      "publisher": "Patra Bharati",
+      "pages": 320,
+      "genres": [
+        "Essays & Non-Fiction"
+      ]
+    },
+    {
       "id": "baroti-rahasya-upanyas-anish-deb",
       "isbn": "9788183741392",
       "title": "Baroti Rahasya Upanyas",
@@ -1361,7 +1372,8 @@
       "publisher": "Patra Bharati",
       "pages": 208,
       "genres": [
-        "Children & Teenagers"
+        "Children & Teenagers",
+        "Thriller, Horror & Dark Fantasy"
       ]
     },
     {
@@ -1592,7 +1604,8 @@
       "publisher": "Patra Bharati",
       "pages": 320,
       "genres": [
-        "Essays & Non-Fiction"
+        "Essays & Non-Fiction",
+        "Travelogues"
       ]
     },
     {
@@ -4383,7 +4396,8 @@
       "publisher": "Patra Bharati",
       "pages": 328,
       "genres": [
-        "Comics"
+        "Comics",
+        "Kishore Bharati"
       ]
     },
     {
@@ -4394,7 +4408,8 @@
       "publisher": "Patra Bharati",
       "pages": 328,
       "genres": [
-        "Comics"
+        "Comics",
+        "Kishore Bharati"
       ]
     },
     {
@@ -4439,7 +4454,8 @@
       "publisher": "Patra Bharati",
       "pages": 328,
       "genres": [
-        "Comics"
+        "Comics",
+        "Kishore Bharati"
       ]
     },
     {
@@ -4450,7 +4466,8 @@
       "publisher": "Patra Bharati",
       "pages": 328,
       "genres": [
-        "Comics"
+        "Comics",
+        "Kishore Bharati"
       ]
     },
     {
@@ -4995,6 +5012,7 @@
       "publisher": "Patra Bharati",
       "pages": 48,
       "genres": [
+        "Children & Teenagers",
         "Comics"
       ]
     },
@@ -5345,6 +5363,7 @@
       "publisher": "Patra Bharati",
       "pages": 64,
       "genres": [
+        "Children & Teenagers",
         "Comics"
       ]
     },
@@ -5629,6 +5648,7 @@
       "publisher": "Patra Bharati",
       "pages": 135,
       "genres": [
+        "Children & Teenagers",
         "Science Fiction"
       ]
     },
@@ -5852,7 +5872,8 @@
       "publisher": "Patra Bharati",
       "pages": 160,
       "genres": [
-        "Children & Teenagers"
+        "Children & Teenagers",
+        "Thriller, Horror & Dark Fantasy"
       ]
     },
     {
@@ -6011,7 +6032,8 @@
       "publisher": "Patra Bharati",
       "pages": 168,
       "genres": [
-        "Literary Fiction"
+        "Literary Fiction",
+        "Thriller, Horror & Dark Fantasy"
       ]
     },
     {
@@ -7365,6 +7387,7 @@
       "publisher": "Patra Bharati",
       "pages": 288,
       "genres": [
+        "Children & Teenagers",
         "Science Fiction"
       ]
     },
