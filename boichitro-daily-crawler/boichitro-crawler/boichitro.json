@@ -1,9 +1,9 @@
 {
   "source": "https://boichitro.in",
-  "last_synced_at": "2026-12-29T09:58:16+00:00",
-  "total_books": 27578,
-  "new_books_this_run": 55,
-  "updated_books_this_run": 27525,
+  "last_synced_at": "2026-12-30T09:47:46+00:00",
+  "total_books": 27673,
+  "new_books_this_run": 97,
+  "updated_books_this_run": 27577,
   "books": [
     {
       "id": "103221",
@@ -60,19 +60,6 @@
       "genres": [
         "Literature & Fiction",
         "Religion & Spirituality"
-      ]
-    },
-    {
-      "id": "340629",
-      "isbn": null,
-      "title": "(Box Damage Only ) The Famous Five Complete Set of 21 Volumes",
-      "author": "Enid Blyton",
-      "publisher": "Hachette Children's Group",
-      "pages": null,
-      "genres": [
-        "Action & Adventure",
-        "Children's Collection",
-        "Comics & Mangas"
       ]
     },
     {
@@ -14789,6 +14776,17 @@
       ]
     },
     {
+      "id": "372101",
+      "isbn": null,
+      "title": "Alor Fulki",
+      "author": "Abanindrnath Thakur",
+      "publisher": "Parul Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "3104",
       "isbn": null,
       "title": "Alor Gandha",
@@ -16167,6 +16165,17 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "371869",
+      "isbn": null,
+      "title": "amajbigyan Sikkhaner Paddhoti O Koushal (Darshon O Tarkabidya)B.Ed. Sem – III",
+      "author": "Kakali Mukhpadhya",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
       ]
     },
     {
@@ -27888,6 +27897,17 @@
       ]
     },
     {
+      "id": "372106",
+      "isbn": null,
+      "title": "Arka 1",
+      "author": "Shoitan",
+      "publisher": "Akshar Sanglap Prakashan",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "285144",
       "isbn": null,
       "title": "Arkathi",
@@ -30944,6 +30964,17 @@
       ]
     },
     {
+      "id": "371824",
+      "isbn": null,
+      "title": "Assessment For Learning (Semester – 2)",
+      "author": "Dr. Mitali Panda, Dr. Rakheebrita Biswas",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
       "id": "36745",
       "isbn": null,
       "title": "Assylamer Diary",
@@ -33576,11 +33607,55 @@
       ]
     },
     {
+      "id": "371799",
+      "isbn": null,
+      "title": "B.Ed English Success Master( Semester-2)",
+      "author": "Anindita Ghosh",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
       "id": "315085",
       "isbn": null,
       "title": "B.Ed Practicum Engagement With Field 2nd Sem",
       "author": "Debarpita Sarker, Dr. Amal Kanti Sarker",
       "publisher": "Rita Publication",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
+      "id": "371887",
+      "isbn": null,
+      "title": "B.Ed Practicum Ruprekha (Semester – 2)",
+      "author": "Dr. Chandan Adhikary",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
+      "id": "372199",
+      "isbn": null,
+      "title": "B.Ed Practicum Ruprekha(Semester -4)",
+      "author": "Dr. Chandan Adhikary",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
+      "id": "371773",
+      "isbn": null,
+      "title": "B.Ed Practicum Ruprekha(Semester-1)",
+      "author": "Abhijit Pandit, Dr. Bijon Sarkar, Dr. Birbal Saha, Dr. Tarini Haldar",
+      "publisher": "Aaheli Publishers",
       "pages": null,
       "genres": [
         "B.Ed. Books"
@@ -33595,6 +33670,39 @@
       "pages": null,
       "genres": [
         "Exam Preparation"
+      ]
+    },
+    {
+      "id": "372145",
+      "isbn": null,
+      "title": "B.Ed Scanner (Semester-2)",
+      "author": "Asim kumar Mahanti, Debabrata Sarkar",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
+      "id": "372159",
+      "isbn": null,
+      "title": "B.Ed Scanner (Semester-4)",
+      "author": "Asim Kumer Mahanti, Debabrata Sarkar",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
+      "id": "371771",
+      "isbn": null,
+      "title": "B.Ed Scanner(Semester -1)",
+      "author": "Asim kumar Mahanti, Debabrata Sarkar",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
       ]
     },
     {
@@ -33635,14 +33743,165 @@
       ]
     },
     {
-      "id": "371750",
+      "id": "372153",
       "isbn": null,
-      "title": "B.Ed Success Master(University Question & Answer)",
-      "author": "Asim kumar Mahanti, Debabrata Sarkar",
+      "title": "B.Ed Succes Master (SEMESTER -2)",
+      "author": "Asim Kumer Mahanti, Debabrata Sarkar, Indira Nath, Shuchita Mondal, Souravi Thakur",
       "publisher": "Aaheli Publishers",
       "pages": null,
       "genres": [
         "B.Ed. Books"
+      ]
+    },
+    {
+      "id": "372157",
+      "isbn": null,
+      "title": "B.Ed Success Master (Semester-4)",
+      "author": "Asim Kumer Mahanti, Debabrata Sarkar, Indira Nath, Sanjoy Dutta, Shuchita Mondal",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Exam Preparation"
+      ]
+    },
+    {
+      "id": "371750",
+      "isbn": null,
+      "title": "B.Ed Success Master(University Question & Answer) Semester-1",
+      "author": "Asim kumar Mahanti, Debabrata Sarkar, Debprosad Biswas, Indira Nath, Sanjoy Dutta, Shuchita Mondal",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
+      "id": "371817",
+      "isbn": null,
+      "title": "B.Ed. Bangla Scanner (Method) Sem – III",
+      "author": "Asim kumar Mahanti, Debabrata Sarkar",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Exam Preparation"
+      ]
+    },
+    {
+      "id": "371874",
+      "isbn": null,
+      "title": "B.Ed. Bengali Scanner(Semester – 2)",
+      "author": "Arun Kumer Barai, Dr. Sisir Mondal",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
+      "id": "371884",
+      "isbn": null,
+      "title": "B.Ed. BhoutoBigyan Scanner (Semester – 2)",
+      "author": "Rajkumar Mondal",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
+      "id": "371865",
+      "isbn": null,
+      "title": "B.Ed. Bhugol Scanner (Semester – 2)",
+      "author": "Suchita Mondal",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Exam Preparation"
+      ]
+    },
+    {
+      "id": "371844",
+      "isbn": null,
+      "title": "B.Ed. Bhugol Scanner Semester – III",
+      "author": "Suchita Mondal",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Exam Preparation"
+      ]
+    },
+    {
+      "id": "371880",
+      "isbn": null,
+      "title": "B.Ed. Education Scanner (Semester – 2)",
+      "author": "Dr. Pronati Mistry, Dr. Rajib Mondal",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
+      "id": "371835",
+      "isbn": null,
+      "title": "B.Ed. Education Scanner – Semester III",
+      "author": "Dr. Pronati Mistry, Dr. Rajib Mondal",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Exam Preparation"
+      ]
+    },
+    {
+      "id": "371814",
+      "isbn": null,
+      "title": "B.Ed. English Success Master (Method) Sem- III",
+      "author": "Asim kumar Mahanti, Debabrata Sarkar",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Exam Preparation"
+      ]
+    },
+    {
+      "id": "371878",
+      "isbn": null,
+      "title": "B.Ed. Etihas Scanner (Semester – 2)",
+      "author": "Goutam Kumer Biswas",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
+      "id": "371832",
+      "isbn": null,
+      "title": "B.Ed. Etihas Scanner Sem – III",
+      "author": "Asim kumar Mahanti",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Exam Preparation"
+      ]
+    },
+    {
+      "id": "371839",
+      "isbn": null,
+      "title": "B.Ed. Jibonbigyan Scanner Sem – III",
+      "author": "Dr. Rakheebrita Biswas",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Exam Preparation"
       ]
     },
     {
@@ -51798,6 +52057,42 @@
       ]
     },
     {
+      "id": "371892",
+      "isbn": null,
+      "title": "Bhasa Shikkhoner Poddhoti O Prayog Sanskrit(Semester – 2)",
+      "author": "Gita Das, Nibedita Choudhury",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
+      ]
+    },
+    {
+      "id": "371897",
+      "isbn": null,
+      "title": "Bhasa Sikkhoner Paddhati O Prayog (Bangla) B.Ed. Semester – III",
+      "author": "Baishali Basu, Dr. Sujata Raha",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Exam Preparation"
+      ]
+    },
+    {
+      "id": "372110",
+      "isbn": null,
+      "title": "Bhasa Sikkhoner Poddhoti O Proyag Bangla(Semester- 2)",
+      "author": "Baishali Basu, Dr. Sujata Raha",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
+      ]
+    },
+    {
       "id": "100665",
       "isbn": null,
       "title": "BHASA: BYAKORONER BAIRE",
@@ -51973,6 +52268,18 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "371894",
+      "isbn": null,
+      "title": "Bhasha Shikshaner Paddhati O Prayog (Sanskrit) B.Ed. Semester III",
+      "author": "Gita Das, Nibedita Choudhury",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Exam Preparation"
       ]
     },
     {
@@ -52553,6 +52860,17 @@
       "title": "BHELKUNMAMA RETURNS",
       "author": "Sourav Mukhopadhyay",
       "publisher": "Boibondhu Publishers",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372104",
+      "isbn": null,
+      "title": "Bhempu Ghumphay Mama Aar Tutun",
+      "author": "Pabitra Chakraborty",
+      "publisher": "Akshar Sanglap Prakashan",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -58125,6 +58443,54 @@
       ]
     },
     {
+      "id": "371927",
+      "isbn": null,
+      "title": "Bigyan Sikhoner Padhyoti O Proyog Jibanbigyan (Semester-2)",
+      "author": "Dr. Amlan Ganguly, Dr. Debiprosad Nag Choudhury, Dr. Mita Howlader, Dr. Sujit Pal",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
+      ]
+    },
+    {
+      "id": "371852",
+      "isbn": null,
+      "title": "Bigyan Sikkhaner Paddhoti O Prayog (Bhoutobigyan) — Semester-III",
+      "author": "Dr. Pratap Kumar Jana, Dr. Subhash Chandra Bhat",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Exam Preparation"
+      ]
+    },
+    {
+      "id": "371862",
+      "isbn": null,
+      "title": "Bigyan Sikkhaner Paddhoti O Prayog (Jiban Bigyan) Semester-III Dr. Debiprosad Nag Choudhury , Dr. Sujit Pal , Dr. Amlan Ganguly , Dr. Mita Howlader",
+      "author": "Dr. Amlan Ganguly, Dr. Debiprosad Nag Choudhury, Dr. Mita Howlader, Dr. Sujit Pal",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Exam Preparation"
+      ]
+    },
+    {
+      "id": "372088",
+      "isbn": null,
+      "title": "Bigyan Sikkhoner Poddhoti O Proyog BhoutoBigyan (Semester -2)",
+      "author": "Dr. Pratap Kumar Jana, Dr. Subhash Chandra Bhat, Prof. Dr. Kamal Krishna De",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
+      ]
+    },
+    {
       "id": "59757",
       "isbn": null,
       "title": "Bigyanbhabuk Rabindranath ll Shyamal Chakraborty",
@@ -61490,7 +61856,7 @@
       "id": "266692",
       "isbn": "9789349189089",
       "title": "Bishakta Sanjiboni",
-      "author": "Siuli Bhattacharya",
+      "author": "Shewli Bhattacharya",
       "publisher": "Deep Prakashan",
       "pages": null,
       "genres": [
@@ -62603,7 +62969,7 @@
     {
       "id": "371748",
       "isbn": null,
-      "title": "Bisoybostur Dharona o Samparko (Understanding Discipline and Subject)",
+      "title": "Bisoybostur Dharona o Samparko (Understanding Discipline and Subject Semester -1)",
       "author": "Dr. Dulal Mukhopadhayaya, Dr. Uday Sankar Kabiraj",
       "publisher": "Aaheli Publishers",
       "pages": null,
@@ -78860,6 +79226,17 @@
       ]
     },
     {
+      "id": "371765",
+      "isbn": null,
+      "title": "Childhood and Growing Up(Semester-1)",
+      "author": "Dr. Pranab Krishna Chanda, Dr. Rakheebrita Biswas, Dr. Sujit Pal",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
       "id": "5824",
       "isbn": null,
       "title": "CHILEKOTHA",
@@ -82696,17 +83073,6 @@
       ]
     },
     {
-      "id": "2617",
-      "isbn": "9788183745239",
-      "title": "Chotoder Ramayan",
-      "author": "Jogindranath Sarkar",
-      "publisher": "Patra Bharati",
-      "pages": 40,
-      "genres": [
-        "Religion & Spirituality"
-      ]
-    },
-    {
       "id": "71940",
       "isbn": null,
       "title": "CHOTODER RAMKRISHNA",
@@ -86321,6 +86687,17 @@
       ]
     },
     {
+      "id": "371762",
+      "isbn": null,
+      "title": "Contemporary India And Education(Semester-1)",
+      "author": "Avijit Pandit, Dr. Birbal Saha, Dr. Goutam Saha, Dr. Mita Banerjee, Dr. Rudra Prasad Sinha",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
       "id": "5849",
       "isbn": null,
       "title": "Contract",
@@ -86829,6 +87206,17 @@
       ]
     },
     {
+      "id": "372190",
+      "isbn": null,
+      "title": "Creating an Inclusive School (Semester-4)",
+      "author": "Dr. Md. Jamal Uddin",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
       "id": "212367",
       "isbn": null,
       "title": "Cricket Cricket Modhur Cricket",
@@ -87029,6 +87417,17 @@
       "genres": [
         "Biographies, Diaries & True Accounts",
         "Sports"
+      ]
+    },
+    {
+      "id": "372188",
+      "isbn": null,
+      "title": "Critical Understanding Of ICT (Semester-4)",
+      "author": "Dibesh Kr. Dey",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
       ]
     },
     {
@@ -97580,7 +97979,7 @@
     {
       "id": "221438",
       "isbn": "9789348813671",
-      "title": "Doshyu Dinabandhu O Dakat Samagra",
+      "title": "DOSHYU DINABANDHU O DAKAT SAMAGRA",
       "author": "Hemendra Kumar Roy",
       "publisher": "Patra Bharati",
       "pages": 323,
@@ -97944,6 +98343,18 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "371827",
+      "isbn": null,
+      "title": "Drama & Arts In Education (Semester – 2)",
+      "author": "Baruna Sengupta, Dr. Partha Chattapadhayay",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
       ]
     },
     {
@@ -105416,7 +105827,7 @@
     {
       "id": "2389",
       "isbn": "9788183744430",
-      "title": "Ekkuri Ekdojon",
+      "title": "EKKURI EKDOJON",
       "author": "Shirshendu Mukhopadhyay",
       "publisher": "Patra Bharati",
       "pages": 224,
@@ -106857,6 +107268,18 @@
       ]
     },
     {
+      "id": "372163",
+      "isbn": null,
+      "title": "Environmental and Population Education With Success Master(Semester-4)",
+      "author": "Sanjoy Dutta",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
+      ]
+    },
+    {
       "id": "315777",
       "isbn": null,
       "title": "Environmental Science DElEd Part-1",
@@ -107586,7 +108009,7 @@
     {
       "id": "78838",
       "isbn": null,
-      "title": "Eto Kotha Kisher ?",
+      "title": "Eto Kotha Kisher?",
       "author": "Pabitra Sarkar",
       "publisher": "Patra Bharati",
       "pages": 152,
@@ -110547,7 +110970,7 @@
     {
       "id": "51125",
       "isbn": "9788183746618",
-      "title": "FOOTPATHER DOKAN",
+      "title": "Footpather Dokan",
       "author": "Shirshendu Mukhopadhyay",
       "publisher": "Patra Bharati",
       "pages": 166,
@@ -117087,6 +117510,18 @@
       ]
     },
     {
+      "id": "372197",
+      "isbn": null,
+      "title": "Gender, School and Society(Semester-4)",
+      "author": "Palash Das, Sourovi Thakur",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
+      ]
+    },
+    {
       "id": "282554",
       "isbn": null,
       "title": "GENERAL INTELLIGENCE AND REASONING CHALLENGER",
@@ -120744,6 +121179,29 @@
       ]
     },
     {
+      "id": "371915",
+      "isbn": null,
+      "title": "Gonit Sikkhaner AAdhunik Kousal(Semester-2)",
+      "author": "Dr. Surapati Pramanik",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
+      "id": "371889",
+      "isbn": null,
+      "title": "Gonit Sikkhaner Adhunik Koushal (Gonit) B.Ed. Sem- III (Pedagogy of Mathematics Teaching )",
+      "author": "Dr. Subir Sen",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Exam Preparation"
+      ]
+    },
+    {
       "id": "370378",
       "isbn": null,
       "title": "Gonoandoloner Itikotha (1763 – 1967)",
@@ -123780,6 +124238,18 @@
       ]
     },
     {
+      "id": "372173",
+      "isbn": null,
+      "title": "Guidance and Counselling With Success Master (Semester-4)",
+      "author": "Aabriti Sharma, Dr. Rakheebrita Biswas",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
+      ]
+    },
+    {
       "id": "27741",
       "isbn": null,
       "title": "Guide book for CTET",
@@ -126607,7 +127077,7 @@
     {
       "id": "2411",
       "isbn": "9788183745055",
-      "title": "HARIYE JAOWA LEKHA VOL 1",
+      "title": "HARIYE JAOWA LEKHA-VOL 1",
       "author": "Shirshendu Mukhopadhyay",
       "publisher": "Patra Bharati",
       "pages": 528,
@@ -132647,7 +133117,7 @@
       "title": "Hyaachho । Ullas Mallick । হ্যাঁচ -ছো । উল্লাস মল্লিক",
       "author": "Ullas Mallick",
       "publisher": "Patra Bharati",
-      "pages": 162,
+      "pages": 175,
       "genres": [
         "Humour",
         "Language, Linguistics & Writing",
@@ -133758,7 +134228,7 @@
     {
       "id": "2765",
       "isbn": "9788194136682",
-      "title": "INDIRA",
+      "title": "Indira",
       "author": "Bankim Chandra Chattopadhyay",
       "publisher": "Patra Bharati",
       "pages": 32,
@@ -133993,7 +134463,7 @@
     {
       "id": "366963",
       "isbn": null,
-      "title": "Inii Garry",
+      "title": "Ini-E Garry",
       "author": "Debashis Dutta",
       "publisher": "Deep Prakashan",
       "pages": null,
@@ -137182,7 +137652,7 @@
     {
       "id": "21685",
       "isbn": "9788183740913",
-      "title": "JAGUMAMA RAHASYA SAMAGRA VOLUME 1",
+      "title": "Jagumama Rahasya Samagra : Volume 1",
       "author": "Tridib Kumar Chattopadhyay",
       "publisher": "Patra Bharati",
       "pages": 236,
@@ -137952,7 +138422,7 @@
     {
       "id": "66497",
       "isbn": "9789394913141",
-      "title": "JALANGIR ANDHAKARE",
+      "title": "Jalangir Andhakare",
       "author": "Himadri Kishore Dasgupta",
       "publisher": "Patra Bharati",
       "pages": 224,
@@ -144374,7 +144844,7 @@
     {
       "id": "83699",
       "isbn": "9789394913288",
-      "title": "Jochona O Jananir Galpo",
+      "title": "Jochona o Jananir Galpo",
       "author": "Humayun Ahmed",
       "publisher": "Patra Bharati",
       "pages": 464,
@@ -154389,6 +154859,18 @@
       ]
     },
     {
+      "id": "372215",
+      "isbn": null,
+      "title": "Karmosikkha O Brittisikkha(Semester-4)",
+      "author": "Arunabh Samanta, Dr. Jayanta Choudhury",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
+      ]
+    },
+    {
       "id": "276702",
       "isbn": "9789849717300",
       "title": "Karna",
@@ -156703,6 +157185,18 @@
       "pages": 56,
       "genres": [
         "Cooking"
+      ]
+    },
+    {
+      "id": "372093",
+      "isbn": null,
+      "title": "Keno Samajtantra",
+      "author": "Albert Einstein, Dirk Jan Struik, Helen Keller, Lawrence Harris",
+      "publisher": "NBA Pvt. Ltd",
+      "pages": 40,
+      "genres": [
+        "Politics",
+        "Society & Social Sciences Sports"
       ]
     },
     {
@@ -162087,6 +162581,30 @@
       ]
     },
     {
+      "id": "371837",
+      "isbn": null,
+      "title": "Knowledge And Curriculum (Semester – 2)",
+      "author": "Dr. Kausik Chakrabarti, Dr. Rakheebrita Biswas",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
+      ]
+    },
+    {
+      "id": "372192",
+      "isbn": null,
+      "title": "Knowledge and Curriculum Part:2 (Semester-4)",
+      "author": "Dr. Sujit Pal, Koyel Kundu, Prof. Dr. Mita Banerjee, Sourovi Thakur",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
+      ]
+    },
+    {
       "id": "228327",
       "isbn": "9789356003095",
       "title": "Ko-Loumo-E Chayamanobi",
@@ -165777,7 +166295,7 @@
       "title": "Kuashar Phool",
       "author": "Sayak Aman",
       "publisher": "Patra Bharati",
-      "pages": 207,
+      "pages": 208,
       "genres": [
         "Literature & Fiction"
       ]
@@ -166220,6 +166738,17 @@
       "title": "Kumud",
       "author": "Kinjal Bhattacharya",
       "publisher": "Asian Publication",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "371829",
+      "isbn": null,
+      "title": "Kumudini Balika Bidyalay",
+      "author": "Zarifah Zahan",
+      "publisher": "KETAB E",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -167984,6 +168513,17 @@
       ]
     },
     {
+      "id": "371757",
+      "isbn": null,
+      "title": "Language Across The Curriculum(Semester-1)",
+      "author": "Dr. Birbal Saha, Sambhunath Maji",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
       "id": "100799",
       "isbn": null,
       "title": "LANI SENER KICHCHHA",
@@ -168285,6 +168825,18 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "371833",
+      "isbn": null,
+      "title": "Learning & Teaching (Semester – 2)",
+      "author": "Dr. Kamal Krishna De, Dr. Md. Jamal Uddin, Dr. Mitali Panda",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
       ]
     },
     {
@@ -178980,7 +179532,7 @@
     {
       "id": "84097",
       "isbn": "9789394913257",
-      "title": "MASNAD",
+      "title": "Masnad",
       "author": "Abul Kashem",
       "publisher": "Patra Bharati",
       "pages": 648,
@@ -186874,7 +187426,7 @@
     {
       "id": "28963",
       "isbn": "9788183746830",
-      "title": "MRINMOYEE",
+      "title": "Mrinmoyee",
       "author": "Binod Ghoshal",
       "publisher": "Patra Bharati",
       "pages": 143,
@@ -213972,6 +214524,18 @@
       ]
     },
     {
+      "id": "371783",
+      "isbn": null,
+      "title": "Pathakrome Bhasa Sikkhar Bistriti (Language Across the Curriculum Semester -1))",
+      "author": "Dr. Arun Kumar Barui",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Teaching & Training"
+      ]
+    },
+    {
       "id": "3915",
       "isbn": null,
       "title": "PATHAR PACHALI",
@@ -214326,6 +214890,17 @@
       ]
     },
     {
+      "id": "371780",
+      "isbn": null,
+      "title": "Pathon Pranali Pthyapustke Pratifalan (Reading and Reflecting on Texts Semester -1))",
+      "author": "Dr. Birbal Saha, Sambhunath Maji",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
       "id": "237763",
       "isbn": "9788179552957",
       "title": "Pathorer Chokh",
@@ -214372,8 +214947,19 @@
     {
       "id": "371740",
       "isbn": null,
-      "title": "Pathyakrome Bhasar Bistriti (Language Across the Curriculum)",
+      "title": "Pathyakrome Bhasar Bistriti (Language Across the Curriculum Semester-1))",
       "author": "Dr. Birbal Saha, Sambhunath Maji",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
+      "id": "371775",
+      "isbn": null,
+      "title": "Pathyapustak: Pathon o Pratifalan (Reading and Reflecting on Texts Semester -1))",
+      "author": "Dr. Mahua Bandhu (Chatterjee), Sandip Sharma",
       "publisher": "Aaheli Publishers",
       "pages": null,
       "genres": [
@@ -214886,6 +215472,17 @@
       ]
     },
     {
+      "id": "372176",
+      "isbn": null,
+      "title": "Peace and Value Education With Success Master (Semester-4)",
+      "author": "Dr. Binayak Chanda, Sumantra Chakraborty",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
       "id": "250802",
       "isbn": null,
       "title": "PEARLRAHASYA",
@@ -214930,6 +215527,30 @@
       ]
     },
     {
+      "id": "371812",
+      "isbn": null,
+      "title": "Pedagogy Of Language Teaching ( With A Perspective English ) Semester – 2",
+      "author": "Sudhakar Sardar",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
+      ]
+    },
+    {
+      "id": "371913",
+      "isbn": null,
+      "title": "Pedagogy of Language Teaching: With a Perspective of English B.Ed. Sem III",
+      "author": "Sudhakar Sardar",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Exam Preparation"
+      ]
+    },
+    {
       "id": "315273",
       "isbn": "9789348747105",
       "title": "Pedagogy of Life Science",
@@ -214949,6 +215570,159 @@
       "pages": null,
       "genres": [
         "B.Ed. Books"
+      ]
+    },
+    {
+      "id": "371856",
+      "isbn": null,
+      "title": "Pedagogy Of Mathematics Teaching (Semester -2)",
+      "author": "Dr. Arup Kundu",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
+      ]
+    },
+    {
+      "id": "371925",
+      "isbn": null,
+      "title": "Pedagogy Of Science Teaching (Life Science) B.Ed. Sem- III",
+      "author": "Dr. Rakheebrita Biswas",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Exam Preparation"
+      ]
+    },
+    {
+      "id": "371919",
+      "isbn": null,
+      "title": "Pedagogy Of Science Teaching (Physical Science) B.Ed. Sem – III",
+      "author": "Dr. Md. Jamal Uddin",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Exam Preparation"
+      ]
+    },
+    {
+      "id": "371819",
+      "isbn": null,
+      "title": "Pedagogy Of Science Teaching Physical Science (Semester – 2)",
+      "author": "Dr. Md. Jamal Uddin, Prof. P. C. Agarwal",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Teaching & Training"
+      ]
+    },
+    {
+      "id": "371922",
+      "isbn": null,
+      "title": "Pedagogy Of Social Science Teaching (Education) B.Ed. Sem – III",
+      "author": "Indira Nath, Sharmila Dutta",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Exam Preparation"
+      ]
+    },
+    {
+      "id": "371909",
+      "isbn": null,
+      "title": "Pedagogy of Social Science Teaching (Geography) B.Ed. (Semester-III)",
+      "author": "Dr. Abhishek Bhattacharyya",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Exam Preparation"
+      ]
+    },
+    {
+      "id": "371906",
+      "isbn": null,
+      "title": "Pedagogy Of Social Science Teaching (History)B.Ed. Sem – III",
+      "author": "Suchita Mondal",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Exam Preparation"
+      ]
+    },
+    {
+      "id": "371901",
+      "isbn": null,
+      "title": "Pedagogy Of Social Science Teaching (Political Science)B.Ed. Sem- III",
+      "author": "Dr. Mintu Halder",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
+      "id": "371842",
+      "isbn": null,
+      "title": "Pedagogy Of Social Science Teaching Education (Semester – 2)",
+      "author": "Indira Nath, Sharmila Dutta",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
+      ]
+    },
+    {
+      "id": "371803",
+      "isbn": null,
+      "title": "Pedagogy Of Social Science Teaching Geography (Semester – 2)",
+      "author": "Dr. Abhishek Bhattacharyya",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
+      "id": "371806",
+      "isbn": null,
+      "title": "Pedagogy Of Social Science Teaching History (Semester – 2)",
+      "author": "Goutam Kr. Biswas, Shuchita Mondal",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
+      "id": "371853",
+      "isbn": null,
+      "title": "Pedagogy of Social Science Teaching Political Science (Semester -2)",
+      "author": "Dr. Mintu Halder",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
+      ]
+    },
+    {
+      "id": "371808",
+      "isbn": null,
+      "title": "Pedagogy Science Teaching Life Science(Semester – 2)",
+      "author": "Dr. Rakheebrita Biswas",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Teaching & Training"
       ]
     },
     {
@@ -217525,6 +218299,17 @@
       ]
     },
     {
+      "id": "372210",
+      "isbn": null,
+      "title": "Poribesh Sikkha O Janasikkha Environmental and Population Education(Semester-4)",
+      "author": "Dr. Parimal Sarkar, Dr. Sujit Pal",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
       "id": "213483",
       "isbn": null,
       "title": "Poribeshgoto Porikolpona O Provab Mullayon : Sthithishil Unnoyner Kowsol",
@@ -220051,6 +220836,17 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372142",
+      "isbn": null,
+      "title": "Pragya Pathakrome Knowledge and Curriculum(Semeter-2)",
+      "author": "Dr. Tarini Halder",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
       ]
     },
     {
@@ -224373,7 +225169,7 @@
       "isbn": null,
       "title": "Professor Shankar-er Dairy",
       "author": "Samya Mandol",
-      "publisher": null,
+      "publisher": "Smell of Books",
       "pages": null,
       "genres": [
         "Science Fiction & Fantasy"
@@ -224827,7 +225623,7 @@
       "id": "370920",
       "isbn": null,
       "title": "Proloyankar Agnisanshan",
-      "author": "Siuli Bhattacharya",
+      "author": "Shewli Bhattacharya",
       "publisher": "Deep Prakashan",
       "pages": null,
       "genres": [
@@ -233904,6 +234700,17 @@
       ]
     },
     {
+      "id": "372097",
+      "isbn": null,
+      "title": "Rajkahini",
+      "author": "Abanindrnath Thakur",
+      "publisher": "Parul Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "111968",
       "isbn": null,
       "title": "RAJKAHINI",
@@ -234838,7 +235645,7 @@
       "id": "279940",
       "isbn": "9789349189669",
       "title": "Raktakta Hartan",
-      "author": "Siuli Bhattacharya",
+      "author": "Shewli Bhattacharya",
       "publisher": "Deep Prakashan",
       "pages": 200,
       "genres": [
@@ -237548,7 +238355,7 @@
     {
       "id": "2186",
       "isbn": "9788183743358",
-      "title": "Rasataler Rahasya",
+      "title": "RASATALER RAHASYA",
       "author": "Samaresh Majumdar",
       "publisher": "Patra Bharati",
       "pages": 136,
@@ -238525,7 +239332,7 @@
     {
       "id": "371753",
       "isbn": null,
-      "title": "Reading And Reflecting On Texts",
+      "title": "Reading And Reflecting On Texts(Semester-1)",
       "author": "Dr. Birbal Saha, Sambhunath Maji",
       "publisher": "Aaheli Publishers",
       "pages": null,
@@ -239958,7 +240765,7 @@
     },
     {
       "id": "283453",
-      "isbn": "9789347469435",
+      "isbn": "9789347601521",
       "title": "Robinson Crusoe",
       "author": "Anish Deb, Daniyal Difo",
       "publisher": "Patra Bharati",
@@ -242080,10 +242887,10 @@
     {
       "id": "2559",
       "isbn": "9788183743211",
-      "title": "Rup Marich Rahasya",
+      "title": "Rup-Marich Rahasya",
       "author": "Shirshendu Mukhopadhyay",
       "publisher": "Patra Bharati",
-      "pages": 175,
+      "pages": 176,
       "genres": [
         "Literature & Fiction"
       ]
@@ -242619,7 +243426,7 @@
     {
       "id": "33291",
       "isbn": "9788183746649",
-      "title": "Ruppure Dobol Golmal",
+      "title": "RUPPURE DOBOL GOLMAL",
       "author": "PRACHET GUPTA",
       "publisher": "Patra Bharati",
       "pages": 152,
@@ -243833,7 +244640,7 @@
     {
       "id": "29152",
       "isbn": "9788183746816",
-      "title": "Sada Biral",
+      "title": "SADA BIRAL",
       "author": "Himadri Kishore Dasgupta",
       "publisher": "Patra Bharati",
       "pages": 192,
@@ -246944,6 +247751,18 @@
       ]
     },
     {
+      "id": "371934",
+      "isbn": null,
+      "title": "Samaj bigyan sikkhoner paddhoti o koushol bhugol (Semester – 2)",
+      "author": "Dr. Jayanta Mete, Dr. Jayarati Dasgupta",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
+      ]
+    },
+    {
       "id": "336905",
       "isbn": null,
       "title": "Samaj O Sabhyatar Kramabikash",
@@ -246996,6 +247815,101 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "371937",
+      "isbn": null,
+      "title": "Samajbigyan Sihhon :Tatta O Proyog Sikhabigyan(Semester -2)",
+      "author": "Dr. Dulal Mukhopadhayaya, Dr. Uday Sankar Kabiraj",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
+      ]
+    },
+    {
+      "id": "371867",
+      "isbn": null,
+      "title": "Samajbigyan Sikkhan : Tatta O Prayog (Sikkhabigyan) B.Ed. Semester III",
+      "author": "Dr. Dulal Mukhopadhyay, Dr. Uday Shankar Kabira",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Exam Preparation"
+      ]
+    },
+    {
+      "id": "371872",
+      "isbn": null,
+      "title": "Samajbigyan Sikkhaner Paddhoti O Koushal (Bhugol) B.Ed. Sem – III",
+      "author": "Dr. Jayanta Mete",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Exam Preparation"
+      ]
+    },
+    {
+      "id": "371882",
+      "isbn": null,
+      "title": "Samajbigyan Sikkhaner Padhoti O Koushal (Etihas) B.Ed. Semester III",
+      "author": "Dr. Tarini Halder",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Exam Preparation"
+      ]
+    },
+    {
+      "id": "371876",
+      "isbn": null,
+      "title": "Samajbigyan Sikkhoner Adhunik Niti O Koushal (Etihas)B.Ed. Semester III",
+      "author": "Goutam Kumar Biswas",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Exam Preparation"
+      ]
+    },
+    {
+      "id": "371899",
+      "isbn": null,
+      "title": "SamajBigyan Sikkhoner Poddhoti O Kousol Etihas(Semester -2)",
+      "author": "Dr. Tarini Halder, Goutam Kumer Biswas",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
+      ]
+    },
+    {
+      "id": "371904",
+      "isbn": null,
+      "title": "SamajBigyan Sikkhoner Poddhoti O Kousol RastroBigyan (Semester – 2)",
+      "author": "Abhijit Ghosh",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
+      "id": "371911",
+      "isbn": null,
+      "title": "SamajBigyan Sikkhoner Podhoti O Kousal Darson(Semester-2)",
+      "author": "Kakali Mukhopadhyay",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
       ]
     },
     {
@@ -247079,7 +247993,7 @@
     {
       "id": "371745",
       "isbn": null,
-      "title": "Samakalin Bharatbarsho o Sikkha(Contemporary India and Education)",
+      "title": "Samakalin Bharatbarsho o Sikkha(Contemporary India and Education Semester-1))",
       "author": "Dr. Binayak Chanda, Dr. Dulal Mukhopadhayaya, Dr. Tarini Halder",
       "publisher": "Aaheli Publishers",
       "pages": null,
@@ -251008,6 +251922,17 @@
       ]
     },
     {
+      "id": "372221",
+      "isbn": null,
+      "title": "Santi O Mullobodher Sikkha(Semester-4)",
+      "author": "Dr. Binayak Chanda",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
       "id": "66630",
       "isbn": null,
       "title": "SANTI PARBA",
@@ -254631,6 +255556,18 @@
       ]
     },
     {
+      "id": "371848",
+      "isbn": null,
+      "title": "School Internship Semester – III",
+      "author": "Dr. Dulal Mukhopadhyay, Dr. Uday Sankar Kabiraj",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Exam Preparation"
+      ]
+    },
+    {
       "id": "40528",
       "isbn": null,
       "title": "School Service Bhugol (SLST)",
@@ -254861,7 +255798,7 @@
       "id": "324581",
       "isbn": null,
       "title": "Se Chhilo Swapnacharini",
-      "author": "Siuli Bhattacharya",
+      "author": "Shewli Bhattacharya",
       "publisher": "Deep Prakashan",
       "pages": null,
       "genres": [
@@ -255986,7 +256923,7 @@
     {
       "id": "2348",
       "isbn": "9788183745963",
-      "title": "Senorita",
+      "title": "SENORITA",
       "author": "Krishnendu Mukhopadhyay",
       "publisher": "Patra Bharati",
       "pages": 111,
@@ -256042,7 +256979,7 @@
     {
       "id": "43238",
       "isbn": "9788183744881",
-      "title": "Sera 101 Bhoutik Aloukik",
+      "title": "SERA 101 BHOUTIK ALOUKIK",
       "author": "Anish Deb",
       "publisher": "Patra Bharati",
       "pages": 816,
@@ -256343,7 +257280,7 @@
     {
       "id": "104499",
       "isbn": "9789395635271",
-      "title": "Sera Apar Bangla",
+      "title": "SERA APAR BANGLA",
       "author": null,
       "publisher": "Patra Bharati",
       "pages": 432,
@@ -258072,6 +259009,17 @@
       ]
     },
     {
+      "id": "372099",
+      "isbn": null,
+      "title": "Sesher Kabita",
+      "author": "Rabindranath Tagore",
+      "publisher": "Parul Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "132813",
       "isbn": null,
       "title": "Sesher Kabita",
@@ -259383,17 +260331,6 @@
       ]
     },
     {
-      "id": "301283",
-      "isbn": "9789354259449",
-      "title": "Shakuntala",
-      "author": "Abanindranath Tagore",
-      "publisher": "Ananda Publishers",
-      "pages": 56,
-      "genres": [
-        "Literature & Fiction"
-      ]
-    },
-    {
       "id": "237623",
       "isbn": "9788179552223",
       "title": "Shakuntala",
@@ -259422,6 +260359,17 @@
       "author": "Namita Gokhale",
       "publisher": "Penguin",
       "pages": 216,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "301283",
+      "isbn": "9789354259449",
+      "title": "Shakuntala-HARDCOVER",
+      "author": "Abanindranath Tagore",
+      "publisher": "Ananda Publishers",
+      "pages": 56,
       "genres": [
         "Literature & Fiction"
       ]
@@ -262904,6 +263852,17 @@
       ]
     },
     {
+      "id": "372113",
+      "isbn": null,
+      "title": "Shikhay Natak O Charukala(Semester-2)",
+      "author": "Dr. Kamal Krishna Dey, Dr. Sujata Ray Manna, Dr. Sumana Dutta, Tamal Paul",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
       "id": "315276",
       "isbn": null,
       "title": "Shikhon Prokriya o Shikhon Babosthar Assessment",
@@ -264451,7 +265410,7 @@
       "id": "310001",
       "isbn": "9788169435222",
       "title": "Shorojontrer Santras",
-      "author": "Siuli Bhattacharya",
+      "author": "Shewli Bhattacharya",
       "publisher": "Deep Prakashan",
       "pages": null,
       "genres": [
@@ -267374,6 +268333,29 @@
       ]
     },
     {
+      "id": "372130",
+      "isbn": null,
+      "title": "Sikhaner Mullayon Assessment for Learning (Semester-2)",
+      "author": "Dr. Khagendranath Chattapadhya, Dr. Subhas Ch Bhat, Prof. Dr. Kamalkrishna Dey",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
+      ]
+    },
+    {
+      "id": "372138",
+      "isbn": null,
+      "title": "Sikhon o Shikkhon Learning and Teaching(Semester – 2)",
+      "author": "Dr. Bijan Sarkar",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
       "id": "226336",
       "isbn": null,
       "title": "Sikkhita Patitar Atmacharit",
@@ -268374,6 +269356,17 @@
       ]
     },
     {
+      "id": "371787",
+      "isbn": null,
+      "title": "Sishu o Bikash (Childhood and Growing up Semester -1))",
+      "author": "Dr. Bijon Sarkar",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
       "id": "284264",
       "isbn": "9789348974877",
       "title": "Sishu O Kishor Sankalan",
@@ -268754,8 +269747,8 @@
       "publisher": "EDVICON PUBLISHING HOUSE",
       "pages": 224,
       "genres": [
-        "SLST",
         "Exam Preparation",
+        "SLST",
         "Textbooks & Study Guides"
       ]
     },
@@ -273342,7 +274335,7 @@
       "title": "Srestho Jibanananda",
       "author": "Jibanananda Das",
       "publisher": "Patra Bharati",
-      "pages": 879,
+      "pages": 880,
       "genres": [
         "Poetry"
       ]
@@ -275041,7 +276034,7 @@
       "title": "SRIJATO LIMERICK",
       "author": "Srijato",
       "publisher": "Patra Bharati",
-      "pages": 48,
+      "pages": 50,
       "genres": [
         "Humour"
       ]
@@ -279421,7 +280414,7 @@
       "title": "Suniler Sera 101",
       "author": "Sunil Gangopadhyay",
       "publisher": "Patra Bharati",
-      "pages": 760,
+      "pages": 759,
       "genres": [
         "Literature & Fiction"
       ]
@@ -283368,6 +284361,17 @@
       ]
     },
     {
+      "id": "372203",
+      "isbn": null,
+      "title": "Swastho O Sarirsikkha With Scanner (Semester-4)",
+      "author": "Abhijit Pandit, Dr. Sudip Sundar Das, Sekh Sah Alam, Sunanda Bishnu",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
       "id": "32319",
       "isbn": null,
       "title": "SWASTYAYAN",
@@ -284523,10 +285527,10 @@
     {
       "id": "37589",
       "isbn": "9788183742559",
-      "title": "Taliban Afghan O Ami",
+      "title": "TALIBAN AFGHAN O AMI",
       "author": "Sushmita Bandyopadhyay",
       "publisher": "Patra Bharati",
-      "pages": 112,
+      "pages": 136,
       "genres": [
         "Literature & Fiction"
       ]
@@ -286929,6 +287933,17 @@
       "pages": 290,
       "genres": [
         "Children's Collection"
+      ]
+    },
+    {
+      "id": "372219",
+      "isbn": null,
+      "title": "Tattha O Jogajog Projukti Ruprekha Critical Understanding Of ICT(Semester-4)",
+      "author": "Dibesh Kumar Dey, Dr. Biswajit Sen",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
       ]
     },
     {
@@ -297225,6 +298240,17 @@
       ]
     },
     {
+      "id": "371825",
+      "isbn": null,
+      "title": "Troyeebilas",
+      "author": "Arnab Saha, Bhabanicharan Bandyopadhyay",
+      "publisher": "KETAB E",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "8938",
       "isbn": null,
       "title": "Troyi",
@@ -297884,7 +298910,7 @@
     {
       "id": "51254",
       "isbn": null,
-      "title": "Tuntunir Boi",
+      "title": "TUNTUNIR BOI",
       "author": "Upendra Kishore Roychowdhury",
       "publisher": "Patra Bharati",
       "pages": 72,
@@ -299358,6 +300384,17 @@
       "genres": [
         "Literature & Fiction",
         "Politics"
+      ]
+    },
+    {
+      "id": "371769",
+      "isbn": null,
+      "title": "Understanding Discipline And Subject(Semester-1)",
+      "author": "Dr. Khagendranath Chattopadhyay, Dr. Papiya Upadhyay",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
       ]
     },
     {
@@ -302036,8 +303073,8 @@
       "publisher": "Mondal Prakashani",
       "pages": null,
       "genres": [
-        "Upper Primary Tet",
-        "Exam Preparation"
+        "Exam Preparation",
+        "Upper Primary Tet"
       ]
     },
     {
@@ -303364,7 +304401,7 @@
     {
       "id": "54287",
       "isbn": null,
-      "title": "VANDE MATARAM RUP RUPANTAR",
+      "title": "Vande Mataram : Rup Rupantar",
       "author": "Devajit Bandyopadhyay",
       "publisher": "Patra Bharati",
       "pages": null,
@@ -306093,6 +307130,18 @@
       ]
     },
     {
+      "id": "372171",
+      "isbn": null,
+      "title": "Work and Vocational Education With Success Master(Semester-4)",
+      "author": "Dr. Bhabesh Pramanik",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
+      ]
+    },
+    {
       "id": "230790",
       "isbn": "9788195705313",
       "title": "Work and Wanderlust: Memoirs of a Wandering Banker",
@@ -306706,6 +307755,40 @@
       ]
     },
     {
+      "id": "372186",
+      "isbn": null,
+      "title": "Yoga Education : Self Understanding and Development (Semester-4)",
+      "author": "Safiqul Hassan",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
+      "id": "372178",
+      "isbn": null,
+      "title": "Yoga EducationWith Success Master(Semester-4)",
+      "author": "Dr. Pranati Mistry, Dr. Rajib Mondal",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books"
+      ]
+    },
+    {
+      "id": "372206",
+      "isbn": null,
+      "title": "Yoga Sikkha With Scanner(Semester-4)",
+      "author": "Safiqul Hassan",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
+      ]
+    },
+    {
       "id": "68497",
       "isbn": null,
       "title": "YOGA-O-SADHAN RAHASYA",
@@ -306737,6 +307820,18 @@
       "genres": [
         "Literature & Fiction",
         "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "372201",
+      "isbn": null,
+      "title": "Yogasikkha : Attaupalabdhi O Bikash(Semester-4)",
+      "author": "Abhijit Pandit, Dr. Sujit Pal, Dr. Uday Sankar Kabiraj",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
       ]
     },
     {
