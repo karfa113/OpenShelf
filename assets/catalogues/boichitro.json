@@ -1,9 +1,9 @@
 {
   "source": "https://boichitro.in",
-  "last_synced_at": "2026-12-30T09:47:46+00:00",
-  "total_books": 27673,
-  "new_books_this_run": 97,
-  "updated_books_this_run": 27577,
+  "last_synced_at": "2026-12-31T09:48:16+00:00",
+  "total_books": 27730,
+  "new_books_this_run": 57,
+  "updated_books_this_run": 27673,
   "books": [
     {
       "id": "103221",
@@ -1613,6 +1613,17 @@
       ]
     },
     {
+      "id": "372409",
+      "isbn": null,
+      "title": "8 Nari Ebong Karna",
+      "author": "Anwoy Gupta",
+      "publisher": "Khasra Prakashani",
+      "pages": 296,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "109778",
       "isbn": null,
       "title": "8 RAHASYA",
@@ -2945,6 +2956,17 @@
       "pages": null,
       "genres": [
         "Children's Collection",
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372467",
+      "isbn": null,
+      "title": "Aajo Jara Bonchito",
+      "author": "Rampada Ghosh",
+      "publisher": "Khasra Prakashani",
+      "pages": 112,
+      "genres": [
         "Literature & Fiction"
       ]
     },
@@ -12132,6 +12154,17 @@
       "author": "Trishna Basak",
       "publisher": "Deys Publishing",
       "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372514",
+      "isbn": null,
+      "title": "Ajkal Karo Bari Cha Khete Bhoy Kore",
+      "author": "Trishna Basak",
+      "publisher": "Khasra Prakashani",
+      "pages": 128,
       "genres": [
         "Literature & Fiction"
       ]
@@ -24648,6 +24681,17 @@
       ]
     },
     {
+      "id": "372493",
+      "isbn": null,
+      "title": "Anugolper Mukhguli",
+      "author": "Ujjal Bandyopadhyay",
+      "publisher": "Khasra Prakashani",
+      "pages": 64,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "210701",
       "isbn": null,
       "title": "Anukta",
@@ -33126,6 +33170,18 @@
       ]
     },
     {
+      "id": "372469",
+      "isbn": null,
+      "title": "Avantarin",
+      "author": "Sneha",
+      "publisher": "Khasra Prakashani",
+      "pages": 64,
+      "genres": [
+        "Literature & Fiction",
+        "Poetry"
+      ]
+    },
+    {
       "id": "223466",
       "isbn": null,
       "title": "Avisapta Sona",
@@ -35336,6 +35392,17 @@
       "author": "Prafulla Roy",
       "publisher": "Deys Publishing",
       "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372422",
+      "isbn": null,
+      "title": "Baghcharit",
+      "author": "Anwoy Gupta, Shubhanjan Basu",
+      "publisher": "Khasra Prakashani",
+      "pages": 492,
       "genres": [
         "Literature & Fiction"
       ]
@@ -38238,6 +38305,17 @@
       ]
     },
     {
+      "id": "372439",
+      "isbn": null,
+      "title": "Bangalir Batman Chorcha",
+      "author": "Anwoy Gupta",
+      "publisher": "Khasra Prakashani",
+      "pages": 296,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "36968",
       "isbn": null,
       "title": "Bangalir Battala vol 1",
@@ -38346,6 +38424,17 @@
       "author": "ZAHIRUL HASAN",
       "publisher": "LF Books India",
       "pages": 160,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372461",
+      "isbn": null,
+      "title": "Bangalir BTS Charcha",
+      "author": "Anwoy Gupta, Atreya Das",
+      "publisher": "Khasra Prakashani",
+      "pages": 176,
       "genres": [
         "Literature & Fiction"
       ]
@@ -40016,6 +40105,17 @@
       "author": "Dr. Arunkumar Basu",
       "publisher": "Deys Publishing",
       "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372471",
+      "isbn": null,
+      "title": "Bangla Kabye Karna Charcha",
+      "author": "Swapnanil Sarkar",
+      "publisher": "Khasra Prakashani",
+      "pages": 88,
       "genres": [
         "Literature & Fiction"
       ]
@@ -52934,6 +53034,18 @@
       ]
     },
     {
+      "id": "372476",
+      "isbn": null,
+      "title": "Bhetor Barir Alor Uthon",
+      "author": "Ujjal Bandyopadhyay",
+      "publisher": "Khasra Prakashani",
+      "pages": 24,
+      "genres": [
+        "Literature & Fiction",
+        "Poetry"
+      ]
+    },
+    {
       "id": "88760",
       "isbn": null,
       "title": "BHETORE BHOY ACHHE",
@@ -55594,6 +55706,18 @@
       "genres": [
         "Comics & Mangas",
         "Horror"
+      ]
+    },
+    {
+      "id": "372415",
+      "isbn": null,
+      "title": "Bhushundi Ramayana",
+      "author": "Abirlal Gangopadhyay",
+      "publisher": "Khasra Prakashani",
+      "pages": 168,
+      "genres": [
+        "Literature & Fiction",
+        "Religion & Spirituality"
       ]
     },
     {
@@ -65545,6 +65669,18 @@
       "genres": [
         "Literature & Fiction",
         "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "372497",
+      "isbn": null,
+      "title": "Bongo-Bijoy",
+      "author": "Shri Jadunath Bhattacharya",
+      "publisher": "Khasra Prakashani",
+      "pages": 208,
+      "genres": [
+        "Historical Fiction",
+        "Literature & Fiction"
       ]
     },
     {
@@ -92659,10 +92795,32 @@
       ]
     },
     {
+      "id": "372245",
+      "isbn": null,
+      "title": "DElEd Scanner (1st Year)",
+      "author": "Asitkumar Mandal, Hemanta Sarkar",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "D.El.Ed. Material"
+      ]
+    },
+    {
       "id": "313620",
       "isbn": null,
       "title": "DElEd Scanner (1st Year) 2025",
       "author": "Editorial",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "D.El.Ed. Material"
+      ]
+    },
+    {
+      "id": "372243",
+      "isbn": null,
+      "title": "DElEd Scanner (2nd Year)",
+      "author": "A Group of Professors",
       "publisher": "Aaheli Publishers",
       "pages": null,
       "genres": [
@@ -97979,7 +98137,7 @@
     {
       "id": "221438",
       "isbn": "9789348813671",
-      "title": "DOSHYU DINABANDHU O DAKAT SAMAGRA",
+      "title": "Doshyu Dinabandhu O Dakat Samagra",
       "author": "Hemendra Kumar Roy",
       "publisher": "Patra Bharati",
       "pages": 323,
@@ -99196,6 +99354,17 @@
       "pages": null,
       "genres": [
         "History"
+      ]
+    },
+    {
+      "id": "372482",
+      "isbn": null,
+      "title": "Dui Danay Duniya: Banglar 101ti Pakhi",
+      "author": "Ujjwal Sarkar",
+      "publisher": "Khasra Prakashani",
+      "pages": 220,
+      "genres": [
+        "Nature"
       ]
     },
     {
@@ -105827,7 +105996,7 @@
     {
       "id": "2389",
       "isbn": "9788183744430",
-      "title": "EKKURI EKDOJON",
+      "title": "Ekkuri Ekdojon",
       "author": "Shirshendu Mukhopadhyay",
       "publisher": "Patra Bharati",
       "pages": 224,
@@ -108009,7 +108178,7 @@
     {
       "id": "78838",
       "isbn": null,
-      "title": "Eto Kotha Kisher?",
+      "title": "Eto Kotha Kisher ?",
       "author": "Pabitra Sarkar",
       "publisher": "Patra Bharati",
       "pages": 152,
@@ -110970,7 +111139,7 @@
     {
       "id": "51125",
       "isbn": "9788183746618",
-      "title": "Footpather Dokan",
+      "title": "FOOTPATHER DOKAN",
       "author": "Shirshendu Mukhopadhyay",
       "publisher": "Patra Bharati",
       "pages": 166,
@@ -116383,6 +116552,17 @@
       ]
     },
     {
+      "id": "372433",
+      "isbn": null,
+      "title": "Gangahridi Bangabhumi",
+      "author": "Swapan Kumar Thakur",
+      "publisher": "Khasra Prakashani",
+      "pages": 162,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "82459",
       "isbn": null,
       "title": "GANGAHRIDI VOL-1 (গঙ্গাহৃদি -১)",
@@ -121166,6 +121346,18 @@
       ]
     },
     {
+      "id": "372418",
+      "isbn": null,
+      "title": "Gond Ramayani",
+      "author": "Anwoy Gupta",
+      "publisher": "Khasra Prakashani",
+      "pages": 96,
+      "genres": [
+        "Literature & Fiction",
+        "Religion & Spirituality"
+      ]
+    },
+    {
       "id": "331554",
       "isbn": null,
       "title": "Gonika Puran",
@@ -121929,6 +122121,18 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372457",
+      "isbn": null,
+      "title": "Goto Jonmer Lekha",
+      "author": "Shubhanjan Basu",
+      "publisher": "Khasra Prakashani",
+      "pages": 72,
+      "genres": [
+        "Literature & Fiction",
+        "Poetry"
       ]
     },
     {
@@ -131380,6 +131584,19 @@
       ]
     },
     {
+      "id": "372269",
+      "isbn": null,
+      "title": "History Of Education",
+      "author": "Dr. Shabana Haydar, Prof. Dr. Mita Banerjee",
+      "publisher": "Rita Publication",
+      "pages": null,
+      "genres": [
+        "Academic",
+        "History",
+        "Textbooks & Study Guides"
+      ]
+    },
+    {
       "id": "27446",
       "isbn": null,
       "title": "History of English Literature and Philology : A Guide",
@@ -133132,6 +133349,18 @@
       "publisher": "Deys Publishing",
       "pages": null,
       "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372495",
+      "isbn": null,
+      "title": "Hypnotic Crime",
+      "author": "Sriparna Das Banerjee",
+      "publisher": "Khasra Prakashani",
+      "pages": 84,
+      "genres": [
+        "Crime, Thriller & Mystery",
         "Literature & Fiction"
       ]
     },
@@ -137419,6 +137648,18 @@
       ]
     },
     {
+      "id": "372478",
+      "isbn": null,
+      "title": "Jagannather Kromobikash o Chaitanya Brittanta",
+      "author": "Souvik Dey",
+      "publisher": "Khasra Prakashani",
+      "pages": 82,
+      "genres": [
+        "Historical Fiction",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "225947",
       "isbn": null,
       "title": "Jagannather Ratna",
@@ -137686,7 +137927,7 @@
     {
       "id": "2105",
       "isbn": "9788183744805",
-      "title": "Jagumama Rahasya Samagra : Volume 4",
+      "title": "JAGUMAMA RAHASYA SAMAGRA VOLUME 4",
       "author": "Tridib Kumar Chattopadhyay",
       "publisher": "Patra Bharati",
       "pages": 223,
@@ -137710,10 +137951,10 @@
     {
       "id": "303340",
       "isbn": "9789347601170",
-      "title": "Jaha Bolibo Kothyo Bolibo",
+      "title": "JAHA BOLIBO KOTHYO BOLIBO",
       "author": "যাহা বলিব কথ্য বলিব",
       "publisher": "Patra Bharati",
-      "pages": 215,
+      "pages": 216,
       "genres": [
         "Literature & Fiction"
       ]
@@ -144844,7 +145085,7 @@
     {
       "id": "83699",
       "isbn": "9789394913288",
-      "title": "Jochona o Jananir Galpo",
+      "title": "Jochona O Jananir Galpo",
       "author": "Humayun Ahmed",
       "publisher": "Patra Bharati",
       "pages": 464,
@@ -146574,7 +146815,7 @@
     {
       "id": "33293",
       "isbn": "9788183746861",
-      "title": "Juddho Aparadhi",
+      "title": "JUDDHO – APARADHI",
       "author": "Moumita Ghosh",
       "publisher": "Patra Bharati",
       "pages": 224,
@@ -159042,6 +159283,18 @@
       ]
     },
     {
+      "id": "372463",
+      "isbn": null,
+      "title": "Khub Bhoy Peyechi",
+      "author": "Somnath Benia",
+      "publisher": "Khasra Prakashani",
+      "pages": 80,
+      "genres": [
+        "Literature & Fiction",
+        "Poetry"
+      ]
+    },
+    {
       "id": "92721",
       "isbn": null,
       "title": "KHUDARTHA BANGLA",
@@ -159394,6 +159647,17 @@
       "author": "SHUBHRA DUTTA",
       "publisher": "Boichoi publication",
       "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372447",
+      "isbn": null,
+      "title": "Khutte Khutte",
+      "author": "Anwoy Gupta",
+      "publisher": "Khasra Prakashani",
+      "pages": 104,
       "genres": [
         "Literature & Fiction"
       ]
@@ -165689,6 +165953,17 @@
       ]
     },
     {
+      "id": "372406",
+      "isbn": null,
+      "title": "Krishna-Arjun Jader Kache Herechilen",
+      "author": "Anwoy Gupta",
+      "publisher": "Khasra Prakashani",
+      "pages": 168,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "101745",
       "isbn": null,
       "title": "KRISHNA-DRAUPADI",
@@ -168150,6 +168425,17 @@
       "author": "MONIRUL ISLAM MOLLICK",
       "publisher": "Patrapath Prakashani",
       "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372449",
+      "isbn": null,
+      "title": "Lalbari.com",
+      "author": "Susmita Saha",
+      "publisher": "Khasra Prakashani",
+      "pages": 184,
       "genres": [
         "Literature & Fiction"
       ]
@@ -171220,6 +171506,17 @@
       "pages": 64,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372261",
+      "isbn": null,
+      "title": "M.Ed. Scanner(Semester-4)",
+      "author": "Indira Nath, Sharmila Dutta",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "M.Ed. Books"
       ]
     },
     {
@@ -180643,6 +180940,17 @@
       ]
     },
     {
+      "id": "372507",
+      "isbn": null,
+      "title": "Mayabastab",
+      "author": "Tirtha Dasgupta",
+      "publisher": "Khasra Prakashani",
+      "pages": 96,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "366333",
       "isbn": null,
       "title": "Mayabati",
@@ -180962,6 +181270,18 @@
       "pages": null,
       "genres": [
         "Action & Adventure"
+      ]
+    },
+    {
+      "id": "372430",
+      "isbn": null,
+      "title": "Mayanmarer Ramayana",
+      "author": "Anwoy Gupta",
+      "publisher": "Khasra Prakashani",
+      "pages": 206,
+      "genres": [
+        "Literature & Fiction",
+        "Religion & Spirituality"
       ]
     },
     {
@@ -181742,6 +182062,18 @@
       ]
     },
     {
+      "id": "372465",
+      "isbn": null,
+      "title": "Meghabati Anurag",
+      "author": "Prasad Roy",
+      "publisher": "Khasra Prakashani",
+      "pages": 64,
+      "genres": [
+        "Literature & Fiction",
+        "Poetry"
+      ]
+    },
+    {
       "id": "222297",
       "isbn": "9789349158115",
       "title": "Meghasani",
@@ -182497,6 +182829,17 @@
       "author": "Nimai Bhattacharya",
       "publisher": "Deys Publishing",
       "pages": 207,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372441",
+      "isbn": null,
+      "title": "Memsahebder Bangla",
+      "author": "Aditi Sengupta, Parama Dasgupta",
+      "publisher": "Khasra Prakashani",
+      "pages": 232,
       "genres": [
         "Literature & Fiction"
       ]
@@ -185467,6 +185810,18 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372424",
+      "isbn": null,
+      "title": "Mollo Ramayan",
+      "author": "Anwoy Gupta",
+      "publisher": "Khasra Prakashani",
+      "pages": 124,
+      "genres": [
+        "Literature & Fiction",
+        "Religion & Spirituality"
       ]
     },
     {
@@ -197111,6 +197466,18 @@
       ]
     },
     {
+      "id": "372473",
+      "isbn": null,
+      "title": "Nijaswa Shokgyapan",
+      "author": "Ujjal Bandyopadhyay",
+      "publisher": "Khasra Prakashani",
+      "pages": 24,
+      "genres": [
+        "Literature & Fiction",
+        "Poetry"
+      ]
+    },
+    {
       "id": "48274",
       "isbn": null,
       "title": "Nijaswi",
@@ -200272,6 +200639,18 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372225",
+      "isbn": null,
+      "title": "Nirdesona O Paramarshodan(Semester-4)",
+      "author": "Kakali Mukhopadhyay",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "B.Ed. Books",
+        "Textbooks & Study Guides"
       ]
     },
     {
@@ -207898,7 +208277,7 @@
     {
       "id": "2178",
       "isbn": "9788183741835",
-      "title": "Pakhi Hijrer Biye",
+      "title": "PAKHI HIJRER BIYE",
       "author": "Mrinalkanti Dutta",
       "publisher": "Patra Bharati",
       "pages": 256,
@@ -210696,7 +211075,7 @@
     {
       "id": "2632",
       "isbn": null,
-      "title": "Panchti Premer Upanyas",
+      "title": "PANCHTI PREMER UPANYAS",
       "author": "Syed Mustafa Siraj",
       "publisher": "Patra Bharati",
       "pages": null,
@@ -211259,6 +211638,17 @@
       "author": "GAUTAM MITRA",
       "publisher": "Rhito Prakashan",
       "pages": 214,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372445",
+      "isbn": null,
+      "title": "Pane Palindrome",
+      "author": "Anwoy Gupta",
+      "publisher": "Khasra Prakashani",
+      "pages": 268,
       "genres": [
         "Literature & Fiction"
       ]
@@ -213557,6 +213947,17 @@
       "pages": null,
       "genres": [
         "Nature"
+      ]
+    },
+    {
+      "id": "372428",
+      "isbn": null,
+      "title": "Paschim Banglar Tirtha",
+      "author": "Proloy Sen",
+      "publisher": "Khasra Prakashani",
+      "pages": 408,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {
@@ -216389,6 +216790,18 @@
       "publisher": "Bindu Bisarga Publishers",
       "pages": null,
       "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372501",
+      "isbn": null,
+      "title": "Phire Ja Naren",
+      "author": "Partha Mukherjee",
+      "publisher": "Khasra Prakashani",
+      "pages": 164,
+      "genres": [
+        "Crime, Thriller & Mystery",
         "Literature & Fiction"
       ]
     },
@@ -222481,6 +222894,17 @@
       ]
     },
     {
+      "id": "372491",
+      "isbn": null,
+      "title": "Pratham Ripu",
+      "author": "Amartyashis Bandyopadhyay",
+      "publisher": "Khasra Prakashani",
+      "pages": 72,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "70860",
       "isbn": null,
       "title": "Pratham Ripu",
@@ -222514,6 +222938,61 @@
       ]
     },
     {
+      "id": "372249",
+      "isbn": null,
+      "title": "Prathamik Shikshak Shikshane Samakalin Shiksha (DElEd 2nd Year)",
+      "author": "Dr. Smritikanatha Bagh, Dr. Uday Sankar Kabiraj, Prof. Dr. Kamalkrishna Dey",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "D.El.Ed. Material"
+      ]
+    },
+    {
+      "id": "372248",
+      "isbn": null,
+      "title": "Prathamik Sikkhak Sikkhane Bangla Bhasha Sikkhan Paddhoti Part :1(1st Year)",
+      "author": "Dr. Arun Kumar Barui, Dr. Naba Kumar Saha",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "D.El.Ed. Material"
+      ]
+    },
+    {
+      "id": "372239",
+      "isbn": null,
+      "title": "Prathamik Sikkhak Sikkhane Pathakrome Sikkhanbigyan ( DElEd 2nd Year )",
+      "author": "Debaprosad Biswas, Dr. Mitali Panda, Dr. Uday Sankar Kabiraj",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "D.El.Ed. Material"
+      ]
+    },
+    {
+      "id": "372233",
+      "isbn": null,
+      "title": "Prathamik Sikkhak Sikkhane Sikkha Adhayan (DElEd 2nd Year)",
+      "author": "Dr. Dulal Mukhapadhay, Dr. Uday Sankar Kabiraj",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "D.El.Ed. Material"
+      ]
+    },
+    {
+      "id": "372241",
+      "isbn": null,
+      "title": "Prathamik Sikkhay Gonit Sikkhan Part:1(Semester-1)",
+      "author": "Dr. Kamal Krishana Dey, Sankar kumer Pal",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "D.El.Ed. Material"
+      ]
+    },
+    {
       "id": "66565",
       "isbn": null,
       "title": "Prathamik Sikshak Sikshane GANIT SIKSHAN-(DEIED Part-1)",
@@ -222522,6 +223001,17 @@
       "pages": null,
       "genres": [
         "Exam Preparation"
+      ]
+    },
+    {
+      "id": "372251",
+      "isbn": null,
+      "title": "Prathamik Sikshay Paribeshbigyan Sikshan Part:1(1St Year)",
+      "author": "Amalendu Panja, Dr. Kamal Krishna Dey, Dr. Smritikanatha Bagh",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "D.El.Ed. Material"
       ]
     },
     {
@@ -224663,6 +225153,17 @@
       ]
     },
     {
+      "id": "372511",
+      "isbn": null,
+      "title": "Private Companyr Chakri",
+      "author": "Amartyasish Bandyopadhyay",
+      "publisher": "Khasra Prakashani",
+      "pages": 48,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "58771",
       "isbn": null,
       "title": "Priya Amitabha ll Shyamal Dutta Chowdhury",
@@ -224917,6 +225418,17 @@
       "genres": [
         "Children's Collection",
         "Historical Fiction",
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372451",
+      "isbn": null,
+      "title": "Probad O Bagdharar Goppo",
+      "author": "Ujjwal Bandopadhyay",
+      "publisher": "Khasra Prakashani",
+      "pages": 64,
+      "genres": [
         "Literature & Fiction"
       ]
     },
@@ -233410,7 +233922,7 @@
     {
       "id": "2393",
       "isbn": "9788183745796",
-      "title": "Rahasyamoy Sei Barita",
+      "title": "RAHASYAMOY SEI BARITA",
       "author": "Samaresh Majumdar",
       "publisher": "Patra Bharati",
       "pages": 108,
@@ -233861,6 +234373,18 @@
       "pages": null,
       "genres": [
         "Poetry"
+      ]
+    },
+    {
+      "id": "372487",
+      "isbn": null,
+      "title": "Raikotha",
+      "author": "Sharanya Das",
+      "publisher": "Khasra Prakashani",
+      "pages": 68,
+      "genres": [
+        "Literature & Fiction",
+        "Religion & Spirituality"
       ]
     },
     {
@@ -238355,7 +238879,7 @@
     {
       "id": "2186",
       "isbn": "9788183743358",
-      "title": "RASATALER RAHASYA",
+      "title": "Rasataler Rahasya",
       "author": "Samaresh Majumdar",
       "publisher": "Patra Bharati",
       "pages": 136,
@@ -240765,7 +241289,7 @@
     },
     {
       "id": "283453",
-      "isbn": "9789347601521",
+      "isbn": "9789347469435",
       "title": "Robinson Crusoe",
       "author": "Anish Deb, Daniyal Difo",
       "publisher": "Patra Bharati",
@@ -242887,10 +243411,10 @@
     {
       "id": "2559",
       "isbn": "9788183743211",
-      "title": "Rup-Marich Rahasya",
+      "title": "Rup Marich Rahasya",
       "author": "Shirshendu Mukhopadhyay",
       "publisher": "Patra Bharati",
-      "pages": 176,
+      "pages": 175,
       "genres": [
         "Literature & Fiction"
       ]
@@ -243426,7 +243950,7 @@
     {
       "id": "33291",
       "isbn": "9788183746649",
-      "title": "RUPPURE DOBOL GOLMAL",
+      "title": "Ruppure Dobol Golmal",
       "author": "PRACHET GUPTA",
       "publisher": "Patra Bharati",
       "pages": 152,
@@ -244640,7 +245164,7 @@
     {
       "id": "29152",
       "isbn": "9788183746816",
-      "title": "SADA BIRAL",
+      "title": "Sada Biral",
       "author": "Himadri Kishore Dasgupta",
       "publisher": "Patra Bharati",
       "pages": 192,
@@ -249786,6 +250310,17 @@
       "pages": 208,
       "genres": [
         "Horror",
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372499",
+      "isbn": null,
+      "title": "Samudrer Dike",
+      "author": "Tarpan Sarkar",
+      "publisher": "Khasra Prakashani",
+      "pages": 120,
+      "genres": [
         "Literature & Fiction"
       ]
     },
@@ -256923,7 +257458,7 @@
     {
       "id": "2348",
       "isbn": "9788183745963",
-      "title": "SENORITA",
+      "title": "Senorita",
       "author": "Krishnendu Mukhopadhyay",
       "publisher": "Patra Bharati",
       "pages": 111,
@@ -256979,7 +257514,7 @@
     {
       "id": "43238",
       "isbn": "9788183744881",
-      "title": "SERA 101 BHOUTIK ALOUKIK",
+      "title": "Sera 101 Bhoutik Aloukik",
       "author": "Anish Deb",
       "publisher": "Patra Bharati",
       "pages": 816,
@@ -257280,7 +257815,7 @@
     {
       "id": "104499",
       "isbn": "9789395635271",
-      "title": "SERA APAR BANGLA",
+      "title": "Sera Apar Bangla",
       "author": null,
       "publisher": "Patra Bharati",
       "pages": 432,
@@ -263639,6 +264174,17 @@
       ]
     },
     {
+      "id": "372484",
+      "isbn": null,
+      "title": "Shibramchurna",
+      "author": "Anwoy Gupta",
+      "publisher": "Khasra Prakashani",
+      "pages": 182,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "271661",
       "isbn": null,
       "title": "Shibramer Diary",
@@ -268333,6 +268879,17 @@
       ]
     },
     {
+      "id": "372259",
+      "isbn": null,
+      "title": "Sikhan O Bikasher Manostatta(Semester-1)",
+      "author": "Debaprasad Biswas, Dr. Mitali Ponda",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "M.Ed. Books"
+      ]
+    },
+    {
       "id": "372130",
       "isbn": null,
       "title": "Sikhaner Mullayon Assessment for Learning (Semester-2)",
@@ -268353,6 +268910,28 @@
       "pages": null,
       "genres": [
         "B.Ed. Books"
+      ]
+    },
+    {
+      "id": "372255",
+      "isbn": null,
+      "title": "Sikkhamulak Charcha Education Studies(Semester-1)",
+      "author": "Dibesh Kumer Dey, Dr. Udaysankar Kaburaj, Pintu Sinha",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "M.Ed. Books"
+      ]
+    },
+    {
+      "id": "372257",
+      "isbn": null,
+      "title": "Sikkhar Oitihasik, Rajnoitik O Arthanoitik Prekkhapat(Semester-1)",
+      "author": "Dibesh Kumer Dey, Dr. Udaysankar Kaburaj, Pintu Sinha",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "M.Ed. Books"
       ]
     },
     {
@@ -269433,6 +270012,18 @@
       ]
     },
     {
+      "id": "372232",
+      "isbn": null,
+      "title": "Sishu Sikkha Child Studies Part:1( 1st Year)",
+      "author": "Dr. Udaysankar Kaburaj, Dr. Urmi Chakraborty",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "D.El.Ed. Material",
+        "Teaching & Training"
+      ]
+    },
+    {
       "id": "223750",
       "isbn": null,
       "title": "Sishu Volanath Samagra",
@@ -269485,6 +270076,18 @@
       "pages": 66,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372414",
+      "isbn": null,
+      "title": "Sita",
+      "author": "Proloy Sen",
+      "publisher": "Khasra Prakashani",
+      "pages": 336,
+      "genres": [
+        "Literature & Fiction",
+        "Religion & Spirituality"
       ]
     },
     {
@@ -269848,11 +270451,11 @@
       "pages": 646,
       "genres": [
         "CENTRAL/SSC",
-        "Exam Preparation",
         "SLST",
         "SSC CGL",
         "SSC MTS",
-        "WBSSC"
+        "WBSSC",
+        "Exam Preparation"
       ]
     },
     {
@@ -274335,7 +274938,7 @@
       "title": "Srestho Jibanananda",
       "author": "Jibanananda Das",
       "publisher": "Patra Bharati",
-      "pages": 880,
+      "pages": 879,
       "genres": [
         "Poetry"
       ]
@@ -276034,7 +276637,7 @@
       "title": "SRIJATO LIMERICK",
       "author": "Srijato",
       "publisher": "Patra Bharati",
-      "pages": 50,
+      "pages": 48,
       "genres": [
         "Humour"
       ]
@@ -277115,8 +277718,8 @@
       "publisher": "EDVICON PUBLISHING HOUSE",
       "pages": 168,
       "genres": [
-        "Exam Preparation",
         "SLST",
+        "Exam Preparation",
         "Textbooks & Study Guides"
       ]
     },
@@ -279592,6 +280195,18 @@
       "publisher": "Patra Bharati",
       "pages": 752,
       "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372443",
+      "isbn": null,
+      "title": "Sukumarcharit",
+      "author": "Souvik De",
+      "publisher": "Khasra Prakashani",
+      "pages": 104,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
         "Literature & Fiction"
       ]
     },
@@ -288021,6 +288636,18 @@
       "pages": null,
       "genres": [
         "Exam Preparation"
+      ]
+    },
+    {
+      "id": "372237",
+      "isbn": null,
+      "title": "Teaching of English: A Teacher’s Primer Part-1(1St Year)",
+      "author": "Madhumita Mukherjee, Rumpa Mandal, Sudhakar Sardar",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "D.El.Ed. Material",
+        "Teaching & Training"
       ]
     },
     {
@@ -304444,6 +305071,18 @@
       ]
     },
     {
+      "id": "372436",
+      "isbn": null,
+      "title": "Varavara Rao-er Raktakta Kabita",
+      "author": "Anwoy Gupta",
+      "publisher": "Khasra Prakashani",
+      "pages": 56,
+      "genres": [
+        "Literature & Fiction",
+        "Poetry"
+      ]
+    },
+    {
       "id": "131644",
       "isbn": null,
       "title": "Vargobastro",
@@ -304699,6 +305338,18 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372480",
+      "isbn": null,
+      "title": "Venezuelar Diary",
+      "author": "Debashis Dasgupta",
+      "publisher": "Khasra Prakashani",
+      "pages": 100,
+      "genres": [
+        "Literature & Fiction",
+        "Travel & Tourism"
       ]
     },
     {

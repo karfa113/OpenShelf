@@ -1,9 +1,9 @@
 {
   "source": "https://www.patrabharati.com",
-  "last_synced_at": "2026-12-30T09:42:54+00:00",
+  "last_synced_at": "2026-12-31T09:43:09+00:00",
   "total_books": 753,
   "new_books_this_run": 0,
-  "updated_books_this_run": 324,
+  "updated_books_this_run": 527,
   "books": [
     {
       "id": "16ana-bhoy-bengali-horror-book",
@@ -1604,8 +1604,7 @@
       "publisher": "Patra Bharati",
       "pages": 320,
       "genres": [
-        "Essays & Non-Fiction",
-        "Travelogues"
+        "Essays & Non-Fiction"
       ]
     },
     {
@@ -1963,7 +1962,8 @@
       "publisher": "Patra Bharati",
       "pages": 191,
       "genres": [
-        "Children & Teenagers"
+        "Children & Teenagers",
+        "Historical Fiction"
       ]
     },
     {

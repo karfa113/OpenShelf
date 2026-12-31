@@ -1,8 +1,8 @@
 {
   "source": "https://www.anandapub.in",
-  "last_synced_at": "2026-12-30T09:37:59+00:00",
-  "total_books": 3386,
-  "new_books_this_run": 0,
+  "last_synced_at": "2026-12-31T09:38:30+00:00",
+  "total_books": 3388,
+  "new_books_this_run": 2,
   "updated_books_this_run": 3386,
   "books": [
     {
@@ -33941,6 +33941,17 @@
       ]
     },
     {
+      "id": "5980",
+      "isbn": "9789372640427",
+      "title": "Sparsher Sada Kalo",
+      "author": "SOMA MUKHOPADHYAY",
+      "publisher": "Ananda Publishers",
+      "pages": 152,
+      "genres": [
+        "Prabandha - Prabandhaguchcha - Prabandhasangraha"
+      ]
+    },
+    {
       "id": "462",
       "isbn": "9789350401538",
       "title": "Speed Post",
@@ -35366,6 +35377,17 @@
       "author": "Ananda Bazar Patrika Sangkalan",
       "publisher": "Ananda Publishers",
       "pages": 156,
+      "genres": [
+        "Galpagrantha - Galpasangraha - Galpasamagra"
+      ]
+    },
+    {
+      "id": "5981",
+      "isbn": "9789372640533",
+      "title": "Tin Swader Galpa 2",
+      "author": "Abp Sangkalan",
+      "publisher": "Ananda Publishers",
+      "pages": 168,
       "genres": [
         "Galpagrantha - Galpasangraha - Galpasamagra"
       ]

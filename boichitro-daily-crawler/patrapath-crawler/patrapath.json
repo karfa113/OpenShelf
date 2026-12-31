@@ -1,28 +1,10 @@
 {
   "source": "https://www.patrapath.com",
-  "last_synced_at": "2026-12-30T09:47:23+00:00",
-  "total_books": 79,
-  "new_books_this_run": 0,
-  "updated_books_this_run": 66,
+  "last_synced_at": "2026-12-31T09:48:06+00:00",
+  "total_books": 66,
+  "new_books_this_run": 2,
+  "updated_books_this_run": 64,
   "books": [
-    {
-      "id": "abar-baro-bhooter-goppo-SKU-0264",
-      "isbn": null,
-      "title": "ABAR BARO BHOOTER GOPPO",
-      "author": "ঐষিক মজুমদার",
-      "publisher": "Patrapath Prakashani",
-      "pages": null,
-      "genres": null
-    },
-    {
-      "id": "achinpure-bari",
-      "isbn": null,
-      "title": "ACHINPURE BARI",
-      "author": "Haimanti Bhattacharya",
-      "publisher": "Patrapath Prakashani",
-      "pages": null,
-      "genres": null
-    },
     {
       "id": "agniyuger-yodha-SKU-0280",
       "isbn": "9788197735868",
@@ -61,15 +43,6 @@
       "isbn": null,
       "title": "Arindum Sen Series— CHOYTI RAHASYA KAHINI",
       "author": "Kousik Chattopadhyay",
-      "publisher": "Patrapath Prakashani",
-      "pages": null,
-      "genres": null
-    },
-    {
-      "id": "aro-baro-bhooter-goppo-SKU-0216",
-      "isbn": null,
-      "title": "ARO BARO BHOOTER GOPPO",
-      "author": "ঐষিক মজুমদার",
       "publisher": "Patrapath Prakashani",
       "pages": null,
       "genres": null
@@ -123,15 +96,6 @@
       ]
     },
     {
-      "id": "baro-bhooter-goppo-SKU-0188",
-      "isbn": null,
-      "title": "BARO BHOOTER GOPPO",
-      "author": null,
-      "publisher": "Patrapath Prakashani",
-      "pages": null,
-      "genres": null
-    },
-    {
       "id": "bhoot-terika",
       "isbn": "9789348752727",
       "title": "BHOOT TERIKA",
@@ -178,27 +142,6 @@
         "Novel",
         "Historical"
       ]
-    },
-    {
-      "id": "dr-burmaner-hatyarahasya-SKU-0220",
-      "isbn": "9789394716803",
-      "title": "Dr. Burmaner Hatyarahasya",
-      "author": "ANKITA SARKAR",
-      "publisher": "Patrapath Prakashani",
-      "pages": 120,
-      "genres": [
-        "Novel",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "ek-dozon-rahasya-2-SKU-0244",
-      "isbn": null,
-      "title": "EK DOZON RAHASYA 2",
-      "author": "SAMRAT HUI (Editor)",
-      "publisher": "Patrapath Prakashani",
-      "pages": null,
-      "genres": null
     },
     {
       "id": "f",
@@ -265,15 +208,6 @@
         "Novel Anthology",
         "Detective Thriller"
       ]
-    },
-    {
-      "id": "iswar-srishtir-prakkale",
-      "isbn": null,
-      "title": "ISWAR SRISHTIR PRAKKALE",
-      "author": "Mouli Kundu",
-      "publisher": "Patrapath Prakashani",
-      "pages": null,
-      "genres": null
     },
     {
       "id": "itihas-noy",
@@ -372,15 +306,6 @@
       "genres": [
         "Non-Fiction"
       ]
-    },
-    {
-      "id": "mahakavyer-golpo-SKU-0195",
-      "isbn": "9789394716223",
-      "title": "MAHAKAVYER GOLPO",
-      "author": "Subrata Nandi Majoomder",
-      "publisher": "Patrapath Prakashani",
-      "pages": 136,
-      "genres": null
     },
     {
       "id": "manasabijay-SKU-0272",
@@ -639,29 +564,7 @@
       ]
     },
     {
-      "id": "psycho-2-SKU-0274",
-      "isbn": null,
-      "title": "PSYCHO 2",
-      "author": "Riju Ganguli (Curetor)",
-      "publisher": "Patrapath Prakashani",
-      "pages": null,
-      "genres": null
-    },
-    {
-      "id": "rahasyamoy-manikeshwar-SKU-0254",
-      "isbn": "9789394716650",
-      "title": "RAHASYAMOY MANIKESHWAR",
-      "author": "Santanu Dasgupta",
-      "publisher": "Patrapath Prakashani",
-      "pages": 264,
-      "genres": [
-        "Novel",
-        "Info-Fiction",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "raygunakar-2",
+      "id": "raygunakar",
       "isbn": null,
       "title": "RAYGUNAKAR",
       "author": "TAPAS RAY",
@@ -706,7 +609,7 @@
       ]
     },
     {
-      "id": "rudra-series-1-operation-alpha-blue-2",
+      "id": "rudra-series-1-operation-alpha-blue",
       "isbn": "9789394716797",
       "title": "Rudra Series 1— OPERATION ALPHA BLUE",
       "author": "SIDDHARTHA PAL",
@@ -778,15 +681,6 @@
       ]
     },
     {
-      "id": "sindhu-kappal-rahasya-SKU-0279",
-      "isbn": null,
-      "title": "SINDHU KAPPAL RAHASYA",
-      "author": "Kaushik Gupta",
-      "publisher": "Patrapath Prakashani",
-      "pages": null,
-      "genres": null
-    },
-    {
       "id": "sirajuddoular-pore",
       "isbn": "9789348752291",
       "title": "SIRAJUDDOULAR PORE",
@@ -856,32 +750,6 @@
       "genres": [
         "Translated Short Stories",
         "Detective Thriller"
-      ]
-    },
-    {
-      "id": "treasure-island-SKU-0174",
-      "isbn": "9789394716506",
-      "title": "TREASURE ISLAND",
-      "author": "ROBERT LOUIS STEVENSON ANGSHUMAN ROY (Translator)",
-      "publisher": "Patrapath Prakashani",
-      "pages": 304,
-      "genres": [
-        "Translated Novel",
-        "Advancher"
-      ]
-    },
-    {
-      "id": "uponyas-sangraha-SKU-0171",
-      "isbn": "9789394716025",
-      "title": "UPONYAS SANGRAHA",
-      "author": "BIKASH SARKAR",
-      "publisher": "Patrapath Prakashani",
-      "pages": 408,
-      "genres": [
-        "Novel",
-        "Social",
-        "Political",
-        "Thriller"
       ]
     }
   ]
