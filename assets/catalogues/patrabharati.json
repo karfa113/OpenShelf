@@ -1,9 +1,9 @@
 {
   "source": "https://www.patrabharati.com",
-  "last_synced_at": "2026-12-31T09:43:09+00:00",
-  "total_books": 753,
-  "new_books_this_run": 0,
-  "updated_books_this_run": 527,
+  "last_synced_at": "2027-01-01T10:01:58+00:00",
+  "total_books": 755,
+  "new_books_this_run": 2,
+  "updated_books_this_run": 663,
   "books": [
     {
       "id": "16ana-bhoy-bengali-horror-book",
@@ -4492,23 +4492,23 @@
       ]
     },
     {
-      "id": "kishore-kalpabigyan-samagra-sunil-gangopadhyay",
-      "isbn": "9788183741576",
-      "title": "Kishore Kalpabigyan Samagra",
-      "author": "Sunil Gangopadhyay",
-      "publisher": "Patra Bharati",
-      "pages": 359,
-      "genres": [
-        "Science Fiction"
-      ]
-    },
-    {
       "id": "kishore-kalpabigyan-samagra-syed-mustafa-siraj",
       "isbn": "9788183743174",
       "title": "Kishore Kalpabigyan Samagra",
       "author": "Syed Mustafa Siraj",
       "publisher": "Patra Bharati",
       "pages": 495,
+      "genres": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "id": "kishore-kalpabigyan-samagra-sunil-gangopadhyay",
+      "isbn": "9788183741576",
+      "title": "Kishore Kalpabigyan Samagra",
+      "author": "Sunil Gangopadhyay",
+      "publisher": "Patra Bharati",
+      "pages": 359,
       "genres": [
         "Science Fiction"
       ]
@@ -5011,7 +5011,6 @@
       "publisher": "Patra Bharati",
       "pages": 48,
       "genres": [
-        "Children & Teenagers",
         "Comics"
       ]
     },
@@ -5362,7 +5361,6 @@
       "publisher": "Patra Bharati",
       "pages": 64,
       "genres": [
-        "Children & Teenagers",
         "Comics"
       ]
     },
@@ -6034,6 +6032,15 @@
         "Literary Fiction",
         "Thriller, Horror & Dark Fantasy"
       ]
+    },
+    {
+      "id": "petni-amar-jhi",
+      "isbn": "9789347601224",
+      "title": "Petni Amar Jhi",
+      "author": "Abhik Dutta",
+      "publisher": "Patra Bharati",
+      "pages": 176,
+      "genres": null
     },
     {
       "id": "pichhone-payer-shobdo-prafulla-roy-mystery",
@@ -6767,7 +6774,6 @@
       "publisher": "Patra Bharati",
       "pages": 172,
       "genres": [
-        "Children & Teenagers",
         "Classics"
       ]
     },
@@ -6983,6 +6989,15 @@
       ]
     },
     {
+      "id": "sei-gaach-jyanto",
+      "isbn": "9788117814000",
+      "title": "Sei Gaach Jyanto",
+      "author": "Debalina Chattopadhyay",
+      "publisher": "Patra Bharati",
+      "pages": 272,
+      "genres": null
+    },
+    {
       "id": "sei-toh-ele-bhalobasha-sathi-das-novel",
       "isbn": "9789348813404",
       "title": "Sei Toh Ele, Bhalobasha",
@@ -7087,7 +7102,6 @@
       "publisher": "Patra Bharati",
       "pages": 307,
       "genres": [
-        "Children & Teenagers",
         "Classics"
       ]
     },
