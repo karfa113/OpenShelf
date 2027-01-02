@@ -1,8 +1,8 @@
 {
   "source": "https://www.anandapub.in",
-  "last_synced_at": "2027-01-01T09:57:11+00:00",
-  "total_books": 3388,
-  "new_books_this_run": 0,
+  "last_synced_at": "2027-01-02T09:24:04+00:00",
+  "total_books": 3392,
+  "new_books_this_run": 4,
   "updated_books_this_run": 3388,
   "books": [
     {
@@ -4359,6 +4359,17 @@
       "pages": 48,
       "genres": [
         "Kabita"
+      ]
+    },
+    {
+      "id": "5983",
+      "isbn": "9789372640304",
+      "title": "Bandar",
+      "author": "Ajitesh Nag",
+      "publisher": "Ananda Publishers",
+      "pages": 160,
+      "genres": [
+        "Upanyas"
       ]
     },
     {
@@ -21302,6 +21313,17 @@
       ]
     },
     {
+      "id": "5984",
+      "isbn": "9789372640595",
+      "title": "Mahabharater Mahiyasi",
+      "author": "Lakshminarayan Hajra",
+      "publisher": "Ananda Publishers",
+      "pages": 240,
+      "genres": [
+        "Ramayan - Mahabharat - Puran Charcha"
+      ]
+    },
+    {
       "id": "3196",
       "isbn": "9788177569100",
       "title": "Mahabharater Nari",
@@ -37153,6 +37175,17 @@
       ]
     },
     {
+      "id": "5982",
+      "isbn": "9789372640274",
+      "title": "Uttarapather Mahapathik",
+      "author": "Soubhik Guha Sarkar",
+      "publisher": "Ananda Publishers",
+      "pages": 144,
+      "genres": [
+        "Upanyas"
+      ]
+    },
+    {
       "id": "1110",
       "isbn": "9789350408384",
       "title": "Uttarbanger Rajbangshi",
@@ -37249,6 +37282,17 @@
       "pages": 176,
       "genres": [
         "Kishor Kahini"
+      ]
+    },
+    {
+      "id": "5985",
+      "isbn": "9789372646658",
+      "title": "White Fang",
+      "author": "Jack London",
+      "publisher": "Ananda Publishers",
+      "pages": 236,
+      "genres": [
+        "Upanyas"
       ]
     },
     {

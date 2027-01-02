@@ -1,9 +1,9 @@
 {
   "source": "https://boichitro.in",
-  "last_synced_at": "2027-01-01T10:07:37+00:00",
-  "total_books": 27797,
-  "new_books_this_run": 67,
-  "updated_books_this_run": 27733,
+  "last_synced_at": "2027-01-02T09:32:20+00:00",
+  "total_books": 27882,
+  "new_books_this_run": 88,
+  "updated_books_this_run": 27795,
   "books": [
     {
       "id": "103221",
@@ -4619,6 +4619,17 @@
       "title": "ABAHAN",
       "author": "Kaushik Pal",
       "publisher": "Ananda Publishers",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372926",
+      "isbn": "9789393472113",
+      "title": "Abahoman Bharatkatha",
+      "author": "Ramachandra Pramanik",
+      "publisher": "Anustup Prakashani",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -23749,6 +23760,17 @@
       ]
     },
     {
+      "id": "373403",
+      "isbn": null,
+      "title": "Antarbhuktimulak Sikkha (Inclusive Education)",
+      "author": "Dr. Aiswarya Dey",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
       "id": "82476",
       "isbn": null,
       "title": "ANTARBORTI TADANTER PORE (অন্তবর্তি তদন্তের পরে)",
@@ -33735,6 +33757,17 @@
       ]
     },
     {
+      "id": "372964",
+      "isbn": "9789382425229",
+      "title": "Ayuber Rabindracharcha",
+      "author": "Tapabrata Ghosh",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "257733",
       "isbn": null,
       "title": "Ayurved Siksha Set of 4 Vol",
@@ -41054,6 +41087,28 @@
       ]
     },
     {
+      "id": "373384",
+      "isbn": null,
+      "title": "Bangla Scanner ( 2d Semester )",
+      "author": "Dr. Soumitra Mukhopadhyay, Suprio Nandi",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
+      "id": "373434",
+      "isbn": null,
+      "title": "Bangla Scanner : Bangla Sahityer Itihas O Sahitya Path ( 1st & 2nd Semester)",
+      "author": "A Group of Professors",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
       "id": "58848",
       "isbn": null,
       "title": "Bangla Shabdaproyog Abhidhan ll Amal Pal",
@@ -42283,6 +42338,18 @@
       "pages": null,
       "genres": [
         "History"
+      ]
+    },
+    {
+      "id": "373338",
+      "isbn": "9788168086012",
+      "title": "Banglar Kala Jadu",
+      "author": "Arindam Mukhapadhyay",
+      "publisher": "Book Farm",
+      "pages": 216,
+      "genres": [
+        "Crime, Thriller & Mystery",
+        "Horror"
       ]
     },
     {
@@ -46492,6 +46559,17 @@
       ]
     },
     {
+      "id": "372999",
+      "isbn": "9788193774410",
+      "title": "Beatles Upakhyan",
+      "author": "Subhodoy Dasgupta",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "340269",
       "isbn": null,
       "title": "Beautiful K Liye Phul – The Last Act of Love",
@@ -47674,6 +47752,17 @@
       "title": "Bertolt Brecht-Er Galileo-R Jiban",
       "author": "Ramkrishna Bhattacharya",
       "publisher": "Punascha",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372917",
+      "isbn": "9789382425816",
+      "title": "Bertolt Brecht: Proyoger Nandantatwa",
+      "author": "Ramkrishna Bhattacharya",
+      "publisher": "Anustup Prakashani",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -52534,6 +52623,17 @@
       ]
     },
     {
+      "id": "372916",
+      "isbn": "9789382425236",
+      "title": "Bhasha Dorshon, Shongit Sameekhya o Shondhan",
+      "author": "Pradeep Bose",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "369116",
       "isbn": null,
       "title": "Bhasha Niye Jato Kotha",
@@ -52701,6 +52801,17 @@
       "genres": [
         "Historical Fiction",
         "History",
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372966",
+      "isbn": "9789382425731",
+      "title": "Bhashar Shilpo O Rabindra Kobita",
+      "author": "Sukumar Shikdar",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
         "Literature & Fiction"
       ]
     },
@@ -55899,6 +56010,17 @@
       "author": "Ramkrishna Bhattacharya",
       "publisher": "Anustup Prakashani",
       "pages": 192,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372944",
+      "isbn": "9789382425151",
+      "title": "Bhupendranath Dutta Itihashbodh o Rashtrochinta",
+      "author": "Ramkrishna Bhattacharya",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
       "genres": [
         "Literature & Fiction"
       ]
@@ -61569,6 +61691,17 @@
       ]
     },
     {
+      "id": "373052",
+      "isbn": "7893824255",
+      "title": "Birendra Samagra Choturtho Khando",
+      "author": "Birendra Chattopadhyay",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "372856",
       "isbn": "9788185479859",
       "title": "Birendra Samagra Prothom khando",
@@ -61578,6 +61711,17 @@
       "genres": [
         "Literature & Fiction",
         "Poetry"
+      ]
+    },
+    {
+      "id": "372972",
+      "isbn": "9788185479699",
+      "title": "Birendra Samagra Tritiyo Khando",
+      "author": "Birendra Chattopadhyay",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {
@@ -64003,6 +64147,17 @@
       ]
     },
     {
+      "id": "372982",
+      "isbn": "9789382425502",
+      "title": "Biswayan o Shohor Bashi Bharotiyo Nari",
+      "author": "Sudakshina Gupta",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "349859",
       "isbn": null,
       "title": "BISWER BISMOY NETAJI SUBHASH",
@@ -65696,6 +65851,17 @@
       ]
     },
     {
+      "id": "373021",
+      "isbn": "9789382425991",
+      "title": "Bondhur Chithi Bondhuke",
+      "author": "Dipesh Chakraborty, Raghab Bandyopadhyay",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "210934",
       "isbn": "9788196751036",
       "title": "Bondor O Hatchithi Somporke Jetuku Ami Jani । Hindol Gangopadhyay । বন্দর ও হাতচিঠি সম্পর্কে যেটুকু আমি জানি । হিন্দোল গঙ্গোপাধ্যায়",
@@ -67171,6 +67337,17 @@
       "pages": null,
       "genres": [
         "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "372946",
+      "isbn": "9788190683968",
+      "title": "Brahman Roman Catholic Bishongbad",
+      "author": "Ramkrishna Bhattacharya",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {
@@ -72941,6 +73118,17 @@
       "title": "CHALANTIKA ADHUNIK BANGA BHASAR ABHIDHAN",
       "author": "Rajsekhar Basu",
       "publisher": "M C Sarkar & Sons Private Limited",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "373254",
+      "isbn": null,
+      "title": "Chalantika: Adhunik Bangabhashar Abhidhan",
+      "author": "Dr. Pabitra Sarkar, Rajshekhar Basu",
+      "publisher": "Deep Prakashan",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -85906,6 +86094,17 @@
       ]
     },
     {
+      "id": "372951",
+      "isbn": "9788195237340",
+      "title": "Common Man-er Diary",
+      "author": "Sabyasachi Chattopadhyay",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "167744",
       "isbn": null,
       "title": "Common Words Dictionary",
@@ -86442,6 +86641,17 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "373357",
+      "isbn": null,
+      "title": "Computer Application",
+      "author": "Debkumar Halder, Dr. Marisha Chakraborty, Dr. Prabir Ghosh",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
       ]
     },
     {
@@ -87939,6 +88149,17 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "373375",
+      "isbn": null,
+      "title": "Cvac Scanner (Constitution values and Fundamental duties)",
+      "author": "Asim Kr Mahanti, Debabrata Sarkar",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
       ]
     },
     {
@@ -93356,6 +93577,17 @@
       "pages": null,
       "genres": [
         "Cooking"
+      ]
+    },
+    {
+      "id": "373001",
+      "isbn": "9789382425946",
+      "title": "Descartes: Jibon o Dorshon",
+      "author": "Ranjan Ray",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {
@@ -102799,6 +103031,17 @@
       ]
     },
     {
+      "id": "373425",
+      "isbn": null,
+      "title": "Education Scanner (2nd Semester)",
+      "author": "Biplab Sarkar, Debkumar Halder, Dr. Binayak Chanda",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
       "id": "223646",
       "isbn": null,
       "title": "EDUCATIONAL STUDIES ( English Version)",
@@ -103149,6 +103392,17 @@
       "title": "EI JIBONER ANWESHONE",
       "author": "Subrata Chattopadhyay",
       "publisher": "Dhansere",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "373030",
+      "isbn": "9789382425755",
+      "title": "Ei jiboner Tin Kahon",
+      "author": "Shukla Roy",
+      "publisher": "Anustup Prakashani",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -107628,6 +107882,17 @@
       ]
     },
     {
+      "id": "373418",
+      "isbn": null,
+      "title": "English Scan-R (Compulsory English)",
+      "author": "Atanu Sarkar",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
       "id": "37890",
       "isbn": null,
       "title": "English Teacher",
@@ -108488,6 +108753,28 @@
       "pages": null,
       "genres": [
         "Historical Fiction"
+      ]
+    },
+    {
+      "id": "373429",
+      "isbn": null,
+      "title": "Etihas Scanner ( 2nd Semester)",
+      "author": "Bapan Mondal",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
+      "id": "373422",
+      "isbn": null,
+      "title": "Etihas Scanner:Adiparba Theke Adi Madhyajug Parjanta Bharater Itihas(Semester-1,2)",
+      "author": "Mokshed Ali, Nitish Pal",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
       ]
     },
     {
@@ -109569,6 +109856,17 @@
       "genres": [
         "History",
         "Politics"
+      ]
+    },
+    {
+      "id": "372929",
+      "isbn": "9789393472083",
+      "title": "Fasholer Rajneeti: Banglar Chashir Bartoman o Bhobishyot",
+      "author": "Ashok Sarkar, Swati Bhattacharya",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {
@@ -111513,6 +111811,17 @@
       "title": "Foring Parar Toring",
       "author": "Kartik Ghosh",
       "publisher": "Deys Publishing",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "373047",
+      "isbn": null,
+      "title": "Forsashi Biplober Utso Shondhane",
+      "author": "Shukla Sanyal",
+      "publisher": "Anustup Prakashani",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -116400,6 +116709,17 @@
       ]
     },
     {
+      "id": "373359",
+      "isbn": null,
+      "title": "Ganatantrik Nagarikattwer Drishtibhangi (Aspect of Democratic Citizenship)",
+      "author": "Debkumar Halder, Dr. Marisha Chakraborty, Dr. Prabir Ghosh",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
       "id": "57678",
       "isbn": "9788183744560",
       "title": "GANATKAR DAKTAR",
@@ -119711,6 +120031,18 @@
       "publisher": "Deys Publishing",
       "pages": null,
       "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "373035",
+      "isbn": "9789382425694",
+      "title": "Girindrasekhar Basu: Agronthito Bangla Rachona",
+      "author": "Amitranjan Basu",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
         "Literature & Fiction"
       ]
     },
@@ -126754,17 +127086,6 @@
       ]
     },
     {
-      "id": "38154",
-      "isbn": null,
-      "title": "HANKAMONA",
-      "author": "Anirban Basu",
-      "publisher": "Dhansere",
-      "pages": 48,
-      "genres": [
-        "Literature & Fiction"
-      ]
-    },
-    {
       "id": "365071",
       "isbn": null,
       "title": "Hans Andersener Galpa",
@@ -132997,6 +133318,17 @@
       ]
     },
     {
+      "id": "373045",
+      "isbn": "9789382425281",
+      "title": "Howar Dukkho",
+      "author": "Shankha Ghosh",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "74117",
       "isbn": null,
       "title": "HOWRAH SAHARER ITIBRITTA -1",
@@ -134210,6 +134542,17 @@
       ]
     },
     {
+      "id": "372935",
+      "isbn": "9788195237333",
+      "title": "Ideas Thoughts & Memories",
+      "author": "ASHIS NANDY, Kalpana Bardhan",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "71810",
       "isbn": null,
       "title": "IDIOT",
@@ -134816,7 +135159,7 @@
     {
       "id": "2765",
       "isbn": "9788194136682",
-      "title": "Indira",
+      "title": "INDIRA",
       "author": "Bankim Chandra Chattopadhyay",
       "publisher": "Patra Bharati",
       "pages": 32,
@@ -135349,6 +135692,17 @@
       "pages": 40,
       "genres": [
         "Religion & Spirituality"
+      ]
+    },
+    {
+      "id": "372995",
+      "isbn": "9788185479422",
+      "title": "Isaac Asimov: Sutropat Manobjatir (Jibon, Prithibi o Brahmander Sutropater Kahini)",
+      "author": "Palash Baran Pal, Shekhar Guha",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {
@@ -137130,6 +137484,17 @@
       ]
     },
     {
+      "id": "373004",
+      "isbn": "8818242598",
+      "title": "Itihasher Horek Gero",
+      "author": "Anuradha Roy",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "102665",
       "isbn": null,
       "title": "ITIHASMALA",
@@ -138030,6 +138395,17 @@
       ]
     },
     {
+      "id": "373055",
+      "isbn": "9789382425618",
+      "title": "Jagaran: The Awakening",
+      "author": "Sandipan Sen",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "230174",
       "isbn": null,
       "title": "Jagari",
@@ -138286,7 +138662,7 @@
     {
       "id": "2105",
       "isbn": "9788183744805",
-      "title": "Jagumama Rahasya Samagra : Volume 4",
+      "title": "JAGUMAMA RAHASYA SAMAGRA VOLUME 4",
       "author": "Tridib Kumar Chattopadhyay",
       "publisher": "Patra Bharati",
       "pages": 223,
@@ -145600,6 +145976,17 @@
       ]
     },
     {
+      "id": "373406",
+      "isbn": null,
+      "title": "Jogajoger Dakkhata (Communication Skill)",
+      "author": "Debkumar Halder, Dr. Prabir Ghosh",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
       "id": "236738",
       "isbn": "0995252718",
       "title": "Jogeshchandra Ray Vidyanidhi Atmacharit",
@@ -150253,6 +150640,17 @@
       "title": "Kabuliwala’s Bengali Wife",
       "author": "Susmita Bandyopadhyay",
       "publisher": "Bhasa O Sahitya",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372938",
+      "isbn": "9788185479651",
+      "title": "Kabulnama",
+      "author": "Amitava Roy",
+      "publisher": "Anustup Prakashani",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -163440,6 +163838,17 @@
       ]
     },
     {
+      "id": "373009",
+      "isbn": "9789382425953",
+      "title": "Kobita Kibhabe Toiri Hoy(Vladimir Mayakovsky)",
+      "author": "Uday Bhaduri",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "214978",
       "isbn": null,
       "title": "kobita Monjuri",
@@ -169519,6 +169928,18 @@
       ]
     },
     {
+      "id": "373259",
+      "isbn": null,
+      "title": "League Shielder Golpo: Bangalir Tumi Football",
+      "author": "Argha Bandyopadhyay",
+      "publisher": "Deep Prakashan",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Sports"
+      ]
+    },
+    {
       "id": "277422",
       "isbn": "9789848078655",
       "title": "Learn English : In the Quickest Way",
@@ -171507,6 +171928,30 @@
       ]
     },
     {
+      "id": "372954",
+      "isbn": "9788194972150",
+      "title": "Lorcar Chithi: Volume-1",
+      "author": "FEDERICO GARCÍA LORCA, Tarun Kumar Ghatak",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372957",
+      "isbn": "9788194972143",
+      "title": "Lorcar Chithi: Volume-2",
+      "author": "FEDERICO GARCÍA LORCA, Tarun Kumar Ghatak",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Biographies, Diaries & True Accounts",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "93010",
       "isbn": null,
       "title": "Lorkar Duti Natak",
@@ -172990,6 +173435,17 @@
       "title": "Madhyarater Blues",
       "author": "Sidhharthasankar Roy",
       "publisher": "Abhijan Publishers",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372904",
+      "isbn": "9788185479262",
+      "title": "Madhyarekha: Ekti Bichitro Shomabesh",
+      "author": "Hiran Mitra",
+      "publisher": "Anustup Prakashani",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -174941,6 +175397,28 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "373071",
+      "isbn": null,
+      "title": "Mahan Sikkhabidgan(Semester-1,Multidisciplinary Course)",
+      "author": "Dr. Binayak Chanda",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
+      "id": "373396",
+      "isbn": null,
+      "title": "Mahan Sikkhabidgon (Great Educators)",
+      "author": "Dr. Binayak Chanda",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
       ]
     },
     {
@@ -178899,6 +179377,17 @@
       ]
     },
     {
+      "id": "373040",
+      "isbn": "9789382425786",
+      "title": "Manobsotta: Bigyan o Shilper Utsoraji",
+      "author": "Dr Jayanta Chowdhury, George Thomson",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "90555",
       "isbn": null,
       "title": "Manoj Basur Duti Upanyas",
@@ -179054,6 +179543,26 @@
       "genres": [
         "Academic",
         "Exam Preparation"
+      ]
+    },
+    {
+      "id": "373319",
+      "isbn": null,
+      "title": "Manorama Yearbook 2027 ( Bengali Edition)",
+      "author": "Editorial",
+      "publisher": "Manorama",
+      "pages": null,
+      "genres": [
+        "CENTRAL/SSC",
+        "Exam Preparation",
+        "SSC CGL",
+        "SSC CHSL",
+        "SSC MTS",
+        "State Level(PSC)",
+        "UPSC",
+        "WBCS PRELIMS",
+        "WBPSC Clerkship",
+        "WBSSC"
       ]
     },
     {
@@ -180678,6 +181187,17 @@
       ]
     },
     {
+      "id": "373025",
+      "isbn": "9789382425878",
+      "title": "Math Bhange Kalpurush",
+      "author": "Amar Mitra",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "219941",
       "isbn": "9789354255014",
       "title": "Math Prantarer Kabita",
@@ -182131,6 +182651,17 @@
       "pages": 104,
       "genres": [
         "Poetry"
+      ]
+    },
+    {
+      "id": "372940",
+      "isbn": "9788194972181",
+      "title": "Media o Amader Culture",
+      "author": "Sandip Bandopadhyay",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {
@@ -192143,6 +192674,17 @@
       ]
     },
     {
+      "id": "372920",
+      "isbn": "9788194972198",
+      "title": "Nagarik",
+      "author": "Dr. Partha Chattopadhyay",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "49186",
       "isbn": null,
       "title": "NAGARIK",
@@ -201116,6 +201658,17 @@
       ]
     },
     {
+      "id": "373409",
+      "isbn": null,
+      "title": "Nirdeshona O Paramarshadan (Guidance & Counselling)",
+      "author": "Dr. Binayak Chanda",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
       "id": "372225",
       "isbn": null,
       "title": "Nirdesona O Paramarshodan(Semester-4)",
@@ -206326,6 +206879,17 @@
       "genres": [
         "Crime, Thriller & Mystery",
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "373270",
+      "isbn": null,
+      "title": "Oponibeshik Bharate Sikkhar Etiash(Smester-1, Major Course)",
+      "author": "Biplab Sarkar, Dr. Binayak Chanda",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
       ]
     },
     {
@@ -213568,6 +214132,17 @@
       ]
     },
     {
+      "id": "373382",
+      "isbn": null,
+      "title": "Paribeshbidya (Environmental Studies)",
+      "author": "Dr. Manas Mondal",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
       "id": "316697",
       "isbn": null,
       "title": "Paribeshbidya WBSU 1st Sem And 1st Sem (Environmental Studies)",
@@ -213899,6 +214474,17 @@
       "pages": 238,
       "genres": [
         "Travel & Tourism"
+      ]
+    },
+    {
+      "id": "373290",
+      "isbn": null,
+      "title": "Parisankhangata Bisleson O Parodorsitar Obhikhha(Semester-1)",
+      "author": "Dr. Binayak Chanda",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
       ]
     },
     {
@@ -215233,6 +215819,17 @@
       ]
     },
     {
+      "id": "372906",
+      "isbn": "9788195237371",
+      "title": "Patar Banshi",
+      "author": "Shyamaprasad Sarkar",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "48231",
       "isbn": "8129506793",
       "title": "Patar Bhela Bhashai",
@@ -215419,6 +216016,17 @@
       "genres": [
         "B.Ed. Books",
         "Teaching & Training"
+      ]
+    },
+    {
+      "id": "373354",
+      "isbn": null,
+      "title": "Pathakrome Chorccha",
+      "author": "Dr. Binayak Chanda, Dr. Sahin Sahari",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
       ]
     },
     {
@@ -215803,6 +216411,17 @@
       "title": "Pathorer Stabguchchho",
       "author": "Arup Gangopadhyay",
       "publisher": "Dhansere",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372932",
+      "isbn": "9789382425168",
+      "title": "Pathorkuchi",
+      "author": "Bappaditya Chakraborty",
+      "publisher": "Anustup Prakashani",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -218351,6 +218970,18 @@
       ]
     },
     {
+      "id": "373104",
+      "isbn": "9788169435789",
+      "title": "Plancheter Itihas",
+      "author": "DURGAPADA CHATTAPADHYAY",
+      "publisher": "Deep Prakashan",
+      "pages": null,
+      "genres": [
+        "History",
+        "Horror"
+      ]
+    },
+    {
       "id": "35598",
       "isbn": null,
       "title": "Planning Democracy How a Professor an Institute, and an Idea Shaped India",
@@ -219251,6 +219882,17 @@
       "pages": null,
       "genres": [
         "B.Ed. Books"
+      ]
+    },
+    {
+      "id": "373285",
+      "isbn": null,
+      "title": "Poribesh Sikkha Scanner(Semester-1)",
+      "author": "Dr. Manash Mondal",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
       ]
     },
     {
@@ -222025,6 +222667,17 @@
       "pages": null,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "373350",
+      "isbn": null,
+      "title": "Prakritir Swargarajya Andaman",
+      "author": "GOBARDHAN JANA",
+      "publisher": "Patralekha",
+      "pages": null,
+      "genres": [
+        "Nature"
       ]
     },
     {
@@ -226861,6 +227514,17 @@
       "pages": 88,
       "genres": [
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "373324",
+      "isbn": null,
+      "title": "Proshnotore Samagra Shikkhabigyan",
+      "author": "Dr. Pranab Barman",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
       ]
     },
     {
@@ -231931,6 +232595,17 @@
       "title": "RABINDRANATHER NISCHETANAR GAAN",
       "author": "APURBA BISWAS",
       "publisher": "Patralekha",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372961",
+      "isbn": "9789388123198",
+      "title": "Rabindranather Ontim Porber Shahitya Pathantar Samikhya",
+      "author": "Jayashree Mukherjee",
+      "publisher": "Anustup Prakashani",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -241878,7 +242553,7 @@
     },
     {
       "id": "283453",
-      "isbn": "9789347601521",
+      "isbn": "9789347469435",
       "title": "Robinson Crusoe",
       "author": "Anish Deb, Daniyal Difo",
       "publisher": "Patra Bharati",
@@ -242565,7 +243240,7 @@
     {
       "id": "123161",
       "isbn": "9789395635738",
-      "title": "Rokto Mangsher Putul",
+      "title": "ROKTOMANGSHER PUTUL",
       "author": "Himadri Kishore Dasgupta",
       "publisher": "Patra Bharati",
       "pages": 247,
@@ -244539,7 +245214,7 @@
     {
       "id": "33291",
       "isbn": "9788183746649",
-      "title": "Ruppure Dobol Golmal",
+      "title": "RUPPURE DOBOL GOLMAL",
       "author": "PRACHET GUPTA",
       "publisher": "Patra Bharati",
       "pages": 152,
@@ -245753,7 +246428,7 @@
     {
       "id": "29152",
       "isbn": "9788183746816",
-      "title": "Sada Biral",
+      "title": "SADA BIRAL",
       "author": "Himadri Kishore Dasgupta",
       "publisher": "Patra Bharati",
       "pages": 192,
@@ -249279,6 +249954,17 @@
       "pages": 260,
       "genres": [
         "Poetry"
+      ]
+    },
+    {
+      "id": "373019",
+      "isbn": "9789382425793",
+      "title": "Samar Sen-er Kobita: Godhuli Prantore Lekha Kothin Jigyasha",
+      "author": "Iraban Basuroy",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {
@@ -253626,7 +254312,7 @@
     {
       "id": "2326",
       "isbn": "9788183746151",
-      "title": "SARA PRITHIBIR KOBITA",
+      "title": "Sara Prithibir Kobita",
       "author": "Nabaneeta Dev Sen",
       "publisher": "Patra Bharati",
       "pages": 99,
@@ -258080,7 +258766,7 @@
     {
       "id": "2348",
       "isbn": "9788183745963",
-      "title": "SENORITA",
+      "title": "Senorita",
       "author": "Krishnendu Mukhopadhyay",
       "publisher": "Patra Bharati",
       "pages": 111,
@@ -258094,6 +258780,17 @@
       "title": "SENTINEL OF DARK TIMES",
       "author": "Shyamal Kumar Pramanik",
       "publisher": "Gangchil",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372911",
+      "isbn": "9393472831",
+      "title": "Sepia Ranger Chhobi",
+      "author": "Sandeep Bandyopadhyay",
+      "publisher": "Anustup Prakashani",
       "pages": null,
       "genres": [
         "Literature & Fiction"
@@ -258136,7 +258833,7 @@
     {
       "id": "43238",
       "isbn": "9788183744881",
-      "title": "SERA 101 BHOUTIK ALOUKIK",
+      "title": "Sera 101 Bhoutik Aloukik",
       "author": "Anish Deb",
       "publisher": "Patra Bharati",
       "pages": 816,
@@ -263752,7 +264449,7 @@
       "title": "Shatabarsher Sera Kishore Natok",
       "author": "Parthajit Gangopadhyay",
       "publisher": "Patra Bharati",
-      "pages": 380,
+      "pages": 328,
       "genres": [
         "Children's Collection"
       ]
@@ -265164,6 +265861,17 @@
       ]
     },
     {
+      "id": "372922",
+      "isbn": null,
+      "title": "Shikshabigyan Education",
+      "author": "Dr. Debasish Paul, Dr. Pranay Pandey",
+      "publisher": "Rita Publication",
+      "pages": null,
+      "genres": [
+        "SLST"
+      ]
+    },
+    {
       "id": "91348",
       "isbn": null,
       "title": "SHILA SHATRU SHIHORON",
@@ -266409,6 +267117,17 @@
       ]
     },
     {
+      "id": "372909",
+      "isbn": "9788195237388",
+      "title": "Shonar Kathi Rupor Kathi",
+      "author": "Shyamaprasad Sarkar",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "63834",
       "isbn": null,
       "title": "SHONAR KHACHAY ROILO NA",
@@ -266728,6 +267447,28 @@
       "pages": null,
       "genres": [
         "Horror"
+      ]
+    },
+    {
+      "id": "372895",
+      "isbn": "9789382425274",
+      "title": "Shottor Dashok: Volume-1",
+      "author": "Anil Acharya",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372989",
+      "isbn": "9789382425090",
+      "title": "Shottor Dashok: Volume-3",
+      "author": "Anil Acharya",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {
@@ -269591,6 +270332,28 @@
       ]
     },
     {
+      "id": "373283",
+      "isbn": null,
+      "title": "Sikkha Darson Scanner(Semester-3, Minor Course)",
+      "author": "Biplab Sarkar",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
+      "id": "373399",
+      "isbn": null,
+      "title": "Sikkhagata Sangathan O Parikalpana (Educational Organization and Planning)",
+      "author": "Debkumar Halder, Dr. Marisha Chakraborty, Dr. Prabir Ghosh",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
       "id": "372255",
       "isbn": null,
       "title": "Sikkhamulak Charcha Education Studies(Semester-1)",
@@ -269602,6 +270365,83 @@
       ]
     },
     {
+      "id": "373063",
+      "isbn": null,
+      "title": "Sikkhamulak Darshon Educational Philosophy(Semester-1)",
+      "author": "Dr. Binayak Chanda",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
+      "id": "373067",
+      "isbn": null,
+      "title": "Sikkhar Darshonik Buniyad Philosophical Foundation of Education(Semester-1)",
+      "author": "Dr. Binayak Chanda",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
+      "id": "373315",
+      "isbn": null,
+      "title": "Sikkhar Darshonik Vitti (Philosophical Foundation Of Education)",
+      "author": "Dr. Binayak Chanda",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
+      "id": "373387",
+      "isbn": null,
+      "title": "Sikkhar Etihas (History of Education)",
+      "author": "Dr. Binayak Chanda",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
+      "id": "373366",
+      "isbn": null,
+      "title": "Sikkhar Manobaiganik Vitti (Psychological Foundation of Education)",
+      "author": "Dr. Binayak Chanda",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
+      "id": "373296",
+      "isbn": null,
+      "title": "Sikkhar Monostattik Vitti(Semester-2)",
+      "author": "Dr. Bijan Sarkar",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
+      "id": "373267",
+      "isbn": null,
+      "title": "Sikkhar Nitisamuha Principles Of Education(Semester-1, Minor Course)",
+      "author": "Dr. Binayak Chanda",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
       "id": "372257",
       "isbn": null,
       "title": "Sikkhar Oitihasik, Rajnoitik O Arthanoitik Prekkhapat(Semester-1)",
@@ -269610,6 +270450,72 @@
       "pages": null,
       "genres": [
         "M.Ed. Books"
+      ]
+    },
+    {
+      "id": "373414",
+      "isbn": null,
+      "title": "Sikkhar Prarombhik Dharona O Darshonik Vitti (Introduction & Philosophical Foundation of Education)",
+      "author": "Dr. Binayak Chanda",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
+      "id": "373277",
+      "isbn": null,
+      "title": "Sikkhar Samajtattik Vitti(Semester-3, Major Course)",
+      "author": "Biplab Sarkar, Dr. Binayak Chanda",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
+      "id": "373363",
+      "isbn": null,
+      "title": "Sikkhar Samajtattwik Vitti",
+      "author": "Dr. Binayak Chanda",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
+      "id": "373371",
+      "isbn": null,
+      "title": "Sikkhar Samajtattwik Vitti (Sociological Foundation of Education",
+      "author": "Debkumar Halder, Dr. Marisha Chakraborty, Dr. Prabir Ghosh",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
+      "id": "373262",
+      "isbn": null,
+      "title": "Sikkhasroi Darson(Semester-1 , Major Course)",
+      "author": "Dr. Binayak Chanda",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
+      ]
+    },
+    {
+      "id": "373304",
+      "isbn": null,
+      "title": "Sikkhasroyi Samajtatta(Semester-1)",
+      "author": "Biplab Sarkar, Dr. Binayak Chanda",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
       ]
     },
     {
@@ -271118,22 +272024,6 @@
         "SSC CHSL",
         "SSC MTS",
         "UPSC"
-      ]
-    },
-    {
-      "id": "370474",
-      "isbn": null,
-      "title": "SLST Prasnamaloncho – Secondary Bangla",
-      "author": "Nirman Pal",
-      "publisher": "Pragya Bikash",
-      "pages": 646,
-      "genres": [
-        "CENTRAL/SSC",
-        "SLST",
-        "SSC CGL",
-        "SSC MTS",
-        "WBSSC",
-        "Exam Preparation"
       ]
     },
     {
@@ -277326,7 +278216,7 @@
       "title": "SRIJATO LIMERICK",
       "author": "Srijato",
       "publisher": "Patra Bharati",
-      "pages": 50,
+      "pages": 48,
       "genres": [
         "Humour"
       ]
@@ -278397,19 +279287,6 @@
         "SSC CHSL",
         "SSC MTS",
         "WBSSC"
-      ]
-    },
-    {
-      "id": "368239",
-      "isbn": null,
-      "title": "SSC MSC SLST Bangla Practice Set IX-X",
-      "author": "Jain & Jaiswal",
-      "publisher": "EDVICON PUBLISHING HOUSE",
-      "pages": 168,
-      "genres": [
-        "SLST",
-        "Exam Preparation",
-        "Textbooks & Study Guides"
       ]
     },
     {
@@ -302181,6 +303058,17 @@
       ]
     },
     {
+      "id": "372902",
+      "isbn": "9788185479255",
+      "title": "Unnoyoner Jukti Tokko",
+      "author": "Sugata Marjit",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "63223",
       "isbn": null,
       "title": "UNOBINGSHA SATABDIR BANGLAR GITI KABYA",
@@ -302203,6 +303091,18 @@
         "Horror",
         "Science Fiction & Fantasy",
         "Society & Social Sciences Sports"
+      ]
+    },
+    {
+      "id": "373098",
+      "isbn": "9788169435697",
+      "title": "Unokoti : Ek Rahasyamoy Shaibyatirtha",
+      "author": "Aniruddha Sarkar",
+      "publisher": "Deep Prakashan",
+      "pages": null,
+      "genres": [
+        "History",
+        "Religion & Spirituality"
       ]
     },
     {
@@ -305569,6 +306469,28 @@
       "genres": [
         "Crime, Thriller & Mystery",
         "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "372959",
+      "isbn": "9788194972112",
+      "title": "Vabnar Atmakathan",
+      "author": "Mijan Rahman",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
+      ]
+    },
+    {
+      "id": "373432",
+      "isbn": null,
+      "title": "VAC Scanner : Sangbidhanik Aayin O Shason (2nd Semester)",
+      "author": "Asim kumar Mahanti, Debabrata Sarkar",
+      "publisher": "Aaheli Publishers",
+      "pages": null,
+      "genres": [
+        "Academic"
       ]
     },
     {
@@ -309045,6 +309967,19 @@
       ]
     },
     {
+      "id": "373345",
+      "isbn": null,
+      "title": "Yaksha Yakshir Katha: Itihas Kingbadanti Sthapatya Sahitya",
+      "author": "Shyamalkumar Mukhopadhyay",
+      "publisher": "Patralekha",
+      "pages": 240,
+      "genres": [
+        "Historical Fiction",
+        "History",
+        "Literature & Fiction"
+      ]
+    },
+    {
       "id": "350496",
       "isbn": null,
       "title": "Yaksha-Yakshi-Yaksharaj Kuber – Ek Rahasyamay Aloukikota",
@@ -309728,6 +310663,17 @@
       "pages": null,
       "genres": [
         "History"
+      ]
+    },
+    {
+      "id": "372900",
+      "isbn": "9788185479",
+      "title": "ওরে বর্ণচোরা ঠাকুর এল ইত্যাদি বিতর্ক",
+      "author": "Ramkrishna Bhattacharya",
+      "publisher": "Anustup Prakashani",
+      "pages": null,
+      "genres": [
+        "Literature & Fiction"
       ]
     },
     {

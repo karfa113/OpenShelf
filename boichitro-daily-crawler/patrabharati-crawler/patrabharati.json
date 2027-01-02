@@ -1,9 +1,9 @@
 {
   "source": "https://www.patrabharati.com",
-  "last_synced_at": "2027-01-01T10:01:58+00:00",
+  "last_synced_at": "2027-01-02T09:28:47+00:00",
   "total_books": 755,
-  "new_books_this_run": 2,
-  "updated_books_this_run": 663,
+  "new_books_this_run": 0,
+  "updated_books_this_run": 422,
   "books": [
     {
       "id": "16ana-bhoy-bengali-horror-book",
@@ -1360,8 +1360,7 @@
       "publisher": "Patra Bharati",
       "pages": null,
       "genres": [
-        "Thriller, Horror & Dark Fantasy",
-        "Kishore Bharati"
+        "Thriller, Horror & Dark Fantasy"
       ]
     },
     {
@@ -1604,7 +1603,8 @@
       "publisher": "Patra Bharati",
       "pages": 320,
       "genres": [
-        "Essays & Non-Fiction"
+        "Essays & Non-Fiction",
+        "Travelogues"
       ]
     },
     {
@@ -4407,8 +4407,7 @@
       "publisher": "Patra Bharati",
       "pages": 328,
       "genres": [
-        "Comics",
-        "Kishore Bharati"
+        "Comics"
       ]
     },
     {
@@ -5011,6 +5010,7 @@
       "publisher": "Patra Bharati",
       "pages": 48,
       "genres": [
+        "Children & Teenagers",
         "Comics"
       ]
     },
@@ -6774,6 +6774,7 @@
       "publisher": "Patra Bharati",
       "pages": 172,
       "genres": [
+        "Children & Teenagers",
         "Classics"
       ]
     },
@@ -7400,7 +7401,6 @@
       "publisher": "Patra Bharati",
       "pages": 288,
       "genres": [
-        "Children & Teenagers",
         "Science Fiction"
       ]
     },
